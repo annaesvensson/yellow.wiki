@@ -3,7 +3,7 @@ Welcome to the Yellow wiki!
 
 Configurations:
 
-* [How to create an user account](https://demo.datenstrom.se/tests/new-user)
+* [User account configuration](User account configuration)
 * [Nginx configuration](Nginx configuration)
 * [Gulp configuration](Example Gulp configuration)
 
