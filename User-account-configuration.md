@@ -1,11 +1,11 @@
-There are different ways to add an user account to Yellow:
+There are different ways to add a user account to Yellow:
 
 You can create an user account **online**:
 
 1. Go to https://demo.datenstrom.se/tests/new-user
 2. Follow instructions to create user account.
 
-You can add an user account from the **command line**:
+You can add a user account from the **command line**:
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.
