@@ -1,5 +1,3 @@
-Gulp tutorial
--------------
 This tutorial shows how to use [gulp.js](http://gulpjs.com/), a task runner to automate things.
 
 Before the start install [node.js](http://nodejs.org/).
