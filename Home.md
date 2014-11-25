@@ -6,6 +6,7 @@ Configurations:
 * [User account configuration](User account configuration)
 * [Nginx configuration](Nginx configuration)
 * [Gulp configuration](Example Gulp configuration)
+* [Multi language configuration](Multi language configuration)
 
 Developers:
 
