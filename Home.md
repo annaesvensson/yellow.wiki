@@ -5,11 +5,11 @@ Configurations:
 * [User account configuration](User account configuration)
 * [Multi language configuration](Multi language configuration)
 * [Nginx configuration](Nginx configuration)
-* [Gulp configuration](Example Gulp configuration)
 
 Tutorials:
 * [How to make a blog](How to make a blog)
 * [How to make a wiki](How to make a wiki)
+* [How to use Gulp](How to use Gulp)
 
 Developers:
 
