@@ -3,9 +3,9 @@ Welcome to the Yellow wiki!
 Configurations:
 
 * [User account configuration](User account configuration)
+* [Multi language configuration](Multi language configuration)
 * [Nginx configuration](Nginx configuration)
 * [Gulp configuration](Example Gulp configuration)
-* [Multi language configuration](Multi language configuration)
 
 Tutorials:
 * [How to make a blog](How to make a blog)
