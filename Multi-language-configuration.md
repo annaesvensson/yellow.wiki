@@ -12,4 +12,8 @@ If you want a landing page, add a `default` folder as well.
 
 The landing page can redirect to the correct language. It gives you URLs with language prefix, e.g. `http://website/en/` `http://website/de/` `http://website/fr/`. There are [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets) to show all available languages.
 
-As a final step translate text lines in file `system/config/text.ini`. There should be one file per language.
+As a final step translate text lines in file `system/config/text.ini`. There should be one file per language. Filenames should use the following convention:
+
+    system/config/text.ini
+    system/config/text-deutsch.ini
+    system/config/text-français.ini
