@@ -57,7 +57,7 @@ There are [languages](https://github.com/markseu/yellowcms-extensions/tree/maste
 * **language prefix**: Your URLs can have an optional language prefix 
 * **landing page**: You can automatically detect visitor's language
 * **admin friendly**: Your templates and snippets work unchanged
-* **SEO friendly**: Your blog is search engine friendly and uses clean-URLs
+* **SEO friendly**: Your website is search engine friendly and uses clean-URLs
 * **No database**: Everything is just files and folders.
 
 ## Advanced features
