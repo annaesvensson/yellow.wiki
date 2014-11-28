@@ -38,11 +38,11 @@ The second option is to enable multi language mode and translate the whole websi
 
 ![screen shot 2014-10-07 at 01 29 21](https://cloud.githubusercontent.com/assets/2429165/4535292/de942ec0-4db0-11e4-9c72-8b45dc3ee5be.png)
 
-The screenshot shows the folders `1-en`, `2-de` and `3-fr` for English, German and French.  It gives you URLs with language prefix, e.g. `http://website/` `http://website/de/` `http://website/fr/`. Here's another configuration:
+The screenshot shows the folders `1-en`, `2-de` and `3-fr` for English, German and French.  It gives you the following URLs `http://website/` `http://website/de/` `http://website/fr/`. Here's another configuration:
 
 ![screen shot 2014-10-07 at 22 23 12](https://cloud.githubusercontent.com/assets/2429165/4549664/fabe5e18-4e5f-11e4-9fe3-9cf4703216d5.png)
 
-This screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives you URLs with language prefix, e.g. `http://website/en/` `http://website/de/` `http://website/fr/` and a landing page that detects the visitor's language.
+This screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives you URLs with language prefix `http://website/en/` `http://website/de/` `http://website/fr/` and a landing page that detects the visitor's language.
 
 As a final step translate text lines in system/config folder. There should be one file per language. File names should use the following convention:
 
@@ -53,7 +53,8 @@ As a final step translate text lines in system/config folder. There should be on
 There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
 
 ## Multi language features
-* **language prefix**: Your URLs will get a language prefix 
+* **default language**: You can select one default language for all pages
+* **language prefix**: Your URLs can have a optional language prefix 
 * **landing page**: You can automatically detect visitor's language
 * **admin friendly**: Your templates and snippets work unchanged
 * **SEO friendly**: Your blog is search engine friendly and uses clean-URLs
