@@ -32,8 +32,8 @@ Author: Yellow
 Tag: Fika
 ---
 Fika (*pronounced fee-kaa*) is a Swedish custom. It's a social coffee break
-where people gather to have a cup of coffee or tea together. Fika is such an 
-important part of life in Sweden that it is both a verb and a noun. 
+where people gather to have a cup of coffee or tea together. Fika is such 
+an important part of life in Sweden that it is both a verb and a noun. 
 Do you fika?
 ~~~~
 
@@ -47,8 +47,8 @@ Author: Yellow
 Tag: Fika
 ---
 Fika (*pronounced fee-kaa*) is a Swedish custom. It's a social coffee break
-where people gather to have a cup of coffee or tea together. Fika is such an 
-important part of life in Sweden that it is both a verb and a noun. 
+where people gather to have a cup of coffee or tea together. Fika is such 
+an important part of life in Sweden that it is both a verb and a noun. 
 Do you fika?
 
 [youtube aS52d3hcHfs]
@@ -64,8 +64,8 @@ Author: Yellow
 Tag: Fika
 ---
 Fika (*pronounced fee-kaa*) is a Swedish custom. It's a social coffee break
-where people gather to have a cup of coffee or tea together. Fika is such an 
-important part of life in Sweden that it is both a verb and a noun. 
+where people gather to have a cup of coffee or tea together. Fika is such 
+an important part of life in Sweden that it is both a verb and a noun. 
 Do you fika? [--more--]
 
 [youtube aS52d3hcHfs]
