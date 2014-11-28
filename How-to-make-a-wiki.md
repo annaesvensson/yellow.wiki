@@ -1,6 +1,6 @@
 Learn how to make a wiki with Yellow and work together with multiple people.
 
-### Install wiki
+## Install wiki
 
 Download and install the [Yellow wiki extension](https://github.com/markseu/yellowcms-extensions/tree/master/templates/wiki).
 
