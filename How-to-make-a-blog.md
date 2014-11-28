@@ -73,13 +73,21 @@ Do you fika? [--more--]
 
 Have a look at the final result in the [demo blog](https://demo.datenstrom.se/blog/).
 
-## Basic blog features
-TODO
+## Blog features
+* **Latest articles**: The blog start page shows articles sorted by `Published` date
+* **Sorting by tag**: You can show similar articles by `Tag`
+* **Sorting by author**: You can show all articles for an `Author`
+* **Sorting by date**: You can show show articles for a specific month or year
+* **Pagination**: Your blog does automatically create multiple pages for long lists
+* **Online edit**: Update any article in a web browser, go to `http://website/edit/`
+* **SEO friendly**: Your blog is search engine friendly and uses clean-URLs
+* **No database**. Everything is just files and folders.
 
 ## Advanced features
 * [How to add comments to your articles](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/disqus)
-* [How to add an archive to your blog](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/blogarchive)
 * [How to add a feed to your articles](https://github.com/markseu/yellowcms-extensions/tree/master/templates/feed)
 * [How to add a sitemap to your articles](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap)
 * [How to add a search to your blog](https://github.com/markseu/yellowcms-extensions/tree/master/templates/search)
 * [How to add a contact page to your blog](https://github.com/markseu/yellowcms-extensions/tree/master/templates/contact)
+* [How to add an archive to your blog](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/blogarchive)
+* [How to add a tag cloud to your blog](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/blogtagcloud)
