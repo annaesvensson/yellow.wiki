@@ -2,7 +2,7 @@ Learn how to make a blog with Yellow and write about the things you like.
 
 ## Install blog
 
-Donwload and install the [blog extension](https://github.com/markseu/yellowcms-extensions/tree/master/templates/blog).
+Donwload and install the [Yellow blog extension](https://github.com/markseu/yellowcms-extensions/tree/master/templates/blog).
 
 Your blog is available as `http://website/blog/` or `http://website/`, depending on how you configure your content folder. If you want the blog on your home page, rename the blog folder to '1-blog' and delete '1-home'. If there's no home folder then the first content folder will be used as home page.
 
