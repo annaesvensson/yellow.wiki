@@ -26,7 +26,6 @@ To create a new wiki page, add a new file to the wiki folder. Set `Title` and mo
 
 ~~~~
 ---
----
 Title: Wiki page
 Tag: Example
 ---
