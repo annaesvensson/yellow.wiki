@@ -48,7 +48,7 @@ Have a look at the final result in the [demo wiki](http://demo.datenstrom.se/wik
 * **Pagination**: Your wiki does automatically create multiple pages for long pages
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
 * **SEO friendly**: Your wiki is search engine friendly and uses clean-URLs
-* **No database**. Everything is just files and folders.
+* **No database**: Everything is just files and folders.
 
 ## Advanced features
 * [How to add comments to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/disqus)
