@@ -22,7 +22,7 @@ tempor incididunt ut labore et dolore magna pizza. Ut enim ad minim veniam,
 quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo. 
 ~~~~
 
-To create a new blog article, add a new file to the blog folder. Set `Published` and more settings at the top of an article. Dates should be written in the format [YYYY-MM-DD](http://en.wikipedia.org/wiki/ISO_8601). The publishing date will be used to sort blog articles. You can also use `Tag` to group similar articles together. Here's an example:
+To create a new blog article, add a new file to the blog folder. Set `Published` and more settings at the top of an article. Dates should be written in the format [YYYY-MM-DD](http://en.wikipedia.org/wiki/ISO_8601). The publishing date will be used to sort blog articles. You can also use `Tag` to group similar articles together. Here's another example:
 
 ~~~~
 ---
@@ -75,7 +75,7 @@ Have a look at the final result in the [demo blog](https://demo.datenstrom.se/bl
 
 ## Blog features
 * **Latest articles**: The blog start page shows articles sorted by `Published` date
-* **Sorting by tag**: You can show similar articles by `Tag`
+* **Sorting by tag**: You can show similar articles filtered by `Tag`
 * **Sorting by author**: You can show all articles for an `Author`
 * **Sorting by date**: You can show show articles for a specific month or year
 * **Pagination**: Your blog does automatically create multiple pages for long pages
