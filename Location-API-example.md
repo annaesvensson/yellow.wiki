@@ -30,7 +30,7 @@ Template file `system/templates/testlocationapi.php`:
 <?php $yellow->page->header("Cache-Control: max-age=60") ?>
 ~~~~
 
-Content file content/tests/location-api.txt:
+Content file `content/tests/location-api.txt`:
 
 ~~~~
 ---
