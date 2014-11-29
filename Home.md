@@ -15,6 +15,7 @@ Developers:
 
 * [User account template](User account template)
 * [Location API example](Location API example)
+* [Yellow CLI](Yellow CLI)
 * [Yellow CMS benchmarks](Yellow CMS benchmarks)
 
 For more information see [Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md). 
