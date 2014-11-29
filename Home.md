@@ -3,6 +3,7 @@ Welcome to the Yellow wiki!
 Tutorials:
 * [How to make a blog](How to make a blog)
 * [How to make a wiki](How to make a wiki)
+* [How to use Dropbox](How to use Dropbox)
 * [How to use Gulp](How to use Gulp)
 
 Configurations:
