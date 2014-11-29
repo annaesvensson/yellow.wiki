@@ -79,7 +79,7 @@ Have a look at the final result in the [demo blog](https://demo.datenstrom.se/bl
 * **Latest articles**: The blog start page shows articles sorted by `Published` date
 * **Sorting by tag**: You can show similar articles filtered by `Tag`
 * **Sorting by author**: You can show all articles for an `Author`
-* **Sorting by date**: You can show show articles for a specific month or year
+* **Sorting by date**: You can show articles for a specific month or year
 * **Pagination**: Your blog does automatically create multiple pages for long pages
 * **Online edit**: Update any article in a web browser, go to `http://website/edit/`
 * **SEO friendly**: Your blog is search engine friendly and uses clean-URLs
