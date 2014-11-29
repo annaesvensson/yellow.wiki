@@ -55,6 +55,7 @@ Have a look at the final result in the [demo wiki](http://demo.datenstrom.se/wik
 * [How to add a sitemap to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap)
 * [How to add a search to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/templates/search)
 * [How to add a contact page to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/templates/contact)
-* [How to restrict which users can edit your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
 * [How to add syntax highlighting for source code](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/syntaxhighlight)
 * [How to add breadcrumbs to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs)
+* [How to restrict which users can edit your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
+* [How to enable safe mode on your wiki](https://github.com/markseu/yellowcms/wiki/Safe%20mode%20configuration)
