@@ -32,8 +32,7 @@ Most entries should be self-explaining, the password itself is stored as bcrypt 
 * **Email and password**: You can create user accounts with email and password
 * **Multiple languages**: You can set a language for each user
 * **Home pages**: You can set an individual home page for each user
-* **Login safety**: You can use http or https, use https if supported by your web hosting
-* **Password safety**: Passwords are stored with bcrypt per default 
+* **Safety**: You can use http or https, passwords are stored with bcrypt 
 * **No database**: Everything is just files and folders.
 
 ## Advanced features
