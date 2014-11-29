@@ -1,4 +1,4 @@
-Yellow installation comes without a default user. Here's an online user account tool: https://demo.datenstrom.se/tests/new-user
+Yellow installation comes without a default user. Here's an online user account tool.
 
 Template file `system/templates/testnewuser.php`:
 ~~~~php
@@ -60,3 +60,5 @@ Template: testnewuser
 ---
 This page is automatically generated.
 ~~~~
+
+Have a look at the final result on the [demo server](https://demo.datenstrom.se/tests/new-user).
