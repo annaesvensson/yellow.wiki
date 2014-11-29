@@ -9,5 +9,5 @@ Have a look at the safe mode on the [demo server](http://demo.datenstrom.se/).
 ## Safe mode features
 * **HTML filter**: You can disable HTML code and entities in content files
 * **Script filter**: You can remove JavaScript, VBscript and obfuscations 
-* **Link filter**: Only http/https/ftp/mailto allowed
+* **Link filter**: Only http/https/ftp/mailto allowed in content files
 * **Image filter**: Images are strictly filtered
