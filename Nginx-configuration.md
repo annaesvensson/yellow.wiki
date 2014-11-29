@@ -1,4 +1,4 @@
-Here is a working configuration for [Nginx](http://nginx.org/) web server.
+Here's a working configuration for [Nginx](http://nginx.org/) web server.
 
 ```nginx
 server {
