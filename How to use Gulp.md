@@ -64,7 +64,7 @@ Utility functions for gulp plugins
 gulp-jshint:
 JSHint plugin for gulp
 
-### Configuration
+## Configuration
 Now create `gulpfile.js` in the root folder of the project and add the following code:
 
 ```js
