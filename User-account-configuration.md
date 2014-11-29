@@ -34,6 +34,7 @@ Most entries should be self-explaining, the password itself is stored as bcrypt 
 * **Home pages**: You can set an individual home page for each user
 * **Login safety**: You can use http or https, use https if supported by your web hosting
 * **Password safety**: Passwords are stored with bcrypt per default 
+* **No database**: Everything is just files and folders.
 
 ## Advanced features
 * [How to restrict which users can edit a page](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
