@@ -153,4 +153,4 @@ gulp.task('default',['less', 'js', 'images']);
 ```
 
 You can run `gulp watch` to run these tasks automatically.  
-You can run `gulp less` to run just the 'less' tasks. 
+You can run `gulp less` to run just the 'less' task. 
