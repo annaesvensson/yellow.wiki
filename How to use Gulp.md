@@ -1,10 +1,10 @@
-Learn how to use [gulp.js](http://gulpjs.com/) and automate things you do often.
+Learn how to use [gulp](http://gulpjs.com/) and automate things you do often.
 
 ## Install gulp
 
-Start with installing [node.js](http://nodejs.org/).
+Download and install [node.js](http://nodejs.org/).
 
-Install gulp:
+Download and install [gulp.js](http://gulpjs.com/):
 ```
 npm install gulp -g
 ```
