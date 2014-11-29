@@ -28,7 +28,7 @@ Create or update user account
 Show software version
 
 ## Example
-`php yellow.php`
+`php yellow.php`  
 `php yellow.php build latest`  
 `php yellow.php clean latest`  
 `php yellow.php stats`  
