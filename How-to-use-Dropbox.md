@@ -20,7 +20,7 @@ Now you can check your Dropbox status with:
 ~/.dropbox/dropbox.py filestatus
 ~~~~
 
-Install Dropbox as a daemon that starts automatically, see here how this works on [Ubuntu Linux](http://ubuntuserverguide.com/2012/06/how-to-install-and-configure-dropbox-on-ubuntu-server-12-04.html).
+Install Dropbox as a daemon to start automatically, see how this works on [Ubuntu Linux](http://ubuntuserverguide.com/2012/06/how-to-install-and-configure-dropbox-on-ubuntu-server-12-04.html).
 
 ## Syncing files
 TODO
