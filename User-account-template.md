@@ -1,4 +1,4 @@
-Yellow installation comes without a default user. Here's an online user account tool.
+Yellow installation comes without a default user. Here's an user account template.
 
 Template file `system/templates/testnewuser.php`:
 ~~~~php
