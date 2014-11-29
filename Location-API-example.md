@@ -1,6 +1,6 @@
 Yellow has an [API for developers](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/api.md). Here's an location API example:
 
-Template `file system/templates/testlocationapi.php`:
+Template file `system/templates/testlocationapi.php`:
 
 ~~~~php
 <?php $pages = $yellow->pages->index(true, true) ?>
