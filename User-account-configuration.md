@@ -35,3 +35,5 @@ Most entries should be self-explaining, the password itself is stored as bcrypt 
 * **Login safety**: You can use http or https to log in
 * **Password safety**: Passwords are stored with bcrypt per default 
 
+## Advanced features
+* [How to restrict which users can edit a page](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
