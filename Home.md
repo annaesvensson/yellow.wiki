@@ -11,6 +11,7 @@ Configurations:
 * [Multi language configuration](Multi language configuration)
 * [Nginx configuration](Nginx configuration)
 * [Safe mode configuration](Safe mode configuration)
+
 Developers:
 
 * [Yellow CLI](Yellow CLI)
