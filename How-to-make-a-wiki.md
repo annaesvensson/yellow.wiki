@@ -43,8 +43,8 @@ Have a look at the final result in the [demo wiki](http://demo.datenstrom.se/wik
 ## Wiki features
 * **Recent changes**: You can show pages sorted by last modified date
 * **Sorting by tag**: You can show similar pages filtered by `Tag`
-* **Sorting by title**: You can show show pages that start with specific letters
-* **Sorting by date**: You can show show pages modified at a specific month or year
+* **Sorting by title**: You can show pages that start with specific letters
+* **Sorting by date**: You can show pages modified at a specific month or year
 * **Pagination**: Your wiki does automatically create multiple pages for long pages
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
 * **SEO friendly**: Your wiki is search engine friendly and uses clean-URLs
