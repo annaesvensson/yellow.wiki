@@ -1,4 +1,4 @@
-Learn how to use [gulp](http://gulpjs.com/) and automate things you do often.
+Learn how to use Gulp and automate things you do often.
 
 ## Install gulp
 
