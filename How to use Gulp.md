@@ -1,4 +1,4 @@
-Learn how to use [gulp.js](http://gulpjs.com/), a task runner to automate things.
+Learn how to use [gulp.js](http://gulpjs.com/) and automate things you do often.
 
 ## Install gulp
 
