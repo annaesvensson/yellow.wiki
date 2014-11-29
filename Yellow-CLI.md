@@ -1,3 +1,5 @@
+Yellow comes with a built-in command-line interface (CLI). 
+
 ## Overview
 
 **php yellow.php**  
@@ -18,5 +20,5 @@ Show software version
 ## Example
 `php yellow.php build latest`  
 `php yellow.php clean latest`  
-`php yellow.php user email@example.com horsebatterystaple`  
+`php yellow.php user email@example.com horsebattery`  
 `php yellow.php version`  
