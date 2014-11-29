@@ -1,5 +1,4 @@
-Yellow has an API for developers. Here's an example for the location API:
-http://demo.datenstrom.se/tests/location-api
+Yellow has an API for developers. Here's an location API example:
 
 Template `file system/templates/testlocationapi.php`:
 
@@ -41,3 +40,5 @@ Template: testlocationapi
 ---
 This page tests location API.
 ~~~~
+
+Have a look at the final result on the [demo server](http://demo.datenstrom.se/tests/location-api).
