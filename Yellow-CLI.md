@@ -1,4 +1,4 @@
-Yellow comes with a built-in command-line interface (CLI). 
+Yellow comes with a built-in command line interface (CLI). 
 
 ## Overview
 
