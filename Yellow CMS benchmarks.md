@@ -2,7 +2,7 @@ Yellow has debug information for developers. It also offers simple benchmarking.
 
 To enable debug mode open `system/core/core.php` and add `define("DEBUG", 1);`.
 
-Here some benchmarks on a MacBook Air. First line shows software version. Second line is a static build of the [demo server](http://demo.datenstrom.se/) with about 75 files. Third line is a [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt), time it takes Yellow to create one page. 
+Here some benchmarks on a MacBook Air. First line shows software version. Second line is a static build of the [demo server](http://demo.datenstrom.se/) with about 75 files. Third line is a [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt) and the time it takes Yellow to create one page. 
 
 ```
 Yellow 0.4.1
