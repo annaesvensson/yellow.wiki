@@ -3,7 +3,6 @@ Yellow has an [API for developers](https://github.com/markseu/yellowcms-extensio
 Template `file system/templates/testlocationapi.php`:
 
 ~~~~php
-<?php if(PHP_SAPI == "cli") $yellow->page->error(500, "Static website not supported!") ?>
 <?php $pages = $yellow->pages->index(true, true) ?>
 <?php $yellow->snippet("header") ?>
 <?php $yellow->snippet("sitename") ?>
