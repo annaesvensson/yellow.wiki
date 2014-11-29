@@ -9,6 +9,7 @@ Syntax: yellow.php build DIRECTORY [LOCATION]
         yellow.php version
 ~~~~
 
+## Commands
 **php yellow.php**  
 Show available commands
 
