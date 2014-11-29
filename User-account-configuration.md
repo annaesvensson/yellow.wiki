@@ -13,8 +13,8 @@ You can add a user account from the [command line](https://github.com/markseu/ye
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.
-3. Type the following line: `php yellow.php user email@example.com horsebatterystaple`  
-4. Now you can login with `email@example.com` and password `horsebatterystaple`.
+3. Type the following line: `php yellow.php user email@example.com horsebattery`  
+4. Now you can login with `email@example.com` and password `horsebattery`.
 
 ## Editing configuration
 
@@ -32,7 +32,7 @@ Most entries should be self-explaining, the password itself is stored as bcrypt 
 * **Email and password**: You can create user accounts with email and password
 * **Multiple languages**: You can set a language for each user
 * **Home pages**: You can set an individual home page for each user
-* **Login safety**: You can use http or https to log in
+* **Login safety**: You can use http or https, please use https if supported by your web hosting
 * **Password safety**: Passwords are stored with bcrypt per default 
 
 ## Advanced features
