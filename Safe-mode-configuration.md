@@ -1,4 +1,4 @@
-Here's how to use safe mode for your wiki or website.
+Here's how to use safe mode on your website.
 
 Open `system/config/config.ini` and change `parserSafeMode = 1`.
 
