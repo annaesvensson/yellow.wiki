@@ -137,7 +137,7 @@ gulp.task('images', function () {
 });
 
 
-//Watch for LESS, JS and Image changes and run the respective compilers automatically
+//Watch for changes and run the respective compilers automatically
 gulp.task('watch', function () {
   server.listen(35729, function(err){
 	if (err) return console.error(err);
