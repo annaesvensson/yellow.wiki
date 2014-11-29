@@ -95,6 +95,6 @@ Have a look at the final result in the [demo blog](https://demo.datenstrom.se/bl
 * [How to add an archive to your blog](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/blogarchive)
 * [How to add a tag cloud to your blog](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/blogtagcloud)
 
-### Links:
+## Tips
 
-* [The Beginner’s Guide to Successful Blogging](http://firstsiteguide.com/blogging-intro/)
+* [The beginner’s guide to successful blogging](http://firstsiteguide.com/blogging-intro/)
