@@ -18,7 +18,7 @@ Build static pages
 **php yellow.php clean DIRECTORY [LOCATION]**  
 Clean static pages
 
-**yellow.php stats [DAYS FILENAME]**  
+**php yellow.php stats [DAYS FILENAME]**  
 Create statistics (with the [Stats plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/stats))
 
 **php yellow.php user EMAIL PASSWORD [NAME LANGUAGE HOME]**  
