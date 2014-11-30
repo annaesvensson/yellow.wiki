@@ -1,6 +1,11 @@
 Learn how to make a website and design it the way you want. 
 
 ## Install website
+1. [Download Yellow](https://github.com/markseu/yellowcms/archive/master.zip) and unzip it.  
+2. Copy all files to your web hosting.  
+3. Open your website in a browser.
+
+## Creating pages
 TODO. [See Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md)
 
 ## Website features
