@@ -20,7 +20,7 @@ Now you can check your Dropbox status:
 ~/.dropbox/dropbox.py filestatus
 ~~~~
 
-Install Dropbox as a daemon to start automatically, see how this works on [Ubuntu Linux](http://ubuntuserverguide.com/2012/06/how-to-install-and-configure-dropbox-on-ubuntu-server-12-04.html).
+Set up Dropbox to start automatically, see how this works on [Ubuntu Linux](http://ubuntuserverguide.com/2012/06/how-to-install-and-configure-dropbox-on-ubuntu-server-12-04.html).
 
 ## Syncing files
 
@@ -30,10 +30,10 @@ The next step is to sync your files between the web server and your computer. Le
 ln -s /var/www/website ~/Dropbox/www/website
 ~~~~
 
-Open Dropbox website. Select the `www` folder, click on the 'Share' button and enter the email address of your main Dropbox account. Accept the request. Make a few changes and see how your website will be updated. It takes about 3-4 seconds until changes are synced.
+Open Dropbox website. Select the `www` folder, click on the 'Share' button and enter the email address of your main Dropbox account. Accept the request. Make a few changes and see how your website will be updated within seconds.
 
 ### Dropbox features
 * **syncing files**: You can edit your website on your computer 
 * **version control**: You can see when something was changed
 * **backup**: You can restore files that were accidentally deleted
-* **work offline**: Update files anywhere and sync later
+* **work offline**: Update files anywhere and sync them later
