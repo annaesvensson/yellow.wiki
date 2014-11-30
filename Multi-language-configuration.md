@@ -53,10 +53,10 @@ As a final step translate text lines in system/config folder. There should be on
 There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
 
 ## Multi language features
-* **default language**: You can select one default language for all pages
-* **language prefix**: Your URLs can have an optional language prefix 
-* **landing page**: You can automatically detect visitor's language
-* **admin friendly**: Your templates and snippets work unchanged
+* **Default language**: You can select one default language for all pages
+* **Language prefix**: Your URLs can have an optional language prefix 
+* **Landing page**: You can automatically detect visitor's language
+* **Admin friendly**: Your templates and snippets work unchanged
 * **SEO friendly**: Your website is search engine friendly and uses clean-URLs
 * **No database**: Everything is just files and folders.
 
