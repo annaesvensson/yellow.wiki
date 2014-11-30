@@ -14,7 +14,7 @@ wget -O ~/.dropbox/dropbox.py "https://www.dropbox.com/download?dl=packages/drop
 chmod +x ~/.dropbox/dropbox.py
 ~~~~
 
-Now you can check your Dropbox status:
+Check your Dropbox status:
 ~~~~
 ~/.dropbox/dropbox.py status
 ~/.dropbox/dropbox.py filestatus
