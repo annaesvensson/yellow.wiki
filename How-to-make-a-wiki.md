@@ -22,7 +22,7 @@ tempor incididunt ut labore et dolore magna pizza. Ut enim ad minim veniam,
 quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo. 
 ~~~~
 
-To create a new wiki page, add a new file to the wiki folder. Set `Title` and more settings at the top of an article. You can use `Tag` to group similar articles together. Here's another example:
+To create a new wiki page, add a new file to the wiki folder. Set `Title` and more settings at the top of a page. You can use `Tag` to group similar pages together. Here's another example:
 
 ~~~~
 ---
