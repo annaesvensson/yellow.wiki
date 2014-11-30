@@ -11,6 +11,7 @@ TODO. [See Yellow documentation](https://github.com/markseu/yellowcms-extensions
 ## Website features
 * **Markdown support** You can write pages in your favorite text editor
 * **Redirect page**: You can redirect a page to a new location
+* **Error page**: Your can show a page in case something is missing
 * **Static pages**: Your website can be served without CMS
 * **File manager**: You can update your website by creating files and folders
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
