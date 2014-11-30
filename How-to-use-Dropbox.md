@@ -30,7 +30,7 @@ The next step is to sync your files between the web server and your computer. Le
 ln -s /var/www/website ~/Dropbox/www/website
 ~~~~
 
-Open Dropbox website and select the www folder. Click on the share folder button and enter the email address of your main Dropbox account. Accept the request. Make a few changes in your website and see how your website will be updated. It takes about 3-4 seconds until changes are synced.
+Open Dropbox website. Select the `www` folder, click on the 'Share' button and enter the email address of your main Dropbox account. Accept the request. Make a few changes and see how your website will be updated. It takes about 3-4 seconds until changes are synced.
 
 ### Dropbox features
 * **syncing files**: You can edit your website on your computer 
