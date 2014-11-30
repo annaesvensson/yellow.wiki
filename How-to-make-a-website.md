@@ -1,7 +1,7 @@
 Learn how to make a website and design it the way you want. 
 
 ## Install website
-TODO
+TODO. [See Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md)
 
 ## Website features
 * **File manager**: You can update your website by creating files and folders
