@@ -8,7 +8,7 @@ TODO
 * **Markdown support** You can write pages in your favorite text editor
 * **Dropbox support** Your website can be synced with your computer
 * **Redirect page**: You can redirect a page to a new location
-* **Static pages**: Your website can be served without CMS, if you like
+* **Static pages**: Your website can be served without CMS
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
 * **SEO friendly**: Your website is search engine friendly and uses clean-URLs
 * **No database**: Everything is just files and folders.
