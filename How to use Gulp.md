@@ -26,10 +26,10 @@ gulp-autoprefixer:
 Parse CSS and add vendor prefixes to CSS rules
 
 gulp-bless: 
-CSS post-processor which splits CSS files suitably for Internet Explorer < 10
+Splits CSS files suitably for Internet Explorer < 10
 
 gulp-combine-media-queries:
-Combine matching media queries into one media query definition
+Combine media queries into one 
 
 gulp-concat:
 Concatenates files
