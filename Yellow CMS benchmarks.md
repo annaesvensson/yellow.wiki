@@ -8,7 +8,9 @@ Here some benchmarks on a MacBook Air, Intel Core i5 1.6 GHz. First line shows s
 Yellow 0.4.1
 YellowCommandline::buildStatic time:1041 ms
 Yellow::request time:6 ms
+```
 
+```
 Yellow 0.3.19
 YellowCommandline::buildStatic time:1310 ms
 Yellow::request time:6 ms
