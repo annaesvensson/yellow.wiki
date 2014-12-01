@@ -40,7 +40,7 @@ So far it's a static page. Let's add some dynamic content with help of the [Yell
 </html>
 ```
 
-Now let's add more to the template and split the content into divs. Usually a page contains a navigation and more information, as you can see the template is growing:
+Now let's add more to the template. Usually a page contains a navigation and more information, as you can see the template is growing bigger:
 
 ```php
 <html xmlns="http://www.w3.org/1999/xhtml">
