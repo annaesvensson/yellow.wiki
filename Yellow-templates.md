@@ -104,7 +104,7 @@ If you want breadcrumbs with a different separator, pass an argument to the snip
 ```
 There are [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets) you can download.
 
-## Accessing pages
+## Using pages
 There's more you can do with the [Yellow API](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/api.md). You can use `$yellow->pages` to access multiples pages. Here's how you can show all pages of a website:
 
 ```php
