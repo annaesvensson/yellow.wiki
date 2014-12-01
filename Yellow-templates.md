@@ -40,7 +40,7 @@ So far it's a static page. Let's add some dynamic content with help of the [Yell
 </html>
 ```
 
-Now let's add more to the template. Usually a page contains a navigation and more information, as you can see the template is growing bigger:
+Now let's add more to the template. Usually a page contains a sitename, navigation and more information:
 
 ```php
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -62,7 +62,7 @@ There are [templates](https://github.com/markseu/yellowcms-extensions/tree/maste
 
 ## Using snippets
 
-Template are getting bigger over time. You can put common functionality into own files called snippets and use them with `$yellow->snippet`. Here's an example:
+Template are getting bigger over time. That's why you can put common functionality into own files called snippets and use them with `$yellow->snippet`. Here's an example:
 
 ```php
 <?php $yellow->snippet("header") ?>
