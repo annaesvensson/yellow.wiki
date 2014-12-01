@@ -103,5 +103,8 @@ If you want to use breadcrumbs with a different separator, add an argument to th
 </div>
 <?php $yellow->snippet("footer") ?>
 ```
+Have a look at some of the existing snippets. There are [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets) you can download.
 
-Congratulations you are now an Yellow expert.
+## Congratulations
+
+Congratulations you are now an Yellow expert!
