@@ -76,17 +76,14 @@ There are [templates](https://github.com/markseu/yellowcms-extensions/tree/maste
 
 ## Using a snippet
 
-Snippets are pieces of code. You can re-use them and pass arguments to snippets. Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs) snippet:  
+Snippets are pieces of code. You can re-use them and pass arguments to snippets. Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs) snippet to the default template:  
 
 ```php
 <?php $yellow->snippet("header") ?>
 <?php $yellow->snippet("sitename") ?>
 <?php $yellow->snippet("navigation") ?>
 <?php $yellow->snippet("breadcrumbs") ?>
-<div class="content">
-<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
-<?php echo $yellow->page->getContent() ?>
-</div>
+<?php $yellow->snippet("content") ?>
 <?php $yellow->snippet("footer") ?>
 ```
 
@@ -97,10 +94,7 @@ If you want to use breadcrumbs with a different separator, add an argument to th
 <?php $yellow->snippet("sitename") ?>
 <?php $yellow->snippet("navigation") ?>
 <?php $yellow->snippet("breadcrumbs", ":") ?>
-<div class="content">
-<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
-<?php echo $yellow->page->getContent() ?>
-</div>
+<?php $yellow->snippet("content") ?>
 <?php $yellow->snippet("footer") ?>
 ```
 There are [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets) you can download.
