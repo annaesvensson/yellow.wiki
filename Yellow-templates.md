@@ -13,7 +13,7 @@ The output of pages is controlled with templates. There's a default language def
 
 This template consists of snippets. This makes it easier to re-use the same functionality.
 
-## Writing a template
+## Writing templates
 Let's start with a very basic example:
 
 ```php
@@ -74,7 +74,7 @@ The template is getting bigger over time. You can put common functionality into 
 
 There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
 
-## Using a snippet
+## Using snippets
 
 Snippets are pieces of code. You can re-use them in your templates. Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs) snippet to the default template:  
 
