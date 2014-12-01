@@ -105,7 +105,7 @@ If you want breadcrumbs with a different separator, pass an argument to the snip
 There are [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets) you can download.
 
 ## Accessing pages
-There's more you can do with the [Yellow API](). You can use `$yellow->pages` to access pages. Here's how you can show all pages:
+There's more you can do with the [Yellow API](). You can use `$yellow->pages` to access multiples pages. Here's how you can show all pages:
 
 ```php
 <?php $yellow->snippet("header") ?>
@@ -122,6 +122,28 @@ There's more you can do with the [Yellow API](). You can use `$yellow->pages` to
 </table>
 </div>
 <?php $yellow->snippet("footer") ?>
+```
+
+Since the content depends on multiple pages and can change anytime, let's add headers to the page:
+
+```php
+<?php $pages = $yellow->pages->index(true, true) ?>
+<?php $yellow->snippet("header") ?>
+<?php $yellow->snippet("sitename") ?>
+<?php $yellow->snippet("navigation") ?>
+<div class="content">
+<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
+<table>
+<?php foreach($pages as $page): ?>
+<tr>
+<td><a href="<?php echo $page->getLocation() ?>"><?php echo $page->getLocation() ?></a></td>
+</tr>
+<?php endforeach ?>
+</table>
+</div>
+<?php $yellow->snippet("footer") ?>
+<?php $yellow->page->header("Last-Modified: ".$pages->getModified(true)) ?>
+<?php $yellow->page->header("Cache-Control: max-age=60") ?>
 ```
 Have a look at the final result, with more information, on the [demo server](http://demo.datenstrom.se/tests/location-api).
 
