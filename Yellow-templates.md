@@ -123,7 +123,7 @@ There's more you can do with the [Yellow API](). You can use `$yellow->pages` to
 </div>
 <?php $yellow->snippet("footer") ?>
 ```
-You can see the result, plus more information, on the [demo server](http://demo.datenstrom.se/tests/location-api).
+Have a look at the final result, with more information, on the [demo server](http://demo.datenstrom.se/tests/location-api).
 
 ## Congratulations
 
