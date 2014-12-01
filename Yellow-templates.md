@@ -59,6 +59,8 @@ Now let's add more to the template. Usually a page contains a navigation and mor
 </html>
 ```
 
+The template is only getting bigger. You can put functionality into own files and use them with `$yellow->snippet`. Here's an example:
+
 ```php
 <?php $yellow->snippet("header") ?>
 <?php $yellow->snippet("sitename") ?>
