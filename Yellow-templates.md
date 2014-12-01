@@ -11,7 +11,7 @@ The output of pages is controlled with templates. There's a default language def
 <?php $yellow->snippet("footer") ?>
 ~~~~
 
-This template consists only of snippets. This makes it easier to re-use the same functionality.
+This template consists of snippets. This makes it easier to re-use the same functionality.
 
 ## Writing a template
 TODO
