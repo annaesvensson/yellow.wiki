@@ -76,7 +76,7 @@ There are [templates](https://github.com/markseu/yellowcms-extensions/tree/maste
 
 ## Using a snippet
 
-Snippets are pieces of code. You can re-use them and pass arguments to snippets. Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs) snippet to the default template:  
+Snippets are pieces of code. You can re-use them in your templates. Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs) snippet to the default template:  
 
 ```php
 <?php $yellow->snippet("header") ?>
@@ -87,7 +87,7 @@ Snippets are pieces of code. You can re-use them and pass arguments to snippets.
 <?php $yellow->snippet("footer") ?>
 ```
 
-If you want to use breadcrumbs with a different separator, add an argument to the snippet. Here's an example:  
+If you want to use breadcrumbs with a different separator, pass an argument to the snippet. Here's an example:  
 
 ```php
 <?php $yellow->snippet("header") ?>
