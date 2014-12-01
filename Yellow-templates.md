@@ -86,7 +86,7 @@ Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree
 <?php $yellow->snippet("footer") ?>
 ```
 
-If you want to use breadcrumbs with a different separator, pass an argument to the snippet:  
+If you want breadcrumbs with a different separator, pass an argument to the snippet:  
 
 ```php
 <?php $yellow->snippet("header") ?>
