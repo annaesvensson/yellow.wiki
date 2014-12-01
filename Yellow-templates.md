@@ -62,7 +62,7 @@ There are [templates](https://github.com/markseu/yellowcms-extensions/tree/maste
 
 ## Using snippets
 
-Template are getting bigger over time. That's why you can put common functionality into own files called snippets and use them with `$yellow->snippet`. Here's an example:
+Template are getting bigger over time. That's why you can put common functionality into files called snippets and use them with `$yellow->snippet`. Here's an example:
 
 ```php
 <?php $yellow->snippet("header") ?>
@@ -122,7 +122,7 @@ There's more you can do with the [Yellow API](). You can use `$yellow->pages` to
 <?php $yellow->snippet("footer") ?>
 ```
 
-Now the content depends on multiple pages and can change anytime. Let's add a few headers to the page:
+Now the content depends on multiple pages. Let's add the last-modified date to the page:
 
 ```php
 <?php $pages = $yellow->pages->index(true, true) ?>
@@ -138,7 +138,6 @@ Now the content depends on multiple pages and can change anytime. Let's add a fe
 </div>
 <?php $yellow->snippet("footer") ?>
 <?php $yellow->page->header("Last-Modified: ".$pages->getModified(true)) ?>
-<?php $yellow->page->header("Cache-Control: max-age=60") ?>
 ```
 Have a look at the final result, with more information, on the [demo server](http://demo.datenstrom.se/tests/location-api).
 
