@@ -62,7 +62,7 @@ There are [templates](https://github.com/markseu/yellowcms-extensions/tree/maste
 
 ## Using snippets
 
-Template are getting bigger over time. You can put common functionality into own files and use them with `$yellow->snippet`. Here's an example:
+Template are getting bigger over time. You can put common functionality into own files called snippets and use them with `$yellow->snippet`. Here's an example:
 
 ```php
 <?php $yellow->snippet("header") ?>
@@ -86,7 +86,7 @@ Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree
 <?php $yellow->snippet("footer") ?>
 ```
 
-If you want to use breadcrumbs with a different separator, pass an argument to the snippet. Here's an example:  
+If you want to use breadcrumbs with a different separator, pass an argument to the snippet:  
 
 ```php
 <?php $yellow->snippet("header") ?>
