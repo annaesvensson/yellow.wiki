@@ -51,7 +51,7 @@ Now let's add more to the template. Usually a page contains a navigation and mor
 <div class="sitename"><h1><?php echo $yellow->page->getHtml("sitename") ?></h1></div>
 <div class="navigation">Home Services About</div>
 <div class="content">
-<h1><?php echo $yellow->page->getHtml("title") ?></h1>
+<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
 <?php echo $yellow->page->getContent() ?>
 </div>
 <div class="footer">Made with Yellow</div>
@@ -66,7 +66,26 @@ The template is getting bigger over time. You can put common functionality into 
 <?php $yellow->snippet("sitename") ?>
 <?php $yellow->snippet("navigation") ?>
 <div class="content">
-<h1><?php echo $yellow->page->getHtml("title") ?></h1>
+<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
+<?php echo $yellow->page->getContent() ?>
+</div>
+<?php $yellow->snippet("footer") ?>
+
+```
+
+There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
+
+## Using a snippet
+
+Snippets are pieces of code. You can re-use them in templates and you can pass arguments to snippets. Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs) snippet:  
+
+```php
+<?php $yellow->snippet("header") ?>
+<?php $yellow->snippet("sitename") ?>
+<?php $yellow->snippet("navigation") ?>
+<?php $yellow->snippet("breadcrumbs") ?>
+<div class="content">
+<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
 <?php echo $yellow->page->getContent() ?>
 </div>
 <?php $yellow->snippet("footer") ?>
