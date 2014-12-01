@@ -1,4 +1,4 @@
-Yellow offers simple benchmarking.
+Yellow offers benchmarking to measure the performance of a website.
 
 Open `system/core/core.php` and add `define("DEBUG", 1);`.
 
