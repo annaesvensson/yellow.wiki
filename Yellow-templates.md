@@ -58,8 +58,11 @@ Now let's add more to the template. Usually a page contains a navigation and mor
 </body>
 </html>
 ```
+There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
 
-The template is getting bigger over time. You can put common functionality into own files and use them with `$yellow->snippet`. Here's an example:
+## Using snippets
+
+Template are getting bigger over time. You can put common functionality into own files and use them with `$yellow->snippet`. Here's an example:
 
 ```php
 <?php $yellow->snippet("header") ?>
@@ -72,11 +75,7 @@ The template is getting bigger over time. You can put common functionality into 
 <?php $yellow->snippet("footer") ?>
 ```
 
-There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
-
-## Using snippets
-
-Snippets are pieces of code. You can re-use them in your templates. Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs) snippet to the default template:  
+Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs) snippet:  
 
 ```php
 <?php $yellow->snippet("header") ?>
