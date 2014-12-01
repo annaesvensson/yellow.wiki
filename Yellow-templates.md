@@ -76,7 +76,7 @@ There are [templates](https://github.com/markseu/yellowcms-extensions/tree/maste
 
 ## Using a snippet
 
-Snippets are pieces of code. You can re-use them in templates and you can pass arguments to snippets. Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs) snippet:  
+Snippets are pieces of code. You can re-use them and pass arguments to snippets. Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs) snippet:  
 
 ```php
 <?php $yellow->snippet("header") ?>
