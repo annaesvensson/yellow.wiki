@@ -51,6 +51,6 @@ server {
 ```
 
 ## Nginx features
-* **Popular**: second most widely used web server for active websites in 2014
+* **Popular**: among the most used web servers
 * **High performance**: faster than Apache, especially under high load
 * **Low memory usage**: small memory consumption, ideal for static files 
