@@ -115,16 +115,14 @@ There's more you can do with the [Yellow API](). You can use `$yellow->pages` to
 <h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
 <table>
 <?php foreach($yellow->pages->index(true, true) as $page): ?>
-<tr>
-<td><a href="<?php echo $page->getLocation() ?>"><?php echo $page->getLocation() ?></a></td>
-</tr>
+<tr><td><?php echo $page->getLocation() ?></td></tr>
 <?php endforeach ?>
 </table>
 </div>
 <?php $yellow->snippet("footer") ?>
 ```
 
-Since the content depends on multiple pages and can change anytime, let's add headers to the page:
+Now the content depends on multiple pages and can change anytime. Let's add a few headers to the page:
 
 ```php
 <?php $pages = $yellow->pages->index(true, true) ?>
@@ -135,10 +133,7 @@ Since the content depends on multiple pages and can change anytime, let's add he
 <h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
 <table>
 <?php foreach($pages as $page): ?>
-<tr>
-<td><a href="<?php echo $page->getLocation() ?>"><?php echo $page->getLocation() ?></a></td>
-</tr>
-<?php endforeach ?>
+<tr><td><?php echo $page->getLocation() ?></td></tr><?php endforeach ?>
 </table>
 </div>
 <?php $yellow->snippet("footer") ?>
