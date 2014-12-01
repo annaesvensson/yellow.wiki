@@ -70,7 +70,6 @@ The template is getting bigger over time. You can put common functionality into 
 <?php echo $yellow->page->getContent() ?>
 </div>
 <?php $yellow->snippet("footer") ?>
-
 ```
 
 There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
@@ -89,7 +88,20 @@ Snippets are pieces of code. You can re-use them in templates and you can pass a
 <?php echo $yellow->page->getContent() ?>
 </div>
 <?php $yellow->snippet("footer") ?>
+```
 
+If you want to use breadcrumbs with a different separator, add an argument to the snippet. Here's an example:  
+
+```php
+<?php $yellow->snippet("header") ?>
+<?php $yellow->snippet("sitename") ?>
+<?php $yellow->snippet("navigation") ?>
+<?php $yellow->snippet("breadcrumbs", ":") ?>
+<div class="content">
+<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
+<?php echo $yellow->page->getContent() ?>
+</div>
+<?php $yellow->snippet("footer") ?>
 ```
 
 Congratulations you are now an Yellow expert.
