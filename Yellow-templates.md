@@ -50,7 +50,7 @@ Hello world!
 <h1><?php echo $yellow->page->getHtml("title") ?></h1>
 <?php echo $yellow->page->getContent() ?>
 </div>
-<div class="footer"><a href="http://datenstrom.se/yellow">Made with Yellow</a>.</div>
+<div class="footer">Made with Yellow</div>
 </body>
 </html>
 ```
