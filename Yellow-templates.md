@@ -122,7 +122,7 @@ Let's do more with the [Yellow API](https://github.com/markseu/yellowcms-extensi
 <?php $yellow->snippet("footer") ?>
 ```
 
-Now the content depends on multiple pages. Let's add the correct last-modified date to the page. Here's an example:
+Now the content depends on multiple pages. Here's how you add the correct last-modified date to the page:
 
 ```php
 <?php $pages = $yellow->pages->index(true, true) ?>
