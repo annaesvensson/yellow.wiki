@@ -26,3 +26,4 @@ TODO. [See Yellow documentation](https://github.com/markseu/yellowcms-extensions
 * [How to use Dropbox to sync your website](https://github.com/markseu/yellowcms/wiki/How%20to%20use%20Dropbox)
 * [How to add a user account to your website](https://github.com/markseu/yellowcms/wiki/User%20account%20configuration)
 * [How to restrict which users can edit your website](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
+* [How to write templates for your website](https://github.com/markseu/yellowcms/wiki/Yellow%20templates)
