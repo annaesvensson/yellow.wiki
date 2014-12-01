@@ -82,7 +82,10 @@ Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree
 <?php $yellow->snippet("sitename") ?>
 <?php $yellow->snippet("navigation") ?>
 <?php $yellow->snippet("breadcrumbs") ?>
-<?php $yellow->snippet("content") ?>
+<div class="content">
+<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
+<?php echo $yellow->page->getContent() ?>
+</div>
 <?php $yellow->snippet("footer") ?>
 ```
 
@@ -93,10 +96,33 @@ If you want breadcrumbs with a different separator, pass an argument to the snip
 <?php $yellow->snippet("sitename") ?>
 <?php $yellow->snippet("navigation") ?>
 <?php $yellow->snippet("breadcrumbs", ":") ?>
-<?php $yellow->snippet("content") ?>
+<div class="content">
+<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
+<?php echo $yellow->page->getContent() ?>
+</div>
 <?php $yellow->snippet("footer") ?>
 ```
 There are [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets) you can download.
+
+## Accessing pages
+There's much more you can do with the [Yellow API](). You can use `$yellow->pages` to access pages. Here's how you can show all pages:
+
+```php
+<?php $yellow->snippet("header") ?>
+<?php $yellow->snippet("sitename") ?>
+<?php $yellow->snippet("navigation") ?>
+<div class="content">
+<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
+<table>
+<?php foreach($yellow->pages->index(true, true) as $page): ?>
+<tr>
+<td><a href="<?php echo $page->getLocation() ?>"><?php echo $page->getLocation() ?></a></td>
+</tr>
+<?php endforeach ?>
+</table>
+</div>
+<?php $yellow->snippet("footer") ?>
+```
 
 ## Congratulations
 
