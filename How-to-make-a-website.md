@@ -10,14 +10,14 @@ The visual design of your blog is defined with themes. You can change the defaul
 ## Creating pages
 Have a look inside your home folder, it holds your home page. Open the file 'page.txt'. You'll see settings and text of the page. You can change `Title` and other setting at the top of a page. Here's an example:
 
-~~~~
+```
 ---
 Title: Home
 ---
 Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod 
 tempor incididunt ut labore et dolore magna pizza. Ut enim ad minim veniam, 
 quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo. 
-~~~~
+```
 
 Work in progress... [see Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md)
 
