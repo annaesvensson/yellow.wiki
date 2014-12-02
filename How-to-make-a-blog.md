@@ -12,7 +12,7 @@ The visual design of your blog is defined with themes. You can change the defaul
 
 Have a look inside your blog folder, it holds all your blog articles. Open the file '2013-04-07-blog-article.txt'. You'll see settings and text of the page. You can change `Title` and other setting at the top of a page. Here's an example:
 
-~~~~
+```
 ---
 Title: Blog article
 Published: 2013-04-07
@@ -22,11 +22,11 @@ Tag: Example
 Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod 
 tempor incididunt ut labore et dolore magna pizza. Ut enim ad minim veniam, 
 quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo. 
-~~~~
+```
 
 To create a new blog article, add a new file to the blog folder. Set `Published` and more settings at the top of an article. Dates should be written in the format [YYYY-MM-DD](http://en.wikipedia.org/wiki/ISO_8601). The publishing date will be used to sort blog articles. You can also use `Tag` to group similar articles together. Here's another example:
 
-~~~~
+```
 ---
 Title: Fika is good for you
 Published: 2013-06-01
@@ -37,11 +37,11 @@ Fika (*pronounced fee-kaa*) is a Swedish custom. It's a social coffee break
 where people gather to have a cup of coffee or tea together. Fika is such 
 an important part of life in Sweden that it is both a verb and a noun. 
 Do you fika?
-~~~~
+```
 
 Now let's add a video (with the [Youtube plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/youtube)):
 
-~~~~
+```
 ---
 Title: Fika is good for you
 Published: 2013-06-01
@@ -54,11 +54,11 @@ an important part of life in Sweden that it is both a verb and a noun.
 Do you fika?
 
 [youtube aS52d3hcHfs]
-~~~~
+```
 
 Let's show the video only when a visitor clicks on the blog article. We add `[--more--]` where we want the break:
 
-~~~~
+```
 ---
 Title: Fika is good for you
 Published: 2013-06-01
@@ -71,7 +71,7 @@ an important part of life in Sweden that it is both a verb and a noun.
 Do you fika? [--more--]
 
 [youtube aS52d3hcHfs]
-~~~~
+```
 
 Have a look at the final result in the [demo blog](https://demo.datenstrom.se/blog/).
 
