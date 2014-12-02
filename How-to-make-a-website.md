@@ -11,9 +11,9 @@ The visual design of your blog is defined with themes. You can change the defaul
 TODO. [See Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md)
 
 ## Website features
-* **Static pages**: Your website can be served without CMS
-* **Error page**: Your can show a page in case something is missing
+* **Error page**: Your can show an error page in case something is missing
 * **Redirect page**: You can redirect a page to a new location
+* **Static pages**: Your website can be served without CMS
 * **Markdown**: You can write pages in your favorite text editor
 * **Responsive**: Your website works on mobiles, tablets and any other device
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
