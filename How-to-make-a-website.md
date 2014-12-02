@@ -3,7 +3,7 @@ Learn how to make a website and make it look the way you want.
 ## Install website
 Download and install [Yellow](https://github.com/markseu/yellowcms/).  
 
-Your website is immediately available. The installation of Yellow comes with two pages, 'Home' and 'About'. They are just an example to get you started, change them as you like. Content is simply text files, there's no database. You can create your website by creating files and folders. All content folders are available on your website.
+Your website is immediately available. The installation of Yellow comes with two pages, 'Home' and 'About'. They are just an example to get you started, change them as you like. Content is simply text files, there's no database. You can create your website by creating files and folders.
 
 The visual design of your blog is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/).
 
