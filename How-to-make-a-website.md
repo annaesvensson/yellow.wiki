@@ -32,7 +32,7 @@ It shows the building blocks of a regular page. You can replace the navigation s
 <?php $yellow->snippet("footer") ?>
 ```
 
-You can also make your own navigation snippet. Let's add a Twitter and GitHub icon. We use icons from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin and the custom navigation snippet looks like this:
+You can also make your own navigation snippet. Let's add a Twitter and GitHub icon. We use icons from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin and the navigation snippet looks like this:
 
 ```php
 <div class="navigation">
