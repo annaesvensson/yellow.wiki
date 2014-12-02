@@ -1,7 +1,7 @@
 Learn how to make a website and design it the way you want. 
 
 ## Install website
-Download and install [Yellow](https://github.com/markseu/yellowcms/archive/master.zip).  
+Download and install [Yellow](https://github.com/markseu/yellowcms/).  
 
 The visual design of your blog is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/).
 
