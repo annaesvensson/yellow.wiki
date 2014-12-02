@@ -10,6 +10,19 @@ The visual design of your blog is defined with themes. You can change the defaul
 ## Creating pages
 TODO. [See Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md)
 
+## Adjusting navigation
+The website navigation is something that you might want to change. The navigation is automatically created from your content folders. The top-level navigation is shown at the top of a page. Open the file 'system/templates/default.php'. Here's an example:
+
+```
+<?php $yellow->snippet("header") ?>
+<?php $yellow->snippet("sitename") ?>
+<?php $yellow->snippet("navigation") ?>
+<?php $yellow->snippet("content") ?>
+<?php $yellow->snippet("footer") ?>
+``` 
+
+It shows the building blocks of a page.
+
 ## Website features
 * **Error page**: Your can show an error page in case something is missing
 * **Redirect page**: You can redirect a page to a new location
