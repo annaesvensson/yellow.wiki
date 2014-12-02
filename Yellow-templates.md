@@ -49,7 +49,7 @@ Now let's add more to the template. Usually a page contains a sitename, navigati
 </head>
 <body>
 <div class="sitename"><h1><?php echo $yellow->page->getHtml("sitename") ?></h1></div>
-<div class="navigation">Home Services About</div>
+<div class="navigation">Home About</div>
 <div class="content">
 <h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
 <?php echo $yellow->page->getContent() ?>
