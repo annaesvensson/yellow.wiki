@@ -1,6 +1,6 @@
 Yellow comes with a built-in command line interface. 
 
-## Overview
+## Commands
 ~~~~
 Syntax: yellow.php build DIRECTORY [LOCATION]
         yellow.php clean DIRECTORY [LOCATION]
@@ -9,7 +9,6 @@ Syntax: yellow.php build DIRECTORY [LOCATION]
         yellow.php version
 ~~~~
 
-## Commands
 **php yellow.php**  
 Show available commands
 
