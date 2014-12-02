@@ -1,9 +1,9 @@
 Learn how to make a website and design it the way you want. 
 
 ## Install website
-1. [Download Yellow](https://github.com/markseu/yellowcms/archive/master.zip) and unzip it.  
-2. Copy all files to your web hosting.  
-3. Open your website in a browser.
+Download and install [Yellow](https://github.com/markseu/yellowcms/archive/master.zip).  
+
+The visual design of your blog is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/).
 
 ## Creating pages
 TODO. [See Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md)
