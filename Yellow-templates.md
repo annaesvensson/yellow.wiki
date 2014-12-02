@@ -104,43 +104,6 @@ If you want breadcrumbs with a different separator, pass an argument to the snip
 ```
 There are [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets) you can download.
 
-## Using pages
-Let's do more with the [Yellow API](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/api.md). You can use `$yellow->pages` to access multiples pages. Here's how you show all pages of a website:
-
-```php
-<?php $yellow->snippet("header") ?>
-<?php $yellow->snippet("sitename") ?>
-<?php $yellow->snippet("navigation") ?>
-<div class="content">
-<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
-<table>
-<?php foreach($yellow->pages->index(true, true) as $page): ?>
-<tr><td><?php echo $page->getLocation() ?></td></tr>
-<?php endforeach ?>
-</table>
-</div>
-<?php $yellow->snippet("footer") ?>
-```
-
-Now the content depends on multiple pages. Here's how you add the correct last-modified date to the page:
-
-```php
-<?php $pages = $yellow->pages->index(true, true) ?>
-<?php $yellow->snippet("header") ?>
-<?php $yellow->snippet("sitename") ?>
-<?php $yellow->snippet("navigation") ?>
-<div class="content">
-<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
-<table>
-<?php foreach($pages as $page): ?>
-<tr><td><?php echo $page->getLocation() ?></td></tr><?php endforeach ?>
-</table>
-</div>
-<?php $yellow->snippet("footer") ?>
-<?php $yellow->page->header("Last-Modified: ".$pages->getModified(true)) ?>
-```
-Have a look at the final result, with more information, on the [demo server](http://demo.datenstrom.se/tests/location-api).
-
 ## Congratulations
 
 Congratulations you are now an Yellow expert!
