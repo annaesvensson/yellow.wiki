@@ -49,7 +49,7 @@ You can also make your own navigation snippet. Let's add a Twitter and GitHub ic
 Lot's of stuff you can do.
 
 ## Website features
-* **Error page**: Your can show an error page in case something is missing
+* **Error page**: Your can show an error page in case something is wrong
 * **Redirect page**: You can redirect a page to a new location
 * **Static pages**: Your website can be served without CMS
 * **Markdown**: You can write pages in your favorite text editor
