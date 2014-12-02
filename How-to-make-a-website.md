@@ -21,7 +21,16 @@ The website navigation is something that you might want to change. The navigatio
 <?php $yellow->snippet("footer") ?>
 ``` 
 
-It shows the building blocks of a page.
+It shows the building blocks of a page. You can replace the navigation snippet with another one. One possibility is the [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet, which shows pages one level below top-level navigation. Another possibility is the [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree) snippet, which can be used to create menus. You can also add more snippets, such as the [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch). Here is another example:
+
+```
+<?php $yellow->snippet("header") ?>
+<?php $yellow->snippet("sitename") ?>
+<?php $yellow->snippet("navigation") ?>
+<?php $yellow->snippet("navigationsearch") ?>
+<?php $yellow->snippet("content") ?>
+<?php $yellow->snippet("footer") ?>
+```
 
 ## Website features
 * **Error page**: Your can show an error page in case something is missing
