@@ -32,6 +32,20 @@ It shows the building blocks of a page. You can replace the navigation snippet w
 <?php $yellow->snippet("footer") ?>
 ```
 
+You can also make your own navigation snippet. Here's an example with Twitter and GitHub icon:
+
+```
+<div class="navigation">
+<ul>
+<?php foreach($yellow->pages->top() as $page): ?>
+<li><a<?php echo $page->isActive() ? " class=\"active\"" : "" ?> href="<?php echo $page->getLocation() ?>"><?php echo $page->getHtml("titleNavigation") ?></a></li>
+<?php endforeach ?>
+<li><a href="https://twitter.com/user"><i class="fa fa-twitter"></i></a></li>
+<li><a href="https://github.com/user"><i class="fa fa-github"></i></a></li>
+</ul>
+</div>
+```
+
 ## Website features
 * **Error page**: Your can show an error page in case something is missing
 * **Redirect page**: You can redirect a page to a new location
