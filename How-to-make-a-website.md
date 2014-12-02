@@ -13,7 +13,7 @@ TODO. [See Yellow documentation](https://github.com/markseu/yellowcms-extensions
 ## Adjusting navigation
 The website navigation is something that you might want to change. The navigation is automatically created from your content folders and shown at the top of a page. Open the file 'system/templates/default.php'. Here's an example:
 
-```
+```php
 <?php $yellow->snippet("header") ?>
 <?php $yellow->snippet("sitename") ?>
 <?php $yellow->snippet("navigation") ?>
@@ -23,7 +23,7 @@ The website navigation is something that you might want to change. The navigatio
 
 It shows the building blocks of a page. You can replace the navigation snippet with another one. One possibility is the [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree) snippet, which can be used to create menus. You can also add more snippets to a template, such as the [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) or is the [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet. Here's another example:
 
-```
+```php
 <?php $yellow->snippet("header") ?>
 <?php $yellow->snippet("sitename") ?>
 <?php $yellow->snippet("navigation") ?>
@@ -32,9 +32,9 @@ It shows the building blocks of a page. You can replace the navigation snippet w
 <?php $yellow->snippet("footer") ?>
 ```
 
-You can also make your own navigation snippet. Let's add a Twitter and GitHub icon. Let's take icons from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin, the navigation snippet looks like this:
+You can also make your own navigation snippet. Let's add a Twitter and GitHub icon. Let's take icons from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin, then the navigation snippet looks like this:
 
-```
+```php
 <div class="navigation">
 <ul>
 <?php foreach($yellow->pages->top() as $page): ?>
