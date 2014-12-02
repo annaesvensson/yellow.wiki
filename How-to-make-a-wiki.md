@@ -12,7 +12,7 @@ The visual design of your wiki is defined with themes. You can change the defaul
 
 Have a look inside your wiki folder, it holds all your wiki pages. Open the file 'wiki-page.txt'. You'll see settings and text of the page. You can change `Title` and other setting at the top of a page. Here's an example:
 
-~~~~
+```
 ---
 Title: Wiki page
 Tag: Example
@@ -20,11 +20,11 @@ Tag: Example
 Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod 
 tempor incididunt ut labore et dolore magna pizza. Ut enim ad minim veniam, 
 quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo. 
-~~~~
+```
 
 To create a new wiki page, add a new file to the wiki folder. Set `Title` and more settings at the top of a page. You can use `Tag` to group similar pages together. Here's another example:
 
-~~~~
+```
 ---
 Title: Wiki page
 Tag: Example
@@ -36,7 +36,7 @@ framework. Most people don't need all of these features. Let's concentrate
 on the essential aspects and tools that work together.
 
 Source: [Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/welcome.md)
-~~~~
+```
 
 Have a look at the final result in the [demo wiki](http://demo.datenstrom.se/wiki/wiki-page).
 
