@@ -4,33 +4,33 @@ Here's how to set up a website with multiple languages.
 
 The first option is the easiest, you translate only individual pages. This works well when you need just a few pages in a different language. There's a default language defined in file `system/config/config.ini`. A different language can be defined in the settings of a page, for example `Language: en` defines English language. Here's an example:
 
-~~~~
+```
 ---
 Title: About us
 Language: en
 ---
 Birds of a feather flock together.
-~~~~
+```
 
 Let's translate it to German:
 
-~~~~
+```
 ---
 Title: Über uns
 Language: de
 ---
 Wo zusammenwächst was zusammen gehört.
-~~~~
+```
 
 Now translate it to French:
 
-~~~~
+```
 ---
 Title: À propos de nous
 Language: fr
 ---
 Oiseaux du même plumage volent ensemble.
-~~~~
+```
 
 ## Whole website
 

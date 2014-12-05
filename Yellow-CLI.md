@@ -1,13 +1,13 @@
 Yellow comes with a built-in command line interface. 
 
 ## Commands
-~~~~
+```
 Syntax: yellow.php build DIRECTORY [LOCATION]
         yellow.php clean DIRECTORY [LOCATION]
         yellow.php stats [DAYS FILENAME]
         yellow.php user EMAIL PASSWORD [NAME LANGUAGE HOME]
         yellow.php version
-~~~~
+```
 
 **php yellow.php**  
 Show available commands
