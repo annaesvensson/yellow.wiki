@@ -22,7 +22,7 @@ quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
 Work in progress... [see Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md)
 
 ## Adjusting navigation and footer
-Let's see how a website is put together. Open the file `system/templates/default.php`. It shows the building blocks of a regular page. Here's the default template:
+Let's see how a website is put together. Open the file `system/templates/default.php`. It shows the building blocks of a regular page. Here's an example:
 
 ```php
 <?php $yellow->snippet("header") ?>
@@ -33,7 +33,7 @@ Let's see how a website is put together. Open the file `system/templates/default
 ``` 
 
 At the top of your website is the navigation, it's created from your content folders. 
-You can replace the navigation. There's a [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree), [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) and [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet you can download. You can also make your own navigation snippet. Let's add a Twitter and GitHub icon from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin:
+You can replace the navigation with the [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree), [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) or [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet. You can also make your own navigation snippet. Let's add a Twitter and GitHub icon from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin:
 
 ```php
 <div class="navigation">
@@ -63,7 +63,8 @@ On the bottom of your website is the footer, it shows the sitename and more info
 Have a look at the [demo server](http://demo.datenstrom.se/).
 
 ## Website features
-* **Multiple templates**: You can use multiple templates
+* **Multiple templates**: You can create small web pages, blogs and wikis
+* **Multiple themes**: You can can create pages with different designs
 * **Redirect page**: You can redirect a page to a new location
 * **Markdown**: You can write pages in your favorite text editor
 * **Responsive**: Your website works on mobiles, tablets and any other device
