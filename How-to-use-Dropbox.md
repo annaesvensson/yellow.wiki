@@ -5,7 +5,7 @@ Requirements: You need a web server with SSH access and install permissions. Thi
 
 Download and install the [Dropbox Linux version](https://www.dropbox.com/install?os=lnx).
 
-If you're running Dropbox for the first time on your server, you will be asked to copy and paste a link in a web browser. This will connect your server to a Dropbox account. It's best to create a new Dropbox account for your server, do not use your main Dropbox account or all files will be synced. Once you connected your account it will be synced with the `~/Dropbox` folder on the server.
+If you're running Dropbox for the first time on your server, you will be asked to copy and paste a link in a web browser. This will connect your server to a Dropbox account. It's best to create a new Dropbox account for your server. Do not use your main Dropbox account or all files will be synced. Once you connected your account it will be synced with the `~/Dropbox` folder on the server.
 
 Install the command line client:
 ```
