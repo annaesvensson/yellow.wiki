@@ -1,9 +1,9 @@
 Learn how to use Gulp and automate things you do often.
 
 ## Install gulp
-Requirements: You need a web server with SSH access and install permissions. This does not work on a shared web hosting. If unsure, check with your web hosting provider.
-
 Download and install [node.js](http://nodejs.org/).
+
+Requirements: You need a web server with SSH access and install permissions. This does not work on a shared web hosting. If unsure, check with your web hosting provider.
 
 Install gulp on your server:
 ```
