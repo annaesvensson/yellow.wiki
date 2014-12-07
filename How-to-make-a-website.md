@@ -22,7 +22,7 @@ quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
 Work in progress... [see Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md)
 
 ## Adjusting navigation
-The website navigation is automatically created from your content folders. Here's how to adjust the navigation to your website. Open the file 'system/templates/default.php'. It shows the building blocks of a regular page: 
+The website navigation is automatically created from your content folders. Here's how to adjust the navigation to your website. Open the file `system/templates/default.php`. It shows the building blocks of a regular page: 
 
 ```php
 <?php $yellow->snippet("header") ?>
@@ -32,7 +32,7 @@ The website navigation is automatically created from your content folders. Here'
 <?php $yellow->snippet("footer") ?>
 ``` 
 
-You can replace the navigation snippet. There's the [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree) snippet, [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) and [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet. Here's a navigation with additional search bar:
+You can replace the navigation snippet. There's the [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree), [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) and [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet that you can download. Here's a navigation with additional search bar:
 
 ```php
 <?php $yellow->snippet("header") ?>
