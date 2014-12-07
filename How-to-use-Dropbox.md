@@ -20,7 +20,7 @@ Check your Dropbox status:
 ~/.dropbox/dropbox.py filestatus
 ```
 
-Create a folder for your websites:
+Create a Dropbox website folder:
 ```
 mkdir ~/Dropbox/www
 ```
