@@ -32,7 +32,7 @@ The website navigation is automatically created from your content folders. Here'
 <?php $yellow->snippet("footer") ?>
 ``` 
 
-You can replace the navigation. There's a [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree), [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) and [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet you can download. Here's a navigation with additional search bar:
+You can replace the navigation. There's a [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree), [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) and [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet you can download. Here's a navigation with search bar:
 
 ```php
 <?php $yellow->snippet("header") ?>
