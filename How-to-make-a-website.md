@@ -21,7 +21,7 @@ quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
 
 Work in progress... [see Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md)
 
-## Adjusting navigation
+## Adjusting navigation and footer
 The website navigation is automatically created from your content folders. Here's how to adjust the navigation to your website. Open the file `system/templates/default.php`. It shows the building blocks of a regular page: 
 
 ```php
@@ -32,7 +32,7 @@ The website navigation is automatically created from your content folders. Here'
 <?php $yellow->snippet("footer") ?>
 ``` 
 
-You can replace the navigation. There's a [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree), [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) and [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet you can download. You can make your own navigation. Let's make one with Twitter and GitHub icon from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin. Here's an example:
+You can replace the navigation. There's a [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree), [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) and [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet you can download. You can also make your own navigation. Let's make one with Twitter and GitHub icon from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin:
 
 ```php
 <div class="navigation">
@@ -44,6 +44,19 @@ You can replace the navigation. There's a [navigationtree](https://github.com/ma
 <li><a href="https://github.com/user"><i class="fa fa-github"></i></a></li>
 </ul>
 </div>
+```
+
+On the bottom of your website is a footer. You can make your own footer and add more information. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer. Here's an example:
+
+```php
+<div class="footer">
+<a href="<?php echo $yellow->page->base."/" ?>">&copy; 2014 <?php echo $yellow->page->getHtml("sitename") ?></a>.
+<a href="<?php echo $yellow->page->base."/sitemap/" ?>">Sitemap</a>. 
+<a href="http://datenstrom.se/yellow">Made with Yellow</a>.
+</div>
+</div>
+</body>
+</html>
 ```
 
 There's lots of stuff you can do. Have a look at the [demo server](http://demo.datenstrom.se/).
