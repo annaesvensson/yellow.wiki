@@ -46,7 +46,7 @@ You can replace the navigation. There's a [navigationtree](https://github.com/ma
 </div>
 ```
 
-On the bottom of your website is a footer, it shows the sitename and a link to Yellow. You can make your own footer and add more information. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer snippet. Here's an example:
+On the bottom of your website is a footer, it shows the sitename and more information. You can make your own footer. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer snippet. Here's an example:
 
 ```php
 <div class="footer">
