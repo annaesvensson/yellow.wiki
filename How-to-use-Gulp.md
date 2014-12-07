@@ -5,7 +5,7 @@ Requirements: You need a web server with SSH access and install permissions. Thi
 
 Download and install [node.js](http://nodejs.org/).
 
-Download and install [gulp.js](http://gulpjs.com/):
+Download and install gulp:
 ```
 npm install gulp -g
 ```
