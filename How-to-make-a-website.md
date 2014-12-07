@@ -32,7 +32,7 @@ The website navigation is automatically created from your content folders. Here'
 <?php $yellow->snippet("footer") ?>
 ``` 
 
-You can replace the navigation. There's a [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree), [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) and [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet you can download. You can also make your own navigation. Let's make one with Twitter and GitHub icon from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin:
+You can replace the navigation. There's a [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree), [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) and [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet you can download. You can also make your own navigation snippet. Let's make one with Twitter and GitHub icon from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin:
 
 ```php
 <div class="navigation">
@@ -46,7 +46,7 @@ You can replace the navigation. There's a [navigationtree](https://github.com/ma
 </div>
 ```
 
-On the bottom of your website is a footer. You can make your own footer and add more information. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer. Here's an example:
+On the bottom of your website is a footer, it shows the sitename and a link. You can make your own footer and add more information. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer snippet. Here's an example:
 
 ```php
 <div class="footer">
