@@ -22,7 +22,7 @@ quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
 Work in progress... [see Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md)
 
 ## Adjusting navigation and footer
-The website navigation is automatically created from your content folders. Here's how to adjust the navigation to your website. Open the file `system/templates/default.php`. It shows the building blocks of a regular page: 
+Let's see how your website is put together. Open the file `system/templates/default.php`. It shows the building blocks of a regular page. Here's the default template:
 
 ```php
 <?php $yellow->snippet("header") ?>
@@ -32,6 +32,7 @@ The website navigation is automatically created from your content folders. Here'
 <?php $yellow->snippet("footer") ?>
 ``` 
 
+On the top of your website is the navigation, it is automatically created from your content folders. 
 You can replace the navigation. There's a [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree), [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) and [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet you can download. You can also make your own navigation snippet. Let's make one with Twitter and GitHub icon from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin:
 
 ```php
@@ -46,7 +47,7 @@ You can replace the navigation. There's a [navigationtree](https://github.com/ma
 </div>
 ```
 
-On the bottom of your website is a footer, it shows the sitename and more information. You can make your own footer. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer snippet. Here's an example:
+On the bottom of your website is the footer, it shows the sitename and more information. You can make your own footer. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer snippet. Here's an example:
 
 ```php
 <div class="footer">
@@ -59,7 +60,7 @@ On the bottom of your website is a footer, it shows the sitename and more inform
 </html>
 ```
 
-There's lots of stuff you can do. Have a look at the [demo server](http://demo.datenstrom.se/).
+Have a look at the [demo server](http://demo.datenstrom.se/).
 
 ## Website features
 * **Error page**: Your can show an error page in case something is wrong
