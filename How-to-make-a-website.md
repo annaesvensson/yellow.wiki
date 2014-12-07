@@ -43,7 +43,7 @@ You can replace the navigation snippet. There's a [navigationtree](https://githu
 <?php $yellow->snippet("footer") ?>
 ```
 
-You can also make your own navigation snippet. Let's add a Twitter and GitHub icon from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome). The navigation snippet looks like this:
+You can also make your own navigation snippet. Let's add a Twitter and GitHub icon from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin. The custom navigation snippet looks like this:
 
 ```php
 <div class="navigation">
