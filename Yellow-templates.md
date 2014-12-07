@@ -40,7 +40,7 @@ So far it's a static HTML page. Let's add some dynamic content with help of the 
 </html>
 ```
 
-Now let's add more to the template. Usually a page contains a sitename, navigation and more information:
+Now let's add more to the template. Usually a page contains a sitename, navigation and further information:
 
 ```php
 <html xmlns="http://www.w3.org/1999/xhtml">
