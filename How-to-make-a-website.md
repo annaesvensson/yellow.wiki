@@ -22,7 +22,7 @@ quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
 Work in progress... [see Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md)
 
 ## Adjusting navigation
-The website navigation is one of the first thing that people want to change. The navigation is automatically created from your content folders. Open the file 'system/templates/default.php'. Here's an example:
+The website navigation is automatically created from your content folders. Here's how to adjust the navigation to your website. Open the file 'system/templates/default.php'. It shows the building blocks of a regular page: 
 
 ```php
 <?php $yellow->snippet("header") ?>
@@ -32,7 +32,7 @@ The website navigation is one of the first thing that people want to change. The
 <?php $yellow->snippet("footer") ?>
 ``` 
 
-It shows the building blocks of a regular page. You can replace the navigation snippet with another one. One possibility is the [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree) snippet, which can be used to create menus. You can also add more snippets to a template, such as the [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) or [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet. Here's another example:
+You can replace the navigation snippet. There's the [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree) snippet, [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) and [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet. Here's a navigation with additional search bar:
 
 ```php
 <?php $yellow->snippet("header") ?>
@@ -43,7 +43,7 @@ It shows the building blocks of a regular page. You can replace the navigation s
 <?php $yellow->snippet("footer") ?>
 ```
 
-You can also make your own navigation snippet. Let's add a Twitter and GitHub icon. We use icons from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin and the navigation snippet looks like this:
+You can also make your own navigation snippet. Let's add a Twitter and GitHub icon from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome). The navigation snippet looks like this:
 
 ```php
 <div class="navigation">
