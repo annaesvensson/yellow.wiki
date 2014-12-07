@@ -22,7 +22,7 @@ quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
 Work in progress... [see Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md)
 
 ## Adjusting navigation
-The website navigation is something that you might want to change. The navigation is automatically created from your content folders and shown at the top of a page. Open the file 'system/templates/default.php'. Here's an example:
+The website navigation is one of the first thing that people want to change. The navigation is automatically created from your content folders. Open the file 'system/templates/default.php'. Here's an example:
 
 ```php
 <?php $yellow->snippet("header") ?>
@@ -62,7 +62,6 @@ Lot's of stuff you can do.
 ## Website features
 * **Error page**: Your can show an error page in case something is wrong
 * **Redirect page**: You can redirect a page to a new location
-* **Static pages**: Your website can be served without CMS
 * **Markdown**: You can write pages in your favorite text editor
 * **Responsive**: Your website works on mobiles, tablets and any other device
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
