@@ -20,6 +20,11 @@ Check your Dropbox status:
 ~/.dropbox/dropbox.py filestatus
 ```
 
+Create a folder for your websites:
+```
+mkdir ~/Dropbox/www
+```
+
 Set up Dropbox to start automatically, see how this works on [Ubuntu Linux](http://ubuntuserverguide.com/2012/06/how-to-install-and-configure-dropbox-on-ubuntu-server-12-04.html).
 
 ## Syncing files
