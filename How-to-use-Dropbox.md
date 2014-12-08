@@ -37,7 +37,7 @@ ln -s /var/www/website ~/Dropbox/www/website
 Open Dropbox website. Select the `www` folder, click on the 'Share' button and enter the email address of your main Dropbox account. Accept the request. Make a few changes and see how your website will be updated within seconds.
 
 ### Dropbox features
-* **Syncing files**: You can edit your website from any computer 
+* **Syncing files**: You can edit your website from any computer, no FTP needed
 * **Version control**: You can see when something has changed
 * **Backup**: You can restore files that were accidentally deleted
 * **Work offline**: Update files anywhere and sync them later
