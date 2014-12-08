@@ -64,7 +64,7 @@ Now let's add more to the template. Usually a page contains a navigation and a f
 </html>
 ```
 
-Let's show a better navigation with help of the [Yellow API](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/api.md). You can use `$yellow->pages` to access multiple pages:
+Let's show a better navigation with help of the [Yellow API](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/api.md):
 
 ```php
 <html xmlns="http://www.w3.org/1999/xhtml">
