@@ -49,7 +49,12 @@ Now let's add more to the template. Usually a page contains a navigation and a f
 </head>
 <body>
 <div class="sitename">Website</div>
-<div class="navigation">Home About</div>
+<div class="navigation">
+<ul>
+<li>Home</li> 
+<li<About</li>
+</ul>
+</div>
 <div class="content">
 <h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
 <?php echo $yellow->page->getContent() ?>
@@ -59,7 +64,7 @@ Now let's add more to the template. Usually a page contains a navigation and a f
 </html>
 ```
 
-Let's show a navigation with help of the Yellow API:
+Let's show a better navigation with help of the Yellow API:
 
 ```php
 <html xmlns="http://www.w3.org/1999/xhtml">
