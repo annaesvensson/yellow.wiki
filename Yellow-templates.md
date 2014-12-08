@@ -71,7 +71,8 @@ Let's show a navigation with help of the Yellow API:
 <div class="navigation">
 <ul>
 <?php foreach($yellow->pages->top() as $page): ?>
-<li><a<?php echo href="<?php echo $page->getLocation() ?>"><?php echo $page->getHtml("titleNavigation") ?></a></li>
+<li><a href="<?php echo $page->getLocation() ?>">
+    <?php echo $page->getHtml("titleNavigation") ?></a></li>
 <?php endforeach ?>
 </ul>
 </div>
