@@ -93,7 +93,7 @@ There are [templates](https://github.com/markseu/yellowcms-extensions/tree/maste
 
 ## Using snippets
 
-Template are getting bigger over time. That's why you can put common functionality into files called snippets and use them with `$yellow->snippet`. Here's an example:
+Template are getting bigger over time. That's why you can break them up into smaller files called snippets and use them with `$yellow->snippet`. Here's an example:
 
 ```php
 <?php $yellow->snippet("header") ?>
