@@ -27,7 +27,7 @@ Hello world!
 </html>
 ```
 
-So far it's a static HTML page. Let's add some dynamic content with help of the [Yellow API](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/api.md). You can use `$yellow->page` to replace the hardcoded page title and content:
+So far it's a static HTML page. Let's add dynamic content with help of the [Yellow API](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/api.md). You can use `$yellow->page` to replace the hardcoded page title and content:
 
 ```php
 <html xmlns="http://www.w3.org/1999/xhtml">
