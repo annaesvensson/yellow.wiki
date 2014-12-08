@@ -52,7 +52,7 @@ Now let's add more to the template. Usually a page contains a navigation and a f
 <div class="navigation">
 <ul>
 <li>Home</li> 
-<li<About</li>
+<li><About</li>
 </ul>
 </div>
 <div class="content">
