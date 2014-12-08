@@ -48,7 +48,7 @@ Now let's add more to the template. Usually a page contains a navigation and a f
 <title><?php echo $yellow->page->getHtml("title") ?></title>
 </head>
 <body>
-<div class="sitename"><h1>Website</h1></div>
+<div class="sitename">Website</div>
 <div class="navigation">Home About</div>
 <div class="content">
 <h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
