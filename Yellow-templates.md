@@ -58,6 +58,32 @@ Now let's add more to the template. Usually a page contains a navigation and a f
 </body>
 </html>
 ```
+
+Let's show a navigation with help of the Yellow API:
+
+```php
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title><?php echo $yellow->page->getHtml("title") ?></title>
+</head>
+<body>
+<div class="sitename">Website</div>
+<div class="navigation">
+<ul>
+<?php foreach($yellow->pages->top() as $page): ?>
+<li><a<?php echo href="<?php echo $page->getLocation() ?>"><?php echo $page->getHtml("titleNavigation") ?></a></li>
+<?php endforeach ?>
+</ul>
+</div>
+<div class="content">
+<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
+<?php echo $yellow->page->getContent() ?>
+</div>
+<div class="footer">Made with Yellow</div>
+</body>
+</html>
+```
+
 There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
 
 ## Using snippets
