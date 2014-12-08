@@ -48,11 +48,10 @@ Now let's add more to the template. Usually a page contains a navigation and a f
 <title><?php echo $yellow->page->getHtml("title") ?></title>
 </head>
 <body>
-<div class="sitename">Website</div>
 <div class="navigation">
 <ul>
 <li>Home</li> 
-<li><About</li>
+<li>About</li>
 </ul>
 </div>
 <div class="content">
@@ -72,11 +71,10 @@ Let's show a better navigation with help of the [Yellow API](https://github.com/
 <title><?php echo $yellow->page->getHtml("title") ?></title>
 </head>
 <body>
-<div class="sitename">Website</div>
 <div class="navigation">
 <ul>
 <?php foreach($yellow->pages->top() as $page): ?>
-<li><?php echo $page->getHtml("title") ?></li>
+<li><?php echo $page->getHtml("titleNavigation") ?></li>
 <?php endforeach ?>
 </ul>
 </div>
