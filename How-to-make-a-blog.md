@@ -12,7 +12,7 @@ The visual design of your blog is defined with themes. You can change the defaul
  
 ## Writing blog articles
 
-Have a look inside your blog folder, it holds all your blog articles. Open the file `2013-04-07-blog-article.txt`. You'll see settings and text of the page. You can change `Title` and other setting at the top of a page. Here's an example:
+Have a look inside your content folder, there's a blog folder with all your blog articles. Open the file `2013-04-07-blog-article.txt`. You'll see settings and text of the page. You can change `Title` and other setting at the top of a page. Here's an example:
 
 ```
 ---
