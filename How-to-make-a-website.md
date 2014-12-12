@@ -10,7 +10,7 @@ The main configuration for your website is file `system/config/config.ini`. You 
 The visual design of your website is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/). 
 
 ## Creating pages
-Have a look inside your home folder, it holds your home page. Open the file `page.txt`. You'll see settings and text of the page. You can change `Title` and other setting at the top of a page. Here's an example:
+Have a look inside your content folder, there's a home folder with your home page. Open the file `page.txt`. You'll see settings and text of the page. You can change `Title` and other setting at the top of a page. Here's an example:
 
 ```
 ---
