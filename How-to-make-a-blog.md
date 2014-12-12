@@ -6,7 +6,7 @@ Download and install the [Yellow blog extension](https://github.com/markseu/yell
 
 Your blog is available as `http://website/blog/` or `http://website/`, depending on how you configure your content folder. If you want the blog on your home page, rename the blog folder to '1-blog' and delete '1-home'. If there's no home folder then the first content folder will be used as home page.
 
-The main configuration for your website is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. 
+The main configuration for your blog is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. 
 
 The visual design of your blog is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/).
  
