@@ -5,7 +5,7 @@ Download and install [Yellow](https://github.com/markseu/yellowcms/).
 
 Your website is immediately available. The installation of Yellow comes with two pages, 'Home' and 'About'. They are just an example to get you started, change them as you like. Content is simply text files, there's no database. You can create your website by creating files and folders.
 
-The main configuration for your website is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. 
+The main configuration for your website is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
 
 The visual design of your website is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/). 
 
