@@ -10,7 +10,7 @@ The visual design of your wiki is defined with themes. You can change the defaul
 
 ## Writing wiki pages
 
-Have a look inside your wiki folder, it holds all your wiki pages. Open the file 'wiki-page.txt'. You'll see settings and text of the page. You can change `Title` and other setting at the top of a page. Here's an example:
+Have a look inside your wiki folder, it holds all your wiki pages. Open the file `wiki-page.txt`. You'll see settings and text of the page. You can change `Title` and other setting at the top of a page. Here's an example:
 
 ```
 ---
