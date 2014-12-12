@@ -6,7 +6,7 @@ Download and install the [Yellow wiki extension](https://github.com/markseu/yell
 
 Your wiki is available as `http://website/wiki/` or `http://website/`, depending on how you configure your content folder. If you want the wiki on your home page, rename the wiki folder to '1-wiki' and delete '1-home'. If there's no home folder then the first content folder will be used as home page.
 
-The main configuration for your wiki is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. 
+The main configuration for your wiki is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
 
 The visual design of your wiki is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/).
 
