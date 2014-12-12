@@ -38,7 +38,7 @@ on the essential aspects and tools that work together.
 Source: [Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/welcome.md)
 ```
 
-Have a look at the final result in the [demo wiki](http://demo.datenstrom.se/wiki/wiki-page).
+Have a look at the final result in the [demo wiki](http://demo.datenstrom.se/wiki/).
 
 ## Wiki features
 * **Recent changes**: You can show pages sorted by last modified date
