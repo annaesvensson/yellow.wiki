@@ -1,4 +1,4 @@
-Yellow is made by people like you and me.  
+Yellow is made by a team.  
 
 ## Thank you for contributing!
 
@@ -6,7 +6,7 @@ Everything is open source, made by the people who use Yellow. Development and im
 
 * [Сергей Ворон](https://github.com/vorons), documentation
 * [Diogo Costa](https://github.com/diogocostaw), translation
-* [dcschmid](https://github.com/dcschmid), documentation
+* [Daniel Schmid](https://github.com/dcschmid), documentation
 * [Dominik Wilkowski](https://github.com/dominikwilkowski), core
 * [Jimmy Ofisia](https://github.com/merdekaataoemati), feedback
 * [Mark Seuffert](https://github.com/markseu), core
@@ -15,4 +15,5 @@ Everything is open source, made by the people who use Yellow. Development and im
 
 ## Make Yellow better
 
-We are always looking for people to help make Yellow better. See [Yellow issues](https://github.com/markseu/yellowcms/issues).
+We are looking for people to help make Yellow better.  
+See [Yellow issues](https://github.com/markseu/yellowcms/issues) and send [pull requests](https://help.github.com/articles/using-pull-requests/) for improvements.
