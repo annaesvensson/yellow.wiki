@@ -8,4 +8,4 @@ TODO
 
 ## Helping Yellow
 
-We are always looking for people to help make Yellow better. See current [issues on Github](https://github.com/markseu/yellowcms/issues).
+We are always looking for people to help make Yellow better. See [Yellow issues](https://github.com/markseu/yellowcms/issues).
