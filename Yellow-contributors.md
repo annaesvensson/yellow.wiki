@@ -5,11 +5,11 @@ Yellow is made by the people who use it.
 Everything is open source, made by the people who use Yellow. All development and improvements depend on people like you. Please consider contributing to the project, it keeps the project vibrant and alive. Here's a list of contributors:
 
 * [Сергей Ворон](https://github.com/vorons), documentation
-* [diogocostaw](https://github.com/diogocostaw), documentation
+* [diogocostaw](https://github.com/diogocostaw), translation
 * [dcschmid](https://github.com/dcschmid), documentation
 * [Dominik Wilkowski](https://github.com/dominikwilkowski), core
 * [Mark Seuffert](https://github.com/markseu), core
-* [Nibreh](https://github.com/nibreh), documentation
+* [Nibreh](https://github.com/nibreh), translation
 * [David Fehrmann](https://github.com/wunderfeyd), core
 
 ## Helping Yellow
