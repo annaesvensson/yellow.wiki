@@ -1,4 +1,4 @@
-Yellow is made by the people who use it.  
+Yellow is made by people like you and me.  
 
 ## Thank you for contributing!
 
@@ -13,6 +13,6 @@ Everything is open source, made by the people who use Yellow. All development an
 * [Nibreh](https://github.com/nibreh), translation
 * [David Fehrmann](https://github.com/wunderfeyd), core
 
-## Helping Yellow
+## Make Yellow better
 
 We are always looking for people to help make Yellow better. See [Yellow issues](https://github.com/markseu/yellowcms/issues).
