@@ -18,7 +18,7 @@ Welcome to the Yellow wiki!
 
 * [Yellow CLI](Yellow CLI)
 * [Yellow CMS benchmarks](Yellow CMS benchmarks)
-* [Yellow contributors]Yellow contributors)
+* [Yellow contributors](Yellow contributors)
 * [Yellow templates](Yellow templates)
 
 For more information see [Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md). 
