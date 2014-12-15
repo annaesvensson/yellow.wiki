@@ -88,7 +88,6 @@ Have a look at the final result in the [demo blog](https://demo.datenstrom.se/bl
 * **No database**: Everything is just files and folders.
 
 ## Advanced features
-* [How to make a draft page](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/draft)
 * [How to add comments to your articles](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/disqus)
 * [How to add a feed to your articles](https://github.com/markseu/yellowcms-extensions/tree/master/templates/feed)
 * [How to add a sitemap to your articles](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap)
@@ -96,3 +95,4 @@ Have a look at the final result in the [demo blog](https://demo.datenstrom.se/bl
 * [How to add a contact page to your blog](https://github.com/markseu/yellowcms-extensions/tree/master/templates/contact)
 * [How to add an archive to your blog](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/blogarchive)
 * [How to add a tag cloud to your blog](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/blogtagcloud)
+* [How to make a draft page](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/draft)
