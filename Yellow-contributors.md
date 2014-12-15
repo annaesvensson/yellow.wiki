@@ -7,7 +7,7 @@ Everything is open source, made by the people who use Yellow. Development and im
 * [Сергей Ворон](https://github.com/vorons), documentation
 * [Diogo Costa](https://github.com/diogocostaw), translation
 * [Daniel Schmid](https://github.com/dcschmid), documentation
-* [Dominik Wilkowski](https://github.com/dominikwilkowski), core
+* [Dominik Wilkowski](https://github.com/dominikwilkowski), feedback
 * [Jimmy Ofisia](https://github.com/merdekaataoemati), feedback
 * [Mark Seuffert](https://github.com/markseu), core
 * [Nibreh](https://github.com/nibreh), translation
