@@ -1,17 +1,9 @@
-Yellow offers templates to add more functionality to a website.
+Yellow can be controlled with templates.
 
-## Default template
-The output of pages is controlled with templates. There's a default template defined in file `system/config/config.ini`. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. If no template is defined, the default template or the name of the folder is used. Here's the default template:
+## About templates
+The output of pages is controlled with templates. There's a default template defined in file `system/config/config.ini`. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. If no template is defined, the default template or the name of the folder is used. 
 
-```php
-<?php $yellow->snippet("header") ?>
-<?php $yellow->snippet("sitename") ?>
-<?php $yellow->snippet("navigation") ?>
-<?php $yellow->snippet("content") ?>
-<?php $yellow->snippet("footer") ?>
-```
-
-The template consists of snippets. This allows to break up a page into smaller building blocks and re-use them in multiple templates.
+The default template for your website is file `system/template/default.php`. You can change the output of your website here. You can also write your own templates, to generate web pages and other formats. There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
 
 ## Writing templates
 Let's start with a very basic example:
@@ -86,8 +78,6 @@ Let's show a better navigation with help of the [Yellow API](https://github.com/
 </body>
 </html>
 ```
-
-There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
 
 ## Using snippets
 
