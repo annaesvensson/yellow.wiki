@@ -81,7 +81,7 @@ Let's show a better navigation with help of the [Yellow API](https://github.com/
 
 ## Using snippets
 
-Template are getting bigger over time. That's why you can break them up into smaller files called snippets and use them with `$yellow->snippet`. Here's an example:
+Template are getting bigger over time. That's why you can break them up into smaller pieces called snippets and use them with `$yellow->snippet`. Here's an example:
 
 ```php
 <?php $yellow->snippet("header") ?>
