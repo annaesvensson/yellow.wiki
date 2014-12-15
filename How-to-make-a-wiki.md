@@ -53,8 +53,8 @@ Have a look at the final result in the [demo wiki](http://demo.datenstrom.se/wik
 * **No database**: Everything is just files and folders.
 
 ## Advanced features
-* [How to add a sitemap to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap)
 * [How to add a search to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/templates/search)
+* [How to add a sitemap to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap)
 * [How to add a contact page to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/templates/contact)
 * [How to add syntax highlighting for source code](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/syntaxhighlight)
 * [How to add breadcrumbs to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs)
