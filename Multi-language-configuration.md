@@ -62,5 +62,5 @@ There are [languages](https://github.com/markseu/yellowcms-extensions/tree/maste
 
 ## Advanced features
 * [How to add a language selection to website](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/languagesite)
-* [How to show different languages for a page](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/language)
+* [How to show multiple languages on a page](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/language)
 * [How to restrict which users can edit a page](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
