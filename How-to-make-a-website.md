@@ -1,4 +1,4 @@
-Learn how to make a website and make it look the way you want. 
+Learn how to make a website with Yellow and make it look the way you want. 
 
 ## Install website
 Download and install [Yellow](https://github.com/markseu/yellowcms/).  
