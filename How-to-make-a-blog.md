@@ -84,6 +84,7 @@ Have a look at the final result in the [demo blog](https://demo.datenstrom.se/bl
 * **Sorting by date**: You can show articles for a specific month or year
 * **Pagination**: Your blog does automatically create multiple pages for long pages
 * **Online edit**: Update any article in a web browser, go to `http://website/edit/`
+* **Mobile friendly**: Your blog works with mobile devices and desktop computers
 * **SEO friendly**: Your blog is search engine friendly and uses clean-URLs
 * **No database**: Everything is just files and folders.
 
