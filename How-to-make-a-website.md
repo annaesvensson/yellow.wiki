@@ -70,6 +70,7 @@ Have a look at the [demo server](http://demo.datenstrom.se/).
 * **Redirect page**: You can redirect a page to a new location
 * **Markdown**: You can write pages in your favorite text editor
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
+* **Mobile friendly**: Your website works with mobile devices and desktop computers
 * **SEO friendly**: Your website is search engine friendly and uses clean-URLs
 * **No database**: Everything is just files and folders.
 
