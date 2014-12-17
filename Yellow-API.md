@@ -2,12 +2,12 @@ A developer documentation for [Yellow 0.4.8](https://github.com/markseu/yellowcm
 
 $yellow
 -------
-**[$yellow->page](api.md#yellow-page)** is the current page  
-**[$yellow->pages](api.md#yellow-pages)** gives access to pages from file system  
-**[$yellow->config](api.md#yellow-config)** gives access to configuration  
-**[$yellow->text](api.md#yellow-text)** gives access to text strings  
-**[$yellow->toolbox](api.md#yellow-toolbox)** gives access to toolbox with helpers  
-**[$yellow->plugins](api.md#yellow-plugins)** gives access to plugins
+**[$yellow->page](#yellow-page)** is the current page  
+**[$yellow->pages](#yellow-pages)** gives access to pages from file system  
+**[$yellow->config](#yellow-config)** gives access to configuration  
+**[$yellow->text](#yellow-text)** gives access to text strings  
+**[$yellow->toolbox](#yellow-toolbox)** gives access to toolbox with helpers  
+**[$yellow->plugins](#yellow-plugins)** gives access to plugins
 
 $yellow->page
 -------------
