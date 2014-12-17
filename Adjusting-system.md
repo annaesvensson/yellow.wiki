@@ -20,7 +20,7 @@ These settings can also be overwritten in the individual settings of a page. The
 
 Themes
 ------
-The visual design of pages is defined with themes. There's a default theme for the entire website. A different theme can be defined in the settings of a page, for example `Theme: popular` uses the style sheet `system/themes/popular.css`. Otherwise, the default theme or the name of the folder is used. 
+The visual design of pages is defined with themes. There's a default template defined in file `system/config/config.ini`. A different theme can be defined in the settings of a page, for example `Theme: popular` uses the style sheet `system/themes/popular.css`. Otherwise, the default theme or the name of the folder is used. 
 
 Start with a theme that you like. There are [themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes) you can download.
 
