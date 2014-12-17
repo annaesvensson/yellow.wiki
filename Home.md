@@ -5,7 +5,6 @@ Yellow is for people who make websites. [Visit website](http://datenstrom.se/yel
 * [Adding content](Adding content)
 * [Adding media](Adding media)
 * [Adjusting system](Adjusting system)
-* [API for developers](API for developers)
 
 ### Tutorials
 * [How to make a blog](How to make a blog)
@@ -23,6 +22,7 @@ Yellow is for people who make websites. [Visit website](http://datenstrom.se/yel
 
 ### Developers
 
+* [Yellow API](Yellow API)
 * [Yellow CLI](Yellow CLI)
 * [Yellow CMS benchmarks](Yellow CMS benchmarks)
 * [Yellow contributors](Yellow contributors)
