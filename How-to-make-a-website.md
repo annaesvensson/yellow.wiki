@@ -21,8 +21,6 @@ tempor incididunt ut labore et dolore magna pizza. Ut enim ad minim veniam,
 quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo. 
 ```
 
-Work in progress... [see Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md)
-
 ## Adjusting navigation and footer
 Let's see how a website is put together. Open the file `system/templates/default.php`. It shows the building blocks of a regular page. Here's an example:
 
