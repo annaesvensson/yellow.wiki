@@ -1,4 +1,4 @@
-All content is located in the **content folder**. You can update your website by creating files and folders.
+All content is located in the **content folder**. You can update your website here.
 
 ![Screenshot](images/content-screenshot.png)
 
