@@ -2,7 +2,7 @@
 
 Yellow is for people who make websites. Create small web pages, blogs and wikis. The focus is on people and that it's useful for you. No database, no admin panel, no upload manager, no complex framework. Most people don't need all of these features. Let's concentrate on the essential aspects and tools that work together.
 
-[Download](https://github.com/markseu/yellowcms/archive/master.zip) and [Demo](http://demo.datenstrom.se/).
+[Download](https://github.com/markseu/yellowcms/archive/master.zip) and [Yellow demo](http://demo.datenstrom.se/).
 
 Web browser
 -----------
