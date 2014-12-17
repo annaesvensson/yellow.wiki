@@ -16,7 +16,7 @@ The main configuration file is `system/config/config.ini`. You can define the de
     template = default
     language = en
 
-These settings can also be overwritten in the individual settings of a page. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
+These settings can be overwritten in the individual settings of a page. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
 
 Themes
 ------
