@@ -1,6 +1,6 @@
 Yellow is made by a team.  
 
-## Thank you for contributing!
+## Thank you for contributing
 
 Everything is open source, made by the people who use Yellow. Development and improvements depend on people like you. Please consider contributing to Yellow, it makes the product useful and vibrant. Here's a list of contributors:
 
