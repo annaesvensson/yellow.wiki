@@ -13,7 +13,7 @@ Everything is open source, made by the people who use Yellow. Development and im
 * [Nibreh](https://github.com/nibreh), translation
 * [David Fehrmann](https://github.com/wunderfeyd), core
 
-## Make Yellow better
+## Let's make Yellow better
 
 We are looking for people to help make Yellow better.  
 See [Yellow issues](https://github.com/markseu/yellowcms/issues) and send [pull requests](https://help.github.com/articles/using-pull-requests/) for improvements.
