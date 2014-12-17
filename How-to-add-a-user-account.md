@@ -30,6 +30,6 @@ Most entries should be self-explaining, the password itself is stored as bcrypt 
 
 ## User account features
 * **Email and password**: You can create user accounts with email and password
-* **Multiple languages**: You can set a language for each user
+* **Multiple languages**: You can set an individual language for each user
 * **Home pages**: You can set an individual home page for each user
 * **No database**: Everything is just files and folders.
