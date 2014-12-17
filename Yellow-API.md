@@ -12,10 +12,10 @@ $yellow
 $yellow->page
 -------------
 **$yellow->page->get($key)**  
-Return page [meta data](api.md#meta-data)  
+Return page [meta data](#meta-data)  
 
 **$yellow->page->getHtml($key)**  
-Return page [meta data](api.md#meta-data), HTML encoded  
+Return page [meta data](#meta-data), HTML encoded  
 
 **$yellow->page->getContent($rawFormat = false)**  
 Return page content, HTML encoded or raw format
@@ -57,7 +57,7 @@ Respond with status code, no page content
 Add page response header, HTTP format
 
 **$yellow->page->isExisting($key)**  
-Check if page [meta data](api.md#meta-data) exists  
+Check if page [meta data](#meta-data) exists  
 
 **$yellow->page->isError()**  
 Check if page with error
@@ -93,10 +93,10 @@ Return page collection with multiple languages
 The following works for any page collection, e.g functions that return more than one page:
 
 **$pages->filter($key, $value, $exactMatch = true)**  
-Filter page collection by [meta data](api.md#meta-data)  
+Filter page collection by [meta data](#meta-data)  
 
 **$pages->sort($key, $ascendingOrder = true)**  
-Sort page collection by [meta data](api.md#meta-data)  
+Sort page collection by [meta data](#meta-data)  
 
 **$pages->merge($input)**  
 Merge page collection
