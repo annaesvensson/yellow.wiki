@@ -33,7 +33,7 @@ Feel free to use multiple languages and international characters.
 
 Text formatting
 ---------------
-You can write pages in [Markdown](http://en.wikipedia.org/wiki/Markdown). For the most part, write text like an email and it becomes a web page. Advanced formatting is possible with [HTML](http://en.wikipedia.org/wiki/HTML). There are [plugins](https://github.com/markseu/yellowcms-extensions/tree/master/plugins) to add even more features to your pages.
+You can write pages in [Markdown](http://en.wikipedia.org/wiki/Markdown). For the most part, write text like an email and it becomes a web page. Advanced formatting is possible with [HTML](http://en.wikipedia.org/wiki/HTML) and [plugins](https://github.com/markseu/yellowcms-extensions/tree/master/plugins).
 
 Emphasize text:
 
