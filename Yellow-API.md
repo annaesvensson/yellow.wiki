@@ -71,8 +71,6 @@ Check if page is visible in navigation
 **$yellow->page->isCacheable()**  
 Check if page is cacheable
 
-Example: [content.php](https://github.com/markseu/yellowcms/blob/master/system/snippets/content.php), [header.php](https://github.com/markseu/yellowcms/blob/master/system/snippets/header.php)
-
 $yellow->pages
 --------------
 **$yellow->pages->find($location, $absoluteLocation = false)**  
@@ -145,9 +143,6 @@ Return last page in page collection
 
 **$pages->isPagination()**  
 Check if there is an active pagination
-
-Example: [navigation.php](https://github.com/markseu/yellowcms/blob/master/system/snippets/navigation.php),
-[sitemap.php](https://github.com/markseu/yellowcms-extensions/blob/master/templates/sitemap/sitemap.php)
 
 $yellow->config
 ---------------
@@ -248,9 +243,6 @@ Handle command help
 
 **function onCommand($args)**  
 Handle command
-
-Example: [youtube.php](https://github.com/markseu/yellowcms-extensions/blob/master/plugins/youtube/youtube.php),
-[draft.php](https://github.com/markseu/yellowcms-extensions/blob/master/plugins/draft/draft.php)
 
 Meta data
 ---------
