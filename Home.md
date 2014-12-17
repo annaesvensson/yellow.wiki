@@ -3,12 +3,14 @@
 Yellow is for people who make websites. [Visit website](http://datenstrom.se/yellow).
 
 ## Learn more about it
+
 * [Welcome](Welcome)
 * [Adding content](Adding content)
 * [Adding media](Adding media)
 * [Adjusting system](Adjusting system)
 
 ## Tutorials
+
 * [How to make a blog](How to make a blog)
 * [How to make a website](How to make a website)
 * [How to make a wiki](How to make a wiki)
