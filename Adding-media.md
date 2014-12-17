@@ -38,7 +38,7 @@ Videos
 ------
 Yellow has no built-in video support, but you can use the [Youtube](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/youtube) and [Vimeo plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/vimeo) to embed videos.
 
-`[youtube fhs55HEl-Gc]` shows the video `http://www.youtube.com/watch?v=fhs55HEl-Gc`  
+`[youtube fhs55HEl-Gc]` shows `http://www.youtube.com/watch?v=fhs55HEl-Gc`  
 `[vimeo 13387502]` shows the video `http://vimeo.com/13387502`  
 
 Embed a Youtube video:
