@@ -1,4 +1,4 @@
-Yellow comes with a debugging mode.
+Yellow offers a debugging mode.
 
 Open `system/core/core.php` and add `define("DEBUG", 1);` at the top.
 
