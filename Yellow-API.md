@@ -88,7 +88,7 @@ Return page collection with path ancestry
 **$yellow->pages->translation($location, $absoluteLocation = false, $showInvisible = false)**  
 Return page collection with multiple languages
 
-The following works for any page collection, e.g functions that return more than one page:
+The following works for any page collection:
 
 **$pages->filter($key, $value, $exactMatch = true)**  
 Filter page collection by [meta data](#meta-data)  
