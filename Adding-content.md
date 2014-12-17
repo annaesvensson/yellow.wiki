@@ -1,6 +1,6 @@
 All content is located in the **content folder**. You can update your website by creating files and folders.
 
-![Screenshot](content-screenshot.png?raw=true)
+![Screenshot](images/content-screenshot.png)
 
 The installation of Yellow has two content folders. They are just an example to get you started, change them as you like. All content folders are available on your website. Every folder has a text file called `page.txt` or with the name of the folder. That's the default page for a folder. You can also add additional text files.
 
