@@ -28,4 +28,4 @@ Yellow is for people who make websites. [Visit website](http://datenstrom.se/yel
 * [Yellow contributors](Yellow contributors)
 * [Yellow templates](Yellow templates)
 
-For more information see [Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/README.md). 
+Do you have questions or problems? Get in touch via [GitHub](https://github.com/markseu/yellowcms/issues) or [Email](http://datenstrom.se/contact/).
