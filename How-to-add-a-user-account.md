@@ -1,13 +1,13 @@
-There are different ways of adding a user account to Yellow:
+Learn how to add a user account to Yellow.
 
-## Add user online
+## Adding user online
 
 You can create an user account online:
 
 1. Go to https://demo.datenstrom.se/tests/new-user
 2. Follow instructions to create user account.
 
-## Add user via command line
+## Adding user via command line
 
 You can add a user account from the [command line](https://github.com/markseu/yellowcms/wiki/Yellow-CLI):
 
@@ -33,6 +33,3 @@ Most entries should be self-explaining, the password itself is stored as bcrypt 
 * **Multiple languages**: You can set a language for each user
 * **Home pages**: You can set an individual home page for each user
 * **No database**: Everything is just files and folders.
-
-## Advanced features
-* [How to restrict which users can edit a page](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
