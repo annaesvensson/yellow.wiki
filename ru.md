@@ -4,7 +4,7 @@ Yellow для людей, которые делают сайты. [Посети�
 
 ## Узнать больше
 
-* [Добро пожаловать](/markseu/yellowcms/wiki/ru:Adding-content)
+* [Добро пожаловать](/markseu/yellowcms/wiki/ru:Welcome)
 * [Добавление контента](/markseu/yellowcms/wiki/ru:Adding content)
 * [Добавление медиа](/markseu/yellowcms/wiki/ru:Adding media)
 * [Настройка системы](/markseu/yellowcms/wiki/ru:Adjusting system)
