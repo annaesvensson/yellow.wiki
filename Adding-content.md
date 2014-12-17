@@ -14,7 +14,7 @@ The website navigation is automatically created from your content folders. Only 
 2. Files can have a date prefix for sorting, e.g. `2013-04-07-blog-article.txt`
 3. No prefix means there is no special order, e.g. `wiki-article.txt`
 
-Prefix and suffix are removed from the location. For example the folder `content/2-about/` is available on your website as `http://website/about/`. The file `content/2-about/contact.txt` becomes `http://website/about/contact`. 
+Prefix and suffix are removed from the location, so that it looks better. For example the folder `content/2-about/` is available on your website as `http://website/about/`. The file `content/2-about/contact.txt` becomes `http://website/about/contact`. 
 
 Text files
 ----------
