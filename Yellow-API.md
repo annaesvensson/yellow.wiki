@@ -1,4 +1,4 @@
-A developer documentation for [Yellow 0.4.8](https://github.com/markseu/yellowcms)
+Yellow offers an API for developers.
 
 $yellow
 -------
