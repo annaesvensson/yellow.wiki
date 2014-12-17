@@ -8,7 +8,7 @@ Create additional folders and organise media files as you like.
 
 Images
 ------
-Here's how to use images and photos on a page. Open the file `content/1-home/page.txt` in your favorite text editor. Add `![image](icon.png)` to the text of the page. The home page shows now the website icon. 
+Here's how to use images on a page. Open the file `content/1-home/page.txt` in your favorite text editor. Add `![image](icon.png)` to the text of the page. The home page shows now the website icon. 
 
 `![image](icon.png)` shows the image `http://website/images/icon.png`  
 `![image](picture.jpg)` shows the image `http://website/images/picture.jpg`  
