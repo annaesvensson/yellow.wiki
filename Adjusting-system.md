@@ -1,6 +1,6 @@
 All system files are located in the **system folder**. You can change your website settings here.
 
-![Screenshot](system-screenshot.png?raw=true)
+![Screenshot](images/system-screenshot.png)
 
 The `config` folder contains configuration files. The `core` folder is for the Yellow software itself. The `plugins` folder is for additional Yellow features. Most configuration happens in the `snippets` and `templates` folders, this is where the website functionality is defined. The `themes` folder stores the visual design of your website.
 
