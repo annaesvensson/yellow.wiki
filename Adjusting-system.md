@@ -26,7 +26,7 @@ Start with a theme that you like. There are [themes](https://github.com/markseu/
 
 Templates
 ---------
-The output of pages is controlled with templates. There's a default template for the entire website. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. Otherwise, the default template or the name of the folder is used. 
+The output of pages is controlled with templates. There's a default template defined in file `system/config/config.ini`. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. Otherwise, the default template or the name of the folder is used. 
 
 The default template for a website is file `system/templates/default.php`:
 
