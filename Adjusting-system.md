@@ -28,7 +28,7 @@ Templates
 ---------
 The output of pages is controlled with templates. There's a default template for the entire website. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. Otherwise, the default template or the name of the folder is used. 
 
-The default template for a website is file `system/templates/default.php`. Here's an example:
+The default template for a website is file `system/templates/default.php`:
 
     <?php $yellow->snippet("header") ?>
     <?php $yellow->snippet("sitename") ?>
