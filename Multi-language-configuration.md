@@ -54,7 +54,7 @@ There are [languages](https://github.com/markseu/yellowcms-extensions/tree/maste
 
 ## Multi language features
 * **Default language**: You can select one default language for all pages
-* **Language prefix**: Your URLs can have an language prefix 
+* **Language prefix**: Your URLs can have a language prefix 
 * **Landing page**: You can automatically detect visitor's language
 * **Admin friendly**: Your templates and snippets work unchanged
 * **SEO friendly**: Your website is search engine friendly and uses clean-URLs
