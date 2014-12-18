@@ -36,11 +36,11 @@ Oiseaux du même plumage volent ensemble.
 
 The second option is to enable multi language mode and translate the whole website. Open file `system/config/config.ini` and change `multiLanguageMode = 1`. Create a new folder `1-en` in your content directory,  put all your previous content inside this folder. This is now the default language for your website. If your default language is not English, please name the folder correspondingly.
 
-![screen shot 2014-10-07 at 01 29 21](https://cloud.githubusercontent.com/assets/2429165/4535292/de942ec0-4db0-11e4-9c72-8b45dc3ee5be.png)
+![Screenshot](images/multi-language.png)
 
 The screenshot shows the folders `1-en`, `2-de` and `3-fr` for English, German and French.  It gives you the following URLs `http://website/` `http://website/de/` `http://website/fr/`. Here's another configuration:
 
-![screen shot 2014-10-07 at 22 23 12](https://cloud.githubusercontent.com/assets/2429165/4549664/fabe5e18-4e5f-11e4-9fe3-9cf4703216d5.png)
+![Screenshot](images/multi-language-default.png)
 
 This screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives you URLs with language prefix `http://website/en/` `http://website/de/` `http://website/fr/` and a landing page that detects the visitor's language.
 
