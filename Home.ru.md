@@ -18,13 +18,13 @@ Yellow для людей, которые делают сайты. [Посети�
 * [How to use Dropbox](How to use Dropbox)
 * [How to use Gulp](How to use Gulp)
 
-## Configurations
+## Конфигурации
 
 * [Multi language configuration](Multi language configuration)
 * [Nginx configuration](Nginx configuration)
 * [Safe mode configuration](Safe mode configuration)
 
-## Developers
+## Разработчики
 
 * [Yellow API](Yellow API)
 * [Yellow CLI](Yellow CLI)
