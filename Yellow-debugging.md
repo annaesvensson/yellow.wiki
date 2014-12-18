@@ -1,6 +1,8 @@
-Yellow offers a debugging mode for developers.
+Yellow offers debugging information for developers.
 
 Open `system/core/core.php` and change first line to `<?php define("DEBUG", 1);`.
+
+## Debugging
 
 Here's an example output from requesting a page:
 ```
@@ -11,6 +13,8 @@ Yellow::processRequest handler:core file:content/2-blog/blog.txt
 Yellow::request status:200 location:/blog/
 Yellow::request time:25 ms
 ```
+
+## Benchmarks
 
 Here are some benchmarks on a MacBook Air, Intel Core i5 1.6 GHz. First line shows software version. Second line is a static build of the [Yellow demo](https://github.com/markseu/yellowcms-demo/) with about 75 files. Third line is the time it takes Yellow to create a [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt). 
 
