@@ -2,7 +2,7 @@ Yellow offers debugging information for developers.
 
 Open `system/core/core.php` and change first line to `<?php define("DEBUG", 1);`.
 
-## Debugging
+## Debug levels
 
 Here's an example output from requesting a page:
 ```
@@ -13,6 +13,27 @@ Yellow::processRequest handler:core file:content/2-blog/blog.txt
 Yellow::request status:200 location:/blog/
 Yellow::request time:25 ms
 ```
+
+You get more information by increasing debug level, for example `<?php define("DEBUG", 2);`
+```
+YellowConfig::load file:system/config/config.ini
+YellowText::load file:system/config/language-en.ini
+YellowToolbox::findFileFromLocation /blog/ -> content/2-blog/blog.txt
+YellowPage::parseContent location:/blog/
+YellowPages::scanChildren location:/blog/
+YellowToolbox::findLocationFromFile /blog/blog-article <- content/2-blog/2013-04-07-blog-article.txt
+YellowToolbox::findLocationFromFile /blog/blog-article-2 <- content/2-blog/2013-04-22-blog-article-2.txt
+YellowToolbox::findLocationFromFile /blog/blog-article-3 <- content/2-blog/2013-05-01-blog-article-3.txt
+YellowToolbox::findLocationFromFile /blog/blog-article-4 <- content/2-blog/2013-05-02-blog-article-4.txt
+YellowToolbox::findLocationFromFile /blog/blog-article-5 <- content/2-blog/2013-05-03-blog-article-5.txt
+YellowToolbox::findLocationFromFile /blog/fika-is-good-for-you <- content/2-blog/2013-06-01-fika-is-good-for-you.txt
+```
+
+The following debug levels are available:
+- 1 = request information
+- 2 = more information, files and folders
+- 3 = lots of details, configuration 
+- 4 = everything
 
 ## Benchmarks
 
