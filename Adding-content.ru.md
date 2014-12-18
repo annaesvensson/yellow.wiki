@@ -53,4 +53,4 @@
     [Yellow](http://datenstrom.se/yellow)
     [About](/about/)
 
-[Далее: Добавление медиа →](/markseu/yellowcms/wiki/ru:Adding media)
+[Далее: Добавление медиа →](Adding media.ru)
