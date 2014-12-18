@@ -53,4 +53,4 @@ Yellow не имеет встроенной поддержки видео, но 
     [vimeo 13387502]
     [vimeo 13387502 right 200 112]
 
-[Далее: Настройка системы →](/markseu/yellowcms/wiki/ru:Adjusting system)
+[Далее: Настройка системы →](Adjusting system.ru)
