@@ -14,7 +14,7 @@ Yellow::request status:200 location:/blog/
 Yellow::request time:25 ms
 ```
 
-You get more information by increasing debug level, for example `<?php define("DEBUG", 2);`
+You get more information by increasing debug level to `<?php define("DEBUG", 2);`
 ```
 YellowConfig::load file:system/config/config.ini
 YellowText::load file:system/config/language-en.ini
