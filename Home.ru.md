@@ -22,7 +22,7 @@ Yellow для людей, которые делают сайты. [Посети�
 
 ## Конфигурации
 
-* [Multi language configuration](Multi language configuration)
+* [Language configuration](Language configuration)
 * [Nginx configuration](Nginx configuration)
 * [Safe mode configuration](Safe mode configuration)
 
