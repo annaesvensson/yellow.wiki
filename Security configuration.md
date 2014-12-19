@@ -1,4 +1,4 @@
-Here's how to use safe mode on your website.
+Here's how to set up a secure website.
 
 ## Safe mode
 
