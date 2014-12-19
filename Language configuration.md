@@ -40,17 +40,17 @@ The second option is to enable multi language mode and translate the whole websi
 
 ![Screenshot](images/multi-language.png)
 
-The screenshot shows the folders `1-en`, `2-de` and `3-fr` for English, German and French.  It gives you the following URLs `http://website/` `http://website/de/` `http://website/fr/`. Here's another configuration:
+The screenshot shows the folders `1-en`, `2-de` and `3-fr`.  It gives you the following URLs `http://website/` `http://website/de/` `http://website/fr/`. Here's another configuration:
 
 ![Screenshot](images/multi-language-default.png)
 
-This screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives you URLs with language prefix `http://website/en/` `http://website/de/` `http://website/fr/` and a landing page that detects the visitor's language.
+This screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives all URLs a language prefix `http://website/en/` `http://website/de/` `http://website/fr/` and a landing page that detects the visitor's language.
 
 As a final step translate language files. There should be one language file per language. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
 
-## Multi language features
-* **Default language**: You can select one default language for all pages
-* **Language prefix**: Your URLs can have a language prefix 
+## Language features
+* **Default language**: You can select a default language for all pages
+* **Language prefix**: You can use a language prefix for URLs
 * **Landing page**: You can automatically detect visitor's language
 * **Admin friendly**: Your templates and snippets work unchanged
 * **SEO friendly**: Your website is search engine friendly and uses clean-URLs
