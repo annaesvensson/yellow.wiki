@@ -4,7 +4,7 @@
 
 Yellow для людей, которые делают сайты. [Посетить веб-сайт](http://datenstrom.se/yellow).
 
-## Узнать больше
+## Узнайте больше
 
 * [Добро пожаловать](Welcome.ru)
 * [Добавление контента](Adding content.ru)
@@ -13,25 +13,25 @@ Yellow для людей, которые делают сайты. [Посети�
 
 ## Уроки
 
-* [How to make a blog](How to make a blog)
-* [How to make a website](How to make a website)
-* [How to make a wiki](How to make a wiki)
-* [How to add a user account](How to add a user account)
-* [How to use Dropbox](How to use Dropbox)
-* [How to use Gulp](How to use Gulp)
+* [Как сделать блог](How to make a blog)
+* [Как сделать веб-сайт](How to make a website)
+* [Как сделать wiki](How to make a wiki)
+* [Как добавить аккаунт пользователя](How to add a user account)
+* [Как использовать Dropbox](How to use Dropbox)
+* [Как использовать Gulp](How to use Gulp)
 
-## Конфигурации
+## Настройки
 
-* [Language configuration](Language configuration)
-* [Nginx configuration](Nginx configuration)
-* [Safe mode configuration](Safe mode configuration)
+* [Настройка языка](Language configuration)
+* [Настройка Nginx](Nginx configuration)
+* [Настройка безопасного режима](Safe mode configuration)
 
-## Разработчики
+## Разработчикам
 
 * [Yellow API](Yellow API)
 * [Yellow CLI](Yellow CLI)
-* [Yellow contributors](Yellow contributors)
-* [Yellow debugging](Yellow debugging)
-* [Yellow templates](Yellow templates)
+* [Участники Yellow](Yellow contributors)
+* [Отладка Yellow](Yellow debugging)
+* [Шаблоны Yellow](Yellow templates)
 
-У вас есть вопросы или проблемы? Свяжитесь с помощью [GitHub](https://github.com/markseu/yellowcms/issues) или [Email](http://datenstrom.se/contact/).
+У вас возникли вопросы или проблемы? Свяжитесь с помощью [GitHub](https://github.com/markseu/yellowcms/issues) или [Email](http://datenstrom.se/contact/).
