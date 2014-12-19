@@ -75,7 +75,7 @@ Do you fika? [--more--]
 [youtube aS52d3hcHfs]
 ```
 
-Have a look at the [demo blog](https://demo.datenstrom.se/blog/).
+Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 
 ## Blog features
 * **Latest articles**: The blog start page shows articles sorted by `Published` date
