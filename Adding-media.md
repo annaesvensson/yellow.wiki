@@ -17,7 +17,7 @@ To use more images, add more files to your images folder.
 
 Image resize
 ------------
-Yellow has no built-in image resize, but there's the [image plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/image) for resizable images and thumbnails.
+Yellow has no built-in image resize, but there's the [Image plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/image) for resizable images and thumbnails.
 
 `[image icon.png]` shows the image `http://website/images/icon.png`  
 `[image picture.jpg]` shows the image `http://website/images/picture.jpg`  
