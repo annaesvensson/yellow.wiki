@@ -24,7 +24,7 @@ Yellow для людей, которые делают сайты. [Посети�
 
 * [Настройка языка](Language configuration)
 * [Настройка Nginx](Nginx configuration)
-* [Настройка безопасного режима](Safety configuration)
+* [Настройка безопасности](Security configuration)
 
 ## Разработчикам
 
