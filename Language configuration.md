@@ -44,7 +44,7 @@ The screenshot shows the folders `1-en`, `2-de` and `3-fr`.  It gives you the fo
 
 ![Screenshot](images/multi-language-default.png)
 
-This screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives all URLs a language prefix `http://website/en/` `http://website/de/` `http://website/fr/` and a landing page that detects the visitor's language.
+The screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives you URLs with language prefix `http://website/en/` `http://website/de/` `http://website/fr/`, plus a landing page that detects the visitor's language.
 
 As a final step translate language files. There should be one language file per language. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
 
