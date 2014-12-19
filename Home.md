@@ -22,7 +22,7 @@ Yellow is for people who make websites. [Visit website](http://datenstrom.se/yel
 
 ## Configurations
 
-* [Multi language configuration](Multi language configuration)
+* [Language configuration](Language configuration)
 * [Nginx configuration](Nginx configuration)
 * [Safe mode configuration](Safe mode configuration)
 
