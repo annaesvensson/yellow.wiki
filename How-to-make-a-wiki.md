@@ -28,16 +28,19 @@ To create a new wiki page, add a new file to the wiki folder. Set `Title` and mo
 
 ```
 ---
-Title: Wiki page
+Title: How to make good coffee
 Tag: Example
 ---
-Yellow is for people who make websites. Create small web pages, blogs and 
-wikis. The focus is on people and that it's useful for you. No database, 
-no admin panel, no template engine, no upload manager, no complex 
-framework. Most people don't need all of these features. Let's concentrate 
-on the essential aspects and tools that work together.
+Coffee is a beverage made from the roasted beans of the coffee plant. It's also 
+the greatest addiction of the modern world. It's pure awesome.
 
-Source: [Yellow documentation](https://github.com/markseu/yellowcms-extensions/blob/master/documentation/english/welcome.md)
+1. Start with fresh coffee. Coffee beans start losing quality immediately after 
+roasting and grinding. The best coffee is made from beans ground right after 
+roasting. Buy your favorite coffee. Grind the beans if you have the possibility.
+2. Brew a cup of coffee. Coffe is prepared with different methods and additional 
+flavorings such as milk and sugar. There are Espresso, Filter coffee, French 
+press, Moka pot, Turkish coffee and many more. Find out what's your favorite.
+3. Enjoy.
 ```
 
 Check out the result in the [demo wiki](http://demo.datenstrom.se/wiki/).
