@@ -2,7 +2,7 @@ Here's how to set up a website with multiple languages.
 
 ## Individual pages
 
-The first option is the easiest, translate individual pages only. There's a default language defined in file `system/config/config.ini`. A different language can be defined in the settings of a page, for example `Language: en` defines English language. Here's an example:
+The first option is the easiest, translate individual pages only. There's a default language defined in file `system/config/config.ini`. A different language can be defined in the settings of a page, for example `Language: en` defines English. Here's an example:
 
 ```
 ---
@@ -36,7 +36,7 @@ There are [languages](https://github.com/markseu/yellowcms-extensions/tree/maste
 
 ## Whole website
 
-The second option is to enable multi language mode and translate the whole website. Open file `system/config/config.ini` and change `multiLanguageMode = 1`. Create a new folder `1-en` in your content directory,  put all your previous content inside this folder. This is now the default language for your website. If your default language is not English, please name the folder correspondingly.
+The second option is to enable multi language mode and translate the whole website. Open file `system/config/config.ini` and change `multiLanguageMode = 1`. Create a new folder `1-en` in your content directory, put all your previous content inside this folder. This is now the default language for your website.
 
 ![Screenshot](images/multi-language.png)
 
