@@ -10,4 +10,4 @@ You can test the safe mode on the [demo server](http://demo.datenstrom.se/).
 * **HTML filter**: You can disable HTML code and entities in content files
 * **Script filter**: You can remove JavaScript, VBscript and obfuscations 
 * **Link filter**: Only http/https/ftp/mailto allowed in content files
-* **Image filter**: Images are strictly filtered
+* **Image filter**: Only http/https allowed in images files
