@@ -3,7 +3,7 @@ Yellow can be controlled with templates.
 ## Using templates
 The output of pages is controlled with templates. There's a default template defined in file `system/config/config.ini`. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. If no template is defined, the default template or the name of the folder is used. Templates can generate web pages and other things. 
 
-The default template for a website is file `system/templates/default.php`. You can change the output of your website here. Developers can write their own templates. There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
+The default template for a website is file `system/templates/default.php`. You can change the output of your website here and write your own templates with the [Yellow API](Yellow API). There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
 
 ## Writing templates
 Let's start with a very basic example:
