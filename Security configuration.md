@@ -8,7 +8,7 @@ If you have more than one person editing a website, enable safe mode and only Ma
 
 You can test the safe mode on the [demo server](http://demo.datenstrom.se/).
 
-## Safety features
+## Security features
 * **HTML filter**: You can disable HTML code and entities in content files
 * **Script filter**: You can remove JavaScript, VBscript and obfuscations 
 * **Link filter**: Only http/https/ftp/mailto allowed in content files
