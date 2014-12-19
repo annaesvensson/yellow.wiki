@@ -77,6 +77,6 @@ Have a look at the [demo server](http://demo.datenstrom.se/).
 * [How to add a sitemap to your websites](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap)
 * [How to add a search to your website](https://github.com/markseu/yellowcms-extensions/tree/master/templates/search)
 * [How to include multiple text files in your pages](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/include)
-* [How to use multiple languages on your website](https://github.com/markseu/yellowcms/wiki/Multi%20language%20configuration)
+* [How to use multiple languages on your website](https://github.com/markseu/yellowcms/wiki/Language%20configuration)
 * [How to use Dropbox to sync your website](https://github.com/markseu/yellowcms/wiki/How%20to%20use%20Dropbox)
 * [How to write templates for your website](https://github.com/markseu/yellowcms/wiki/Yellow%20templates)
