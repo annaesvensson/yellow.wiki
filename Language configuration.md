@@ -32,6 +32,8 @@ Language: fr
 Oiseaux du même plumage volent ensemble.
 ```
 
+There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
+
 ## Whole website
 
 The second option is to enable multi language mode and translate the whole website. Open file `system/config/config.ini` and change `multiLanguageMode = 1`. Create a new folder `1-en` in your content directory,  put all your previous content inside this folder. This is now the default language for your website. If your default language is not English, please name the folder correspondingly.
@@ -44,13 +46,7 @@ The screenshot shows the folders `1-en`, `2-de` and `3-fr` for English, German a
 
 This screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives you URLs with language prefix `http://website/en/` `http://website/de/` `http://website/fr/` and a landing page that detects the visitor's language.
 
-As a final step translate text lines in system/config folder. There should be one file per language. File names should use the following convention:
-
-    system/config/language-en.ini
-    system/config/language-de.ini
-    system/config/language-fr.ini
-
-There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
+As a final step translate language files. There should be one language file per language. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
 
 ## Multi language features
 * **Default language**: You can select one default language for all pages
