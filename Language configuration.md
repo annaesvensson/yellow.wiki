@@ -50,8 +50,8 @@ As a final step translate language files. There should be one language file per 
 
 ## Language features
 * **Default language**: You can select a default language for all pages
-* **Language prefix**: You can have a language prefix in URLs
-* **Landing page**: You can automatically detect visitor's language
+* **Language prefix**: You can use a language prefix in URLs
+* **Landing page**: You can automatically detect a visitor's language
 * **Admin friendly**: Your templates and snippets work unchanged
 * **SEO friendly**: Your website is search engine friendly and uses clean-URLs
 * **No database**: Everything is just files and folders.
