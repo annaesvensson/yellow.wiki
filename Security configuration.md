@@ -1,4 +1,4 @@
-Here's how to set up a secure website.
+Here's how to set up a website with improved security.
 
 ## Secure connection
 
