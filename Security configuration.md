@@ -1,5 +1,13 @@
 Here's how to set up a secure website.
 
+## Secure connection
+
+Open `system/config/config.ini` and change `webinterfaceServerScheme = https`.
+
+If you are editing your website in a web browser, enable secure connection ([HTTPS](https://en.wikipedia.org/wiki/HTTP_Secure)) and your browser communicates over a secure channel. This will protect your login information. For example when using a public Internet connection, like a coffee place.
+
+You need a web server with SSL support. If unsure, check with your web hosting provider.
+
 ## Safe mode
 
 Open `system/config/config.ini` and change `parserSafeMode = 1`.
