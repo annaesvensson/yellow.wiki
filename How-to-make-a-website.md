@@ -32,7 +32,7 @@ Let's see how a website is put together. Open the file `system/templates/default
 <?php $yellow->snippet("footer") ?>
 ``` 
 
-At the top of your website is the navigation, it's created from your content folders. Open the file `system/snippets/navigation.php`. Let's add a Twitter and GitHub icon to the header, with help of the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin:
+At the top of your website is the navigation, it's created from your content folders. Open the file `system/snippets/navigation.php`. Let's add a Twitter and GitHub icon to the navigation, with help of the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin:
 
 ```php
 <div class="navigation">
