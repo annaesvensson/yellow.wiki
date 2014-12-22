@@ -32,8 +32,7 @@ Let's see how a website is put together. Open the file `system/templates/default
 <?php $yellow->snippet("footer") ?>
 ``` 
 
-At the top of your website is the navigation, it's created from your content folders. 
-You can replace the navigation with the [navigationtree](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationtree), [navigationsearch](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsearch) or [navigationsub](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub) snippet. You can also make your own navigation snippet. Let's add a Twitter and GitHub icon from the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin:
+At the top of your website is the navigation, it's created from your content folders. Open the file `system/snippets/navigation.php`. Let's add a Twitter and GitHub icon to the header, with help of the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin:
 
 ```php
 <div class="navigation">
@@ -47,7 +46,7 @@ You can replace the navigation with the [navigationtree](https://github.com/mark
 </div>
 ```
 
-On the bottom of your website is the footer, it shows sitename and more information. You can make your own footer. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer snippet. Here's an example:
+On the bottom of your website is the footer, it shows sitename and more information. Open the file `system/snippets/footer.php`. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer. Here's an example:
 
 ```php
 <div class="footer">
@@ -63,9 +62,8 @@ On the bottom of your website is the footer, it shows sitename and more informat
 Have a look at the [demo server](http://demo.datenstrom.se/).
 
 ## Website features
-* **Multiple templates**: You can create small web pages, blogs and wikis
 * **Multiple themes**: You can can create pages with different designs
-* **Redirect page**: You can redirect a page to a new location
+* **Multiple templates**: You can create small web pages, blogs and wikis
 * **Markdown**: You can write pages in your favorite text editor
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
 * **Mobile friendly**: Your website works with mobile devices and desktop computers
