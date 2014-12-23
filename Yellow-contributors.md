@@ -15,5 +15,5 @@ Everything is open source, made by the people who use Yellow. Development and im
 
 ## Let's make Yellow better
 
-We are looking for people to help make Yellow better.  
-See [Yellow issues](https://github.com/markseu/yellowcms/issues) and send [pull requests](https://help.github.com/articles/using-pull-requests/) for improvements.
+We are always looking for people to help make Yellow better.  
+You can [report issues](https://github.com/markseu/yellowcms/issues) on Github and send [pull requests](https://help.github.com/articles/using-pull-requests/) for improvements.
