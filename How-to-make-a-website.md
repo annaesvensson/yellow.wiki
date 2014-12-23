@@ -22,29 +22,7 @@ quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
 ```
 
 ## Adjusting navigation and footer
-Let's see how a website is put together. Open the file `system/templates/default.php`. It shows the building blocks of a regular page. Here's an example:
-
-```php
-<?php $yellow->snippet("header") ?>
-<?php $yellow->snippet("sitename") ?>
-<?php $yellow->snippet("navigation") ?>
-<?php $yellow->snippet("content") ?>
-<?php $yellow->snippet("footer") ?>
-``` 
-
-At the top of your website is the navigation, it's created from your content folders. Open the file `system/snippets/navigation.php`. Let's add a Twitter and GitHub icon to the navigation, with help of the [Fontawesome](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome) plugin:
-
-```php
-<div class="navigation">
-<ul>
-<?php foreach($yellow->pages->top() as $page): ?>
-<li><a<?php echo $page->isActive() ? " class=\"active\"" : "" ?> href="<?php echo $page->getLocation() ?>"><?php echo $page->getHtml("titleNavigation") ?></a></li>
-<?php endforeach ?>
-<li><a href="https://twitter.com/user"><i class="fa fa-twitter"></i></a></li>
-<li><a href="https://github.com/user"><i class="fa fa-github"></i></a></li>
-</ul>
-</div>
-```
+At the top of your website is the navigation, it's created from your content folders. To create a new entry, create a new content folder. You can sort folders by using a prefix. Only folders with a prefix are shown in the navigation. If you remove the prefix from a folder it will not be shown in the navigation. 
 
 On the bottom of your website is the footer, it shows sitename and more information. Open the file `system/snippets/footer.php`. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer. Here's an example:
 
@@ -74,7 +52,8 @@ Have a look at the [demo server](http://demo.datenstrom.se/).
 * [How to add a contact page to your website](https://github.com/markseu/yellowcms-extensions/tree/master/templates/contact)
 * [How to add a sitemap to your websites](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap)
 * [How to add a search to your website](https://github.com/markseu/yellowcms-extensions/tree/master/templates/search)
-* [How to include multiple text files in your pages](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/include)
+* [How to add a sub navigation to your website](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub)
+* [How to add icons to your website](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome)
+* [How to include multiple files on your website](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/include)
 * [How to use multiple languages on your website](https://github.com/markseu/yellowcms/wiki/Language%20configuration)
 * [How to use Dropbox to sync your website](https://github.com/markseu/yellowcms/wiki/How%20to%20use%20Dropbox)
-* [How to write templates for your website](https://github.com/markseu/yellowcms/wiki/Yellow%20templates)
