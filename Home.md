@@ -13,10 +13,10 @@ Yellow is for people who make websites. [Visit website](http://datenstrom.se/yel
 
 ## Tutorials
 
+* [How to add a user account](How to add a user account)
 * [How to make a blog](How to make a blog)
 * [How to make a website](How to make a website)
 * [How to make a wiki](How to make a wiki)
-* [How to add a user account](How to add a user account)
 * [How to use Dropbox](How to use Dropbox)
 
 ## Configurations
