@@ -16,7 +16,7 @@ You can add a user account from the [command line interface](https://github.com/
 3. Type the following line: `php yellow.php user email@example.com horsebattery`  
 4. Now you can login with `email@example.com` and password `horsebattery`.
 
-All users are stored in file `system/config/user.ini`. It uses the format `Email, password hash, name, language, home`. Most entries should be self-explaining, the password itself is stored as bcrypt hash, home is the user's home page.
+All users are stored in file `system/config/user.ini`. The configuration file uses the format `Email, password hash, name, language, home`. Most entries should be self-explaining, the password itself is stored as bcrypt hash, home is the user's home page.
 
 ## User account features
 * **Email and password**: You can create user accounts with email and password
