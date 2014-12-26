@@ -302,7 +302,7 @@ The following debug levels are available:
 
 Benchmarking
 ------------
-Here are some Yellow benchmarks on a MacBook Air, Intel Core i5 1.6 GHz. The following shows version, static build of [Yellow demo](https://github.com/markseu/yellowcms-demo/) and [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt). 
+Here are some Yellow benchmarks on a MacBook Air for [Yellow demo](https://github.com/markseu/yellowcms-demo/) and [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt):
 
 ```
 Yellow 0.4.10
@@ -373,7 +373,7 @@ Now let's add more to the template. Usually a page contains a navigation and a f
 </html>
 ```
 
-Let's show a better navigation with [$yellow->pages](#yellow-pages), to get access to all pages:
+Let's show a better navigation with [$yellow->pages](#yellow-pages). This gives access to all pages:
 
 ```php
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -397,16 +397,13 @@ Let's show a better navigation with [$yellow->pages](#yellow-pages), to get acce
 </html>
 ```
 
-The template is getting bigger, let's break it up into smaller pieces called [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets):
+The template is getting bigger. Let's break it up into smaller pieces called [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets):
 
 ```php
 <?php $yellow->snippet("header") ?>
 <?php $yellow->snippet("sitename") ?>
 <?php $yellow->snippet("navigation") ?>
-<div class="content">
-<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
-<?php echo $yellow->page->getContent() ?>
-</div>
+<?php $yellow->snippet("content") ?>
 <?php $yellow->snippet("footer") ?>
 ```
 
@@ -417,10 +414,7 @@ Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree
 <?php $yellow->snippet("sitename") ?>
 <?php $yellow->snippet("navigation") ?>
 <?php $yellow->snippet("breadcrumbs") ?>
-<div class="content">
-<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
-<?php echo $yellow->page->getContent() ?>
-</div>
+<?php $yellow->snippet("content") ?>
 <?php $yellow->snippet("footer") ?>
 ```
 
@@ -431,10 +425,7 @@ If you want breadcrumbs with a different separator, pass an argument to the snip
 <?php $yellow->snippet("sitename") ?>
 <?php $yellow->snippet("navigation") ?>
 <?php $yellow->snippet("breadcrumbs", ":") ?>
-<div class="content">
-<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
-<?php echo $yellow->page->getContent() ?>
-</div>
+<?php $yellow->snippet("content") ?>
 <?php $yellow->snippet("footer") ?>
 ```
 
