@@ -302,17 +302,11 @@ The following debug levels are available:
 
 Benchmarking
 ------------
-Here are some Yellow benchmarks on a MacBook Air for [Yellow demo](https://github.com/markseu/yellowcms-demo/) and [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt):
+Here are some Yellow benchmarks for [Yellow demo](https://github.com/markseu/yellowcms-demo/) and [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt):
 
 ```
 Yellow 0.4.10
 YellowCommandline::buildStatic time:626 ms
-Yellow::request time:6 ms
-```
-
-```
-Yellow 0.4.1
-YellowCommandline::buildStatic time:1041 ms
 Yellow::request time:6 ms
 ```
 
