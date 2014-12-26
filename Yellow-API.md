@@ -401,7 +401,7 @@ The template is getting bigger. Let's break it up into smaller pieces called [sn
 <?php $yellow->snippet("footer") ?>
 ```
 
-There are snippets you can download. Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs) snippet:  
+There are snippets you can download. Let's add the [breadcrumbs snippet](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs):  
 
 ```php
 <?php $yellow->snippet("header") ?>
