@@ -302,7 +302,7 @@ The following debug levels are available:
 
 Benchmarks
 ----------
-Here are some benchmarks on a MacBook Air, Intel Core i5 1.6 GHz. The following shows a static build of the [Yellow demo](https://github.com/markseu/yellowcms-demo/) and a [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt). 
+Here are some Yellow benchmarks on a MacBook Air, Intel Core i5 1.6 GHz. The following shows version, static build of [Yellow demo](https://github.com/markseu/yellowcms-demo/) and [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt). 
 
 ```
 Yellow 0.4.10
