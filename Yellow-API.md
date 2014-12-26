@@ -324,7 +324,7 @@ Yellow::request time:6 ms
 
 Example
 -------
-Writing an template from scratch. Let's start with a very basic example:
+Here's how to write a template from scratch. Let's start with a very basic example:
 
 ```php
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -397,9 +397,7 @@ Let's show a better navigation with [$yellow->pages](#yellow-pages), to get acce
 </html>
 ```
 
-## Using snippets
-
-Template are getting bigger over time. That's why you can break them up into smaller pieces called snippets and use them with `$yellow->snippet`. Here's an example:
+Template are getting bigger, That's why you can break them up into smaller pieces called snippets:
 
 ```php
 <?php $yellow->snippet("header") ?>
@@ -439,6 +437,5 @@ If you want breadcrumbs with a different separator, pass an argument to the snip
 </div>
 <?php $yellow->snippet("footer") ?>
 ```
-There are [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets) you can download.
 
 Congratulations you are now an Yellow expert!
