@@ -269,7 +269,7 @@ Meta data
 
 Debugging
 ---------
-Open `system/core/core.php` and change first line to `<?php define("DEBUG", 1);`:
+Open `system/core/core.php` and change first line to `<?php define("DEBUG", 1);`
 ```
 Yellow::sendPage Content-Type: text/html; charset=UTF-8
 Yellow::sendPage Last-Modified: Fri, 14 Nov 2014 09:30:12 GMT
@@ -302,7 +302,7 @@ The following debug levels are available:
 
 Benchmarks
 ----------
-Here are some benchmarks on a MacBook Air, Intel Core i5 1.6 GHz. First line shows software version. Second line is a static build of the [Yellow demo](https://github.com/markseu/yellowcms-demo/) with about 75 files. Third line is the time it takes Yellow to create a [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt). 
+Here are some benchmarks on a MacBook Air, Intel Core i5 1.6 GHz. The following shows a static build of the [Yellow demo](https://github.com/markseu/yellowcms-demo/) and a [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt). 
 
 ```
 Yellow 0.4.10
