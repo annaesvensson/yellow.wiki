@@ -30,6 +30,5 @@ Yellow is for people who make websites. [Visit website](http://datenstrom.se/yel
 * [Yellow API](Yellow API)
 * [Yellow CLI](Yellow CLI)
 * [Yellow contributors](Yellow contributors)
-* [Yellow templates](Yellow templates)
 
 Do you have questions or problems? Get in touch via [GitHub](https://github.com/markseu/yellowcms/issues) or [Email](http://datenstrom.se/contact/).
