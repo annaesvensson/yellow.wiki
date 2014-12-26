@@ -302,7 +302,7 @@ The following debug levels are available:
 
 Benchmarking
 ------------
-Here are some Yellow benchmarks for [Yellow demo](https://github.com/markseu/yellowcms-demo/) and [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt):
+Here are some Yellow benchmarks for the [Yellow demo](https://github.com/markseu/yellowcms-demo/) and a [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt):
 
 ```
 Yellow 0.4.10
