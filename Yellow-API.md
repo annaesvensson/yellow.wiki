@@ -397,7 +397,7 @@ Let's show a better navigation with [$yellow->pages](#yellow-pages), to get acce
 </html>
 ```
 
-Template are getting bigger, That's why you can break them up into smaller pieces called snippets:
+The template is getting bigger, let's break it up into smaller pieces called [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets):
 
 ```php
 <?php $yellow->snippet("header") ?>
