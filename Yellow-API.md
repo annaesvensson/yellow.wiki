@@ -373,7 +373,7 @@ Now let's add more to the template. Usually a page contains navigation and foote
 </html>
 ```
 
-Still room for improvements. Let's show a better navigation with [$yellow->pages](#yellow-pages):
+There's room for improvements. Let's show a better navigation with [$yellow->pages](#yellow-pages):
 
 ```php
 <html xmlns="http://www.w3.org/1999/xhtml">
