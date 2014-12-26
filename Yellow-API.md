@@ -300,8 +300,8 @@ The following debug levels are available:
 - 3 = lots of details, configuration 
 - 4 = everything
 
-Benchmarks
-----------
+Benchmarking
+------------
 Here are some Yellow benchmarks on a MacBook Air, Intel Core i5 1.6 GHz. The following shows version, static build of [Yellow demo](https://github.com/markseu/yellowcms-demo/) and [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt). 
 
 ```
