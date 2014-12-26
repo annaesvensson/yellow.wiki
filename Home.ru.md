@@ -30,7 +30,5 @@ Yellow для людей, которые делают сайты. [Посети�
 * [Yellow API](Yellow API)
 * [Yellow CLI](Yellow CLI)
 * [Участники Yellow](Yellow contributors)
-* [Отладка Yellow](Yellow debugging)
-* [Шаблоны Yellow](Yellow templates)
 
 У вас возникли вопросы или проблемы? Свяжитесь с помощью [GitHub](https://github.com/markseu/yellowcms/issues) или [Email](http://datenstrom.se/contact/).
