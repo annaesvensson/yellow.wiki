@@ -397,7 +397,7 @@ Let's show a better navigation with [$yellow->pages](#yellow-pages). This gives 
 </html>
 ```
 
-The template is getting bigger. Let's break it up into smaller pieces called [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets):
+The template is getting bigger. Let's break it up into smaller pieces called [snippets](https://github.com/markseu/yellowcms/tree/master/system/snippets):
 
 ```php
 <?php $yellow->snippet("header") ?>
@@ -407,7 +407,7 @@ The template is getting bigger. Let's break it up into smaller pieces called [sn
 <?php $yellow->snippet("footer") ?>
 ```
 
-Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs) snippet:  
+There are snippets you can download. Let's add the [breadcrumbs](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs) snippet:  
 
 ```php
 <?php $yellow->snippet("header") ?>
