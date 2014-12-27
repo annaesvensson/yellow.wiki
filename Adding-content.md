@@ -23,7 +23,6 @@ Let's have a closer look at text files. Open the file `content/1-home/page.txt` 
     ---
     Title: Home
     Description: Yellow is for people who make websites.
-    Keywords: Yellow, people, website, fun
     ---
     Your website works!
     
