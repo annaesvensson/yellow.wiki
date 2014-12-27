@@ -21,11 +21,11 @@ Your website works!
 You can now edit this page or use your text editor. 
 ```
 
-To create a new page, add a new file to a content folder. There are two content folders to begin with. Every folder has a text file called `page.txt` or with the name of the folder. That's the default page for a folder. You can also add additional text files. Here's another example:
+To create a new page, add a new file to a content folder. Every folder has a text file called `page.txt` or with the name of the folder. That's the default page for a folder. You can also add additional text files. Here's another example:
 
 ```
 ---
-Title: Demo
+Title: Welcome to the Yellow demo
 ---
 Start by editing this website. Just give it a try. If you have to read the 
 whole documentation first, then we have clearly done something wrong. The 
@@ -37,7 +37,7 @@ Now let's add an image (with the [Image plugin](https://github.com/markseu/yello
 
 ```
 ---
-Title: Demo
+Title: Welcome to the Yellow demo
 ---
 [image yellow.jpg]
 
@@ -47,12 +47,12 @@ Yellow documentation gives you more information about how to create small
 web pages, blogs and wikis.
 ```
 
-Let's change headline of the page:
+Let's show a shorter title in the navigation:
 
 ```
 ---
-Title: Demo
-TitleContent: Welcome to the Yellow demo
+Title: Welcome to the Yellow demo
+TitleNavigation: Demo
 ---
 [image yellow.jpg]
 
@@ -62,7 +62,17 @@ Yellow documentation gives you more information about how to create small
 web pages, blogs and wikis.
 ```
 
-TODO
+You can change [setting](https://github.com/markseu/yellowcms/wiki/Yellow%20API#meta-data) at the top of a page. Here are the typical settings:
+
+`Title` = page title  
+`TitleContent` = page title shown in content  
+`TitleNavigation` = page title shown in navigation  
+`TitleHeader` = page title used in header  
+`Description` = page description used in header  
+`Keywords` = page keyword(s) used in header, comma separated  
+`Author` = page author(s), comma separated  
+
+Check out the result on the [demo server](http://demo.datenstrom.se/).
 
 ## Adjusting navigation and footer
 At the top of your website is the navigation, it's created from your content folders. To add something to the navigation, create a new content folder. You can sort folders by using a prefix. Only folders with a prefix are shown in the navigation.
