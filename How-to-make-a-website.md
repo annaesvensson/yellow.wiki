@@ -47,10 +47,23 @@ Yellow documentation gives you more information about how to create small
 web pages, blogs and wikis.
 ```
 
-Let's add a description to the page.
+Let's change headline and description of the page:
+
+```
+---
+Title: Demo
+TitleContent: Welcome to the Yellow demo
+Description: Welcome to the Yellow demo
+---
+[image yellow.jpg]
+
+Start by editing this website. Just give it a try. If you have to read the 
+whole documentation first, then we have clearly done something wrong. The 
+Yellow documentation gives you more information about how to create small 
+web pages, blogs and wikis.
+```
 
 TODO
-
 
 ## Adjusting navigation and footer
 At the top of your website is the navigation, it's created from your content folders. To add something to the navigation, create a new content folder. You can sort folders by using a prefix. Only folders with a prefix are shown in the navigation.
@@ -68,7 +81,7 @@ On the bottom of your website is the footer, it shows sitename and more informat
 </html>
 ```
 
-Have a look at the [demo server](http://demo.datenstrom.se/).
+Check out the result on the [demo server](http://demo.datenstrom.se/).
 
 ## Website features
 * **Multiple themes**: You can can create pages with different designs
