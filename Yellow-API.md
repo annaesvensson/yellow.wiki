@@ -336,7 +336,7 @@ So far it's a static HTML page. Let's add dynamic content with [$yellow->page](#
 ```php
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-<title><?php echo $yellow->page->getHtml("title") ?></title>
+<title><?php echo $yellow->page->getHtml("titleHeader") ?></title>
 </head>
 <body>
 <?php echo $yellow->page->getContent() ?>
@@ -349,7 +349,7 @@ Now let's add more to the template. Usually a page contains navigation and foote
 ```php
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-<title><?php echo $yellow->page->getHtml("title") ?></title>
+<title><?php echo $yellow->page->getHtml("titleHeader") ?></title>
 </head>
 <body>
 <div class="navigation">
@@ -372,7 +372,7 @@ There's room for improvements. Let's show a better navigation with [$yellow->pag
 ```php
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-<title><?php echo $yellow->page->getHtml("title") ?></title>
+<title><?php echo $yellow->page->getHtml("titleHeader") ?></title>
 </head>
 <body>
 <div class="navigation">
