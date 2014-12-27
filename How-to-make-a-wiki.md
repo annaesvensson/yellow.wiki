@@ -66,7 +66,7 @@ what's your favorite.
 3. Enjoy.
 ```
 
-Let's add an image description and move the image to the right side.
+Let's add an image description and move the image to the right side:
 
 ```
 ---
