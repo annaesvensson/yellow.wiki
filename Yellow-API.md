@@ -244,29 +244,6 @@ Handle command help
 **function onCommand($args)**  
 Handle command
 
-Meta data
----------
-`title` = page title  
-`titleContent` = page title shown in content  
-`titleNavigation` = page title shown in navigation  
-`titleHeader` = page title used in header  
-`description` = page description used in header  
-`keywords` = page keyword(s) used in header, comma separated  
-`author` = page author(s), comma separated  
-`language` = page language  
-`theme` = page theme  
-`template` = page template  
-`parser` = page parser  
-`modified` = page modification time, YYYY-MM-DD format  
-`published` = page publication date, YYYY-MM-DD format  
-`tag` = tag(s) for categorisation, comma separated  
-`redirect` = new location or URL  
-`status` = status for workflow   
-`sitename` = sitename used in header and footer  
-`pageRead` = URL for reading page  
-`pageEdit` = URL for editing page  
-`pageError` = description of page error  
-
 Debugging
 ---------
 Open `system/core/core.php` and change first line to `<?php define("DEBUG", 1);`
@@ -315,6 +292,29 @@ Yellow 0.3.19
 YellowCommandline::buildStatic time:1310 ms
 Yellow::request time:6 ms
 ```
+
+Meta data
+---------
+`title` = page title  
+`titleContent` = page title shown in content  
+`titleNavigation` = page title shown in navigation  
+`titleHeader` = page title used in header  
+`description` = page description used in header  
+`keywords` = page keyword(s) used in header, comma separated  
+`author` = page author(s), comma separated  
+`language` = page language  
+`theme` = page theme  
+`template` = page template  
+`parser` = page parser  
+`modified` = page modification time, YYYY-MM-DD format  
+`published` = page publication date, YYYY-MM-DD format  
+`tag` = tag(s) for categorisation, comma separated  
+`redirect` = new location or URL  
+`status` = status for workflow   
+`sitename` = sitename used in header and footer  
+`pageRead` = URL for reading page  
+`pageEdit` = URL for editing page  
+`pageError` = description of page error  
 
 Example
 -------
