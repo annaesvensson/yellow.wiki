@@ -9,7 +9,7 @@ The main configuration for your website is file `system/config/config.ini`. You 
 
 The visual design of your website is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/). 
 
-## Writing web pages
+## Creating web pages
 Have a look inside your content folder, there's a home folder with your home page. Open the file `page.txt`. You'll see settings and text of the page. You can change `Title` and other setting at the top of a page. Here's an example:
 
 ```
@@ -21,18 +21,36 @@ Your website works!
 You can now edit this page or use your text editor. 
 ```
 
-To create a new page, add a new file to a content folder. Set Title and more settings at the top of a page. Here's another example:
+To create a new page, add a new file to a content folder. There are two content folders to begin with, you can create additional folders and files. Every folder has a text file called `page.txt` or with the name of the folder. That's the default page for a folder. Here's another example:
 
 ```
 ---
 Title: Demo
-Description: Welcome to the Yellow demo.
 ---
 Start by editing this website. Just give it a try. If you have to read the 
 whole documentation first, then we have clearly done something wrong. The 
 Yellow documentation gives you more information about how to create small 
 web pages, blogs and wikis.
 ```
+
+Now let's add an image (with the [Image plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/image)):
+
+```
+---
+Title: Demo
+---
+[image yellow.jpg]
+
+Start by editing this website. Just give it a try. If you have to read the 
+whole documentation first, then we have clearly done something wrong. The 
+Yellow documentation gives you more information about how to create small 
+web pages, blogs and wikis.
+```
+
+Let's add a description to the page.
+
+TODO
+
 
 ## Adjusting navigation and footer
 At the top of your website is the navigation, it's created from your content folders. To add something to the navigation, create a new content folder. You can sort folders by using a prefix. Only folders with a prefix are shown in the navigation.
