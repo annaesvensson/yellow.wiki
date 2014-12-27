@@ -21,10 +21,22 @@ Your website works!
 You can now edit this page or use your text editor. 
 ```
 
-## Adjusting navigation and footer
-At the top of your website is the navigation, it's created from your content folders. To add something to the navigation, create a new content folder. You can sort folders by using a prefix. Only folders with a prefix are shown in the navigation. If you remove the prefix from a folder it will not be shown in the navigation. 
+To create a new page, add a new file to a content folder. Set Title and more settings at the top of a page. Here's another example:
 
-On the bottom of your website is the footer, it shows sitename and more information. Open the file `system/snippets/footer.php`. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer. Here's an example:
+```
+---
+Title: Demo
+Description: Welcome to the Yellow demo. Create small web pages, blogs and wikis.
+---
+Start by editing this website. Just give it a try. If you have to read the whole
+documentation first, then we have clearly done something wrong. The Yellow documentation 
+gives you more information about how to create small web pages, blogs and wikis.
+```
+
+## Adjusting navigation and footer
+At the top of your website is the navigation, it's created from your content folders. To add something to the navigation, create a new content folder. You can sort folders by using a prefix. Only folders with a prefix are shown in the navigation.
+
+On the bottom of your website is the footer, it shows your sitename and more information. Open the file `system/snippets/footer.php`. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer. Here's an example:
 
 ```php
 <div class="footer">
