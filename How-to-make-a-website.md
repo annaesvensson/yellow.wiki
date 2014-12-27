@@ -21,7 +21,7 @@ Your website works!
 You can now edit this page or use your text editor. 
 ```
 
-To create a new page, add a new file to a content folder. There are two content folders to begin with, you can create additional folders and files. Every folder has a text file called `page.txt` or with the name of the folder. That's the default page for a folder. Here's another example:
+To create a new page, add a new file to a content folder. There are two content folders to begin with, you can create additional folders. Every folder has a text file called `page.txt` or with the name of the folder. That's the default page for a folder. Here's another example:
 
 ```
 ---
@@ -47,13 +47,12 @@ Yellow documentation gives you more information about how to create small
 web pages, blogs and wikis.
 ```
 
-Let's change headline and description of the page:
+Let's change headline of the page:
 
 ```
 ---
 Title: Demo
 TitleContent: Welcome to the Yellow demo
-Description: Welcome to the Yellow demo
 ---
 [image yellow.jpg]
 
