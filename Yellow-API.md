@@ -299,8 +299,8 @@ Meta data
 `titleContent` = page title shown in content  
 `titleNavigation` = page title shown in navigation  
 `titleHeader` = page title used in header  
-`description` = page description used in header  
-`keywords` = page keyword(s) used in header, comma separated  
+`description` = page description  
+`keywords` = page keyword(s), comma separated  
 `author` = page author(s), comma separated  
 `language` = page language  
 `theme` = page theme  
