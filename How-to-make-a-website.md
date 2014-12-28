@@ -69,8 +69,8 @@ You can change [setting](https://github.com/markseu/yellowcms/wiki/Yellow%20API#
 `TitleContent` = page title shown in content  
 `TitleNavigation` = page title shown in navigation  
 `TitleHeader` = page title used in header  
-`Description` = page description used in header  
-`Keywords` = page keyword(s) used in header, comma separated  
+`Description` = page description 
+`Keywords` = page keyword(s), comma separated  
 `Author` = page author(s), comma separated  
 
 Check out the result on the [demo server](http://demo.datenstrom.se/).
