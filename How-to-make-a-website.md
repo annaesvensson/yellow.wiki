@@ -10,7 +10,7 @@ The main configuration for your website is file `system/config/config.ini`. You 
 The visual design of your website is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/). 
 
 ## Creating web pages
-Have a look inside your content folder, there's a home folder with your home page. Open the file `page.txt`. You'll see settings and text of the page. You can change `Title` and other setting at the top of a page. Here's an example:
+Have a look inside your content folder, there's a home folder with your home page. Open the file `page.txt`. You'll see settings and text of the page. You can change the `Title` at the top of a page. Here's an example:
 
 ```
 ---
@@ -33,7 +33,7 @@ Yellow documentation gives you more information about how to create small
 web pages, blogs and wikis.
 ```
 
-Now let's add an image (with the [Image plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/image)):
+Now let's add an image (with the [image plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/image)):
 
 ```
 ---
@@ -62,7 +62,7 @@ Yellow documentation gives you more information about how to create small
 web pages, blogs and wikis.
 ```
 
-You can change [setting](https://github.com/markseu/yellowcms/wiki/Yellow%20API#meta-data) at the top of a page. Here are typical settings:
+You can change [settings](https://github.com/markseu/yellowcms/wiki/Yellow%20API#meta-data) at the top of a page. Here are typical settings:
 
 `Title` = page title  
 `TitleContent` = page title shown in content  
