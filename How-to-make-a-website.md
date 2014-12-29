@@ -72,8 +72,6 @@ You can add more [settings](https://github.com/markseu/yellowcms/wiki/Yellow%20A
 `Keywords` = page keyword(s), comma separated  
 `Author` = page author(s), comma separated  
 
-Check out the result on the [demo server](http://demo.datenstrom.se/).
-
 ## Changing navigation and footer
 At the top of your website is the navigation, it's automatically created from your content folders. Only folders with a prefix are shown in the navigation. To add something to the navigation, create a new content folder with a numerical prefix:
 
