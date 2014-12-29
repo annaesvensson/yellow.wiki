@@ -75,7 +75,7 @@ You can add more [settings](https://github.com/markseu/yellowcms/wiki/Yellow%20A
 Check out the result on the [demo server](http://demo.datenstrom.se/).
 
 ## Changing navigation and footer
-At the top of your website is the navigation, it's automatically created from your content folders. To add something to the navigation, create a new content folder. You can sort folders by using a prefix. Only folders with a prefix are shown in the navigation.
+At the top of your website is the navigation, it's automatically created from your content folders. Only folders with a prefix are shown in the navigation. To add something to the navigation, create a new content folder. You can sort folders by using a numerical prefix. 
 
 `content/1-home/` is available as `http://website/`  
 `content/2-blog/` is available as `http://website/blog/`  
