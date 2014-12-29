@@ -62,7 +62,7 @@ Yellow documentation gives you more information about how to create small
 web pages, blogs and wikis.
 ```
 
-You can add more [settings](https://github.com/markseu/yellowcms/wiki/Yellow%20API#meta-data) at the top of a page. Here are typical settings:
+You can add more [settings](https://github.com/markseu/yellowcms/wiki/Yellow-API#meta-data) at the top of a page. Here are typical settings:
 
 `Title` = page title  
 `TitleContent` = page title shown in content  
