@@ -111,5 +111,5 @@ Check out the result on the [demo server](http://demo.datenstrom.se/).
 * [How to add a sub navigation to your website](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub)
 * [How to add icons to your website](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome)
 * [How to include multiple files on your website](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/include)
-* [How to use multiple languages on your website](https://github.com/markseu/yellowcms/wiki/Language%20configuration)
-* [How to use Dropbox to sync your website](https://github.com/markseu/yellowcms/wiki/How%20to%20use%20Dropbox)
+* [How to use multiple languages on your website](https://github.com/markseu/yellowcms/wiki/Language-configuration)
+* [How to use Dropbox to sync your website](https://github.com/markseu/yellowcms/wiki/How-to-use-Dropbox)
