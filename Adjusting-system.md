@@ -36,7 +36,7 @@ The default template for a website is file `system/templates/default.php`:
     <?php $yellow->snippet("content") ?>
     <?php $yellow->snippet("footer") ?>
 
-Write your own templates with the [Yellow API](Yellow API). There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
+Write your own templates with the [Yellow API](Yellow-API). There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
 
 Snippets
 --------
