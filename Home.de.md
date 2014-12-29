@@ -2,7 +2,7 @@
 
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/markseu/yellowcms) 
 
-Yellow ist für Menschen die Webseiten machen. [Besuche Website](http://datenstrom.se/yellow).
+Yellow ist für Menschen die Websites machen. [Besuche Website](http://datenstrom.se/yellow).
 
 ## Erfahre mehr darüber
 
