@@ -15,7 +15,6 @@ Have a look inside your content folder, there's a home folder with your home pag
 ```
 ---
 Title: Home
-Description: Yellow is for people who make websites.
 ---
 Your website works! 
 
