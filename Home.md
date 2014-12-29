@@ -7,28 +7,28 @@ Yellow is for people who make websites. [Visit website](http://datenstrom.se/yel
 ## Learn more about it
 
 * [Welcome](Welcome)
-* [Adding content](Adding content)
-* [Adding media](Adding media)
-* [Adjusting system](Adjusting system)
+* [Adding content](Adding-content)
+* [Adding media](Adding-media)
+* [Adjusting system](Adjusting-system)
 
 ## Tutorials
 
-* [How to add a user account](How to add a user account)
-* [How to make a blog](How to make a blog)
-* [How to make a website](How to make a website)
-* [How to make a wiki](How to make a wiki)
-* [How to use Dropbox](How to use Dropbox)
+* [How to add a user account](How-to-add-a-user-account)
+* [How to make a blog](How-to-make-a-blog)
+* [How to make a website](How-to-make-a-website)
+* [How to make a wiki](How-to-make-a-wiki)
+* [How to use Dropbox](How-to-use-Dropbox)
 
 ## Configurations
 
-* [Language configuration](Language configuration)
-* [Nginx configuration](Nginx configuration)
-* [Security configuration](Security configuration)
+* [Language configuration](Language-configuration)
+* [Nginx configuration](Nginx-configuration)
+* [Security configuration](Security-configuration)
 
 ## Developers
 
-* [Yellow API](Yellow API)
-* [Yellow CLI](Yellow CLI)
-* [Yellow contributors](Yellow contributors)
+* [Yellow API](Yellow-API)
+* [Yellow CLI](Yellow-CLI)
+* [Yellow contributors](Yellow-contributors)
 
 Do you have questions or problems? Get in touch via [GitHub](https://github.com/markseu/yellowcms/issues) or [Email](http://datenstrom.se/contact/).
