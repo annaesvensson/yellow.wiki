@@ -47,7 +47,7 @@ Yellow documentation gives you more information about how to create small
 web pages, blogs and wikis.
 ```
 
-Let's show a shorter title in the navigation:
+Let's show a different title in the navigation:
 
 ```
 ---
@@ -62,7 +62,7 @@ Yellow documentation gives you more information about how to create small
 web pages, blogs and wikis.
 ```
 
-You can change [settings](https://github.com/markseu/yellowcms/wiki/Yellow%20API#meta-data) at the top of a page. Here are typical settings:
+You can add more [settings](https://github.com/markseu/yellowcms/wiki/Yellow%20API#meta-data) at the top of a page. Here are typical settings:
 
 `Title` = page title  
 `TitleContent` = page title shown in content  
@@ -75,7 +75,7 @@ You can change [settings](https://github.com/markseu/yellowcms/wiki/Yellow%20API
 Check out the result on the [demo server](http://demo.datenstrom.se/).
 
 ## Changing navigation and footer
-At the top of your website is the navigation, it's created from your content folders. To add something to the navigation, create a new content folder. You can sort folders by using a prefix. Only folders with a prefix are shown in the navigation.
+At the top of your website is the navigation, it's automatically created from your content folders. To add something to the navigation, create a new content folder. You can sort folders by using a prefix. Only folders with a prefix are shown in the navigation.
 
 On the bottom of your website is the footer, it shows sitename and more information. Open the file `system/snippets/footer.php`. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer. Here's an example:
 
