@@ -44,7 +44,7 @@ what's your favorite.
 3. Enjoy.
 ```
 
-Now let's add an image (with the [Image plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/image)):
+Now let's add an image (with the [image plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/image)):
 
 ```
 ---
