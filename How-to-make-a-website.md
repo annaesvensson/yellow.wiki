@@ -21,7 +21,7 @@ Your website works!
 You can now edit this page or use your text editor. 
 ```
 
-To create a new page, add a new file to a content folder. Set `Title` and more settings at the top of a page. Here's another example:
+To create a new page, add a new file to a content folder. Set the `Title` at the top of a page. Here's another example:
 
 ```
 ---
