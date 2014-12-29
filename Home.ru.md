@@ -7,28 +7,28 @@ Yellow для людей, которые делают сайты. [Посети�
 ## Узнайте больше
 
 * [Добро пожаловать](Welcome.ru)
-* [Добавление контента](Adding content.ru)
-* [Добавление медиа](Adding media.ru)
-* [Настройка системы](Adjusting system.ru)
+* [Добавление контента](Adding-content.ru)
+* [Добавление медиа](Adding-media.ru)
+* [Настройка системы](Adjusting-system.ru)
 
 ## Уроки
 
-* [Как добавить аккаунт пользователя](How to add a user account)
-* [Как сделать блог](How to make a blog)
-* [Как сделать веб-сайт](How to make a website)
-* [Как сделать wiki](How to make a wiki)
-* [Как использовать Dropbox](How to use Dropbox)
+* [Как добавить аккаунт пользователя](How-to-add-a-user-account)
+* [Как сделать блог](How-to-make-a-blog)
+* [Как сделать веб-сайт](How-to-make-a-website)
+* [Как сделать wiki](How-to-make-a-wiki)
+* [Как использовать Dropbox](How-to-use-Dropbox)
 
 ## Настройки
 
-* [Настройка языка](Language configuration)
-* [Настройка Nginx](Nginx configuration)
-* [Настройка безопасности](Security configuration)
+* [Настройка языка](Language-configuration)
+* [Настройка Nginx](Nginx-configuration)
+* [Настройка безопасности](Security-configuration)
 
 ## Разработчикам
 
-* [Yellow API](Yellow API)
-* [Yellow CLI](Yellow CLI)
-* [Участники Yellow](Yellow contributors)
+* [Yellow API](Yellow-API)
+* [Yellow CLI](Yellow-CLI)
+* [Участники Yellow](Yellow-contributors)
 
 У вас возникли вопросы или проблемы? Свяжитесь с помощью [GitHub](https://github.com/markseu/yellowcms/issues) или [Email](http://datenstrom.se/contact/).
