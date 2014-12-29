@@ -344,7 +344,7 @@ So far it's a static HTML page. Let's add dynamic content with [$yellow->page](#
 </html>
 ```
 
-Now let's add more to the template. Usually a page contains navigation and footer:
+Now let's add more to the template. The page gets sitename, navigation and footer:
 
 ```php
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -352,6 +352,7 @@ Now let's add more to the template. Usually a page contains navigation and foote
 <title><?php echo $yellow->page->getHtml("titleHeader") ?></title>
 </head>
 <body>
+<div class="sitename"><h1><?php echo $yellow->page->getHtml("sitename") ?></h1></div>
 <div class="navigation">
 <ul>
 <li>Home</li> 
