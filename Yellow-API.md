@@ -306,8 +306,8 @@ Meta data
 `theme` = page theme  
 `template` = page template  
 `parser` = page parser  
-`modified` = page modification time, YYYY-MM-DD format  
-`published` = page publication date, YYYY-MM-DD format  
+`modified` = page modification time, [YYYY-MM-DD](http://en.wikipedia.org/wiki/ISO_8601) format  
+`published` = page publication date, [YYYY-MM-DD](http://en.wikipedia.org/wiki/ISO_8601) format  
 `tag` = tag(s) for categorisation, comma separated  
 `redirect` = new location or URL  
 `status` = status for workflow   
