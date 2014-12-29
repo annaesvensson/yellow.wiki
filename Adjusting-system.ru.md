@@ -38,7 +38,7 @@
     <?php $yellow->snippet("content") ?>
     <?php $yellow->snippet("footer") ?>
 
-Создайте ваши собственные шаблоны с помощью [Yellow API](Yellow API). Здесь [шаблоны](https://github.com/markseu/yellowcms-extensions/tree/master/templates) которые Вы можете скачать.
+Создайте ваши собственные шаблоны с помощью [Yellow API](Yellow-API). Здесь [шаблоны](https://github.com/markseu/yellowcms-extensions/tree/master/templates) которые Вы можете скачать.
 
 Сниппеты
 --------
