@@ -80,7 +80,7 @@ At the top of your website is the navigation, it's automatically created from yo
 `content/3-wiki/` is available as `http://website/wiki/`  
 `content/4-themes/` is available as `http://website/themes/`  
 
-On the bottom of your website is the footer, it shows sitename and more information. Open the file `system/snippets/footer.php`. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer. Here's an example:
+On the bottom of your website is the footer, it shows sitename and more information. Open the file `system/snippets/footer.php`. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template:
 
 ```php
 <div class="footer">
