@@ -9,7 +9,7 @@ The main configuration for your website is file `system/config/config.ini`. You 
 
 The visual design of your website is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/). 
 
-## Creating web pages
+## Writing web pages
 Have a look inside your content folder, there's a home folder with your home page. Open the file `page.txt`. You'll see settings and text of the page. You can change the `Title` at the top of a page. Here's an example:
 
 ```
@@ -76,6 +76,8 @@ Check out the result on the [demo server](http://demo.datenstrom.se/).
 
 ## Changing navigation and footer
 At the top of your website is the navigation, it's automatically created from your content folders. To add something to the navigation, create a new content folder. You can sort folders by using a prefix. Only folders with a prefix are shown in the navigation.
+
+![Screenshot](images/content-screenshot.png)
 
 On the bottom of your website is the footer, it shows sitename and more information. Open the file `system/snippets/footer.php`. Let's add the [sitemap](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap) template to the footer. Here's an example:
 
