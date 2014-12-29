@@ -22,4 +22,4 @@ You can test the safe mode on the [demo server](http://demo.datenstrom.se/).
 * **HTML filter**: You can disable HTML code and entities in content files
 * **Script filter**: You can remove JavaScript, VBscript and obfuscations 
 * **Link filter**: You can restrict links to http/https/ftp/mailto protocol
-* **No default password** For your own security
+* **No default password**: For your own security
