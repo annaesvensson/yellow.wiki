@@ -11,7 +11,7 @@ Yellow ist für Menschen die Websites machen. [Besuche Website](http://datenstro
 * [Medien hinzufügen](Adding-media)
 * [System angleichen](Adjusting-system)
 
-## Kurzanleitungen
+## Anleitungen
 
 * [Wie man ein Benutzerkonto hinzufügt](How-to-add-a-user-account)
 * [Wie man ein Blog erstellt](How-to-make-a-blog)
