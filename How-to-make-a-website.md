@@ -21,7 +21,7 @@ Your website works!
 You can now edit this page or use your text editor. 
 ```
 
-To create a new page, add a new file to a content folder. Every folder has a text file called `page.txt` or with the name of the folder. That's the default page for a folder. You can also add additional text files. Here's another example:
+To create a new page, add a new file to a content folder. Set `Title` and more settings at the top of a page. Here's another example:
 
 ```
 ---
