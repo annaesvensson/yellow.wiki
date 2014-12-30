@@ -55,6 +55,6 @@ Schau dir die vorhandenen Snippets an. Es gibt [Snippets](https://github.com/mar
 
 Fehlerbehandlung
 ----------------
-Yellow meldet wenn etwas falsch läuft. Beispielsweise zeigt eine fehlende Datei "File not found" angezeigt mit entsprechenden [HTTP-Statuscode](http://de.wikipedia.org/wiki/HTTP-Statuscode). Die Datei `system/config/error404.txt` legt fest wie eine fehlende Datei aussieht. Siehe Webserver-Log für weitere Informationen.
+Yellow meldet wenn etwas falsch läuft. Zum Beispiel zeigt eine fehlende Datei "File not found" an mit entsprechenden [HTTP-Statuscode](http://de.wikipedia.org/wiki/HTTP-Statuscode). Die Datei `system/config/error404.txt` legt fest wie eine fehlende Datei aussieht. Siehe Webserver-Log für weitere Informationen.
 
 [Weiter: Anleitungen →](Home.de)
