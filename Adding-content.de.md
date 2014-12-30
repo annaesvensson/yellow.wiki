@@ -1,12 +1,12 @@
 Inhalt hinzufügen
 =================
-Alle Inhalte befinden sich im **Content-Verzeichnis**. Hier aktualisiere du deine Website. 
+Alle Inhalte befinden sich im **Content-Verzeichnis**. Hier aktualisiere du deine Webseite. 
 
 ![Screenshot](images/content-screenshot.png)
 
-Die Installation von Yellow hat zwei Content-Verzeichnisse. Es ist nur ein Beispiel um loszulegen, verändere es so wie du willst. Alle Content-Verzeichnisse stehen auf deiner Website zur Verfügung. In jedem Verzeichnis gibt es eine Datei mit Namen `page.txt` oder dem Namen des Verzeichnisses. Man kann auch weitere Textdateien hinzufügen.
+Die Installation von Yellow hat zwei Content-Verzeichnisse. Es ist nur ein Beispiel um loszulegen, verändere es so wie du willst. Alle Content-Verzeichnisse stehen auf deiner Webseite zur Verfügung. In jedem Verzeichnis gibt es eine Datei mit Namen `page.txt` oder dem Namen des Verzeichnisses. Man kann auch weitere Textdateien hinzufügen.
 
-Im Prinzip ist das was du im Dateimanager siehst die Website die du bekommst.
+Im Prinzip ist das was du im Dateimanager siehst die Webseite die du bekommst.
 
 Dateien und Verzeichnisse
 -------------------------
