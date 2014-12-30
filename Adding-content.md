@@ -2,13 +2,13 @@ All content is located in the **content folder**. You can update your website he
 
 ![Screenshot](images/content-screenshot.png)
 
-The installation of Yellow has two content folders. They are just an example to get you started, change them as you like. All content folders are available on your website. Every folder has a text file called `page.txt` or with the name of the folder. That's the default page for a folder. You can also add additional text files.
+The installation of Yellow comes with two pages. They are just an example to get you started, change them as you like. All `content` folders are available on your website. Every folder has a text file called `page.txt` or with the name of the folder. That's the default page for a folder. You can also add additional text files.
 
 Basically, what you see in the file manager is the website you'll get.
 
 Files and folders
 -----------------
-The website navigation is automatically created from your content folders. Only folders with a prefix are shown in the navigation. Folders with prefix are for visible pages, folders without prefix are for invisible pages. The difference is that invisible pages don't show up in navigation, search and so on. All files and folders can have a prefix for sorting:
+The website navigation is automatically created from your `content` folders. Only folders with a prefix are shown in the navigation. Folders with prefix are for visible pages, folders without prefix are for invisible pages. The difference is that invisible pages don't show up in navigation, search and so on. All files and folders can have a prefix for sorting:
 
 1. Folders can have a numerical prefix, e.g. `1-home` `2-about`
 2. Files can have a date prefix for sorting, e.g. `2013-04-07-blog-article.txt`
