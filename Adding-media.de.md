@@ -4,7 +4,7 @@ Alle Medien befinden sich im **Media-Verzeichnis**. Hier speicherst du Bilder un
 
 ![Screenshot](images/media-screenshot.png)
 
-Die Installation von Yellow kommt mit einem Media-Verzeichnis. Das `images`-Verzeichnis ist für deine Bilder. Bei einer kleinen Webseite kannst du alle Bilder in ein Verzeichnis ablegen, ansonsten benutzt man mehrere Verzeichnisse. Alle Medien-Verzeichnisse und Dateitypen stehen auf deiner Webseite zur Verfügung.
+Das `images`-Verzeichnis ist für deine Bilder. Bei einer kleinen Webseite kannst du alle Bilder in ein Verzeichnis ablegen, ansonsten benutzt man mehrere Verzeichnisse. Alle `media`-Verzeichnisse und Dateitypen stehen auf deiner Webseite zur Verfügung.
 
 Erstelle weitere Verzeichnisse und organisiere Medien so wie du willst.
 
