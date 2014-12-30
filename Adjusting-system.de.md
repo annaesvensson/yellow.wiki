@@ -4,13 +4,13 @@ Alle Systemdateien befinden sich im **System-Verzeichnis**. Hier änderst du Ein
 
 ![Screenshot](images/system-screenshot.png)
 
-Das `config`-Verzeichnis enthält Konfigurationsdateien. Das `core`-Verzeichnis ist für die Yellow-Software. Das `plugin`-Verzeichnis ist für Yellow-Erweiterungen. Die meisten Einstellungen geschehen in den `snippets` und `templates`-Verzeichnissen, dort wird die Funktionalität der Website definiert. Im `themes`-Verzeichnis speichert man das visuelle Design einer Website.
+Das `config`-Verzeichnis enthält Konfigurationsdateien. Das `core`-Verzeichnis ist für die Yellow-Software. Das `plugin`-Verzeichnis ist für Yellow-Erweiterungen. Die meisten Einstellungen geschehen in den `snippets` und `templates`-Verzeichnissen, dort wird die Funktionalität der Webseite definiert. Im `themes`-Verzeichnis speichert man das visuelle Design einer Webseite.
 
-Änderungen in diesen Verzeichnissen wirken sich auf die gesamte Website aus.
+Änderungen in diesen Verzeichnissen wirken sich auf alle Webseiten aus.
 
 Einstellungen
 -------------
-Die zentrale Konfigurationsdateie ist `system/config/config.ini`. Dort kannst du die Standardeinstellungen deiner Website festlegen. Bei einer neuen Installation sollte man Sitename, Author und Sprache einstellen:
+Die zentrale Konfigurationsdateie ist `system/config/config.ini`. Dort kannst du die Standardeinstellungen deiner Webseite festlegen. Bei einer neuen Installation sollte man Sitename, Author und Sprache einstellen:
 
     sitename = Anna Svensson Design
     author = Anna Svensson
@@ -31,7 +31,7 @@ Templates
 Die Ausgabe von Seiten wird durch Templates gesteuert. Es gibt ein Standart-Template in der Datei `system/config/config.ini`. Ein unterschiedliches Template kann man in den Einstellungen einer Seite festlegen, z.B. `Theme: blog` benutzt die Datei`system/templates/blog.php`. Ansonsten wird das Standart-Template oder das mit dem Verzeichnisnamen benutzt.
 
 
-Das Standart-Template einer Website ist die Datei `system/templates/default.php`:
+Das Standart-Template einer Webseite ist die Datei `system/templates/default.php`:
 
     <?php $yellow->snippet("header") ?>
     <?php $yellow->snippet("sitename") ?>
@@ -39,7 +39,7 @@ Das Standart-Template einer Website ist die Datei `system/templates/default.php`
     <?php $yellow->snippet("content") ?>
     <?php $yellow->snippet("footer") ?>
 
-Schreibe Templates mit der [Yellow API](Yellow-API). Es gibt [Templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) die man herunterladen kann.
+Schreibe Templates mit der [Yellow-API](Yellow-API). Es gibt [Templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) die man herunterladen kann.
 
 Snippets
 --------
