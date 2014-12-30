@@ -2,7 +2,7 @@ All media is located in the **media folder**. You can store your images and othe
 
 ![Screenshot](images/media-screenshot.png)
 
-The installation of Yellow comes with one media folder. The `images` folder is the place to store your images. For a small website put all images inside this folder, otherwise use multiple folders. All media folders are available on your website, you can use any file type you want.
+The `images` folder is the place to store your images. For a small website put all images inside this folder, otherwise use multiple folders. All `media` folders are available on your website, you can use any file type you want.
 
 Create additional folders and organise media files as you like.
 
