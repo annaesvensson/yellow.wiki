@@ -6,10 +6,10 @@ Yellow ist für Menschen die Websites machen. [Besuche Website](http://datenstro
 
 ## Erfahre mehr darüber
 
-* [Willkommen](Welcome)
-* [Inhalt hinzufügen](Adding-content)
-* [Medien hinzufügen](Adding-media)
-* [System angleichen](Adjusting-system)
+* [Willkommen](Welcome.de)
+* [Inhalt hinzufügen](Adding-content.de)
+* [Medien hinzufügen](Adding-media.de)
+* [System angleichen](Adjusting-system.de)
 
 ## Anleitungen
 
