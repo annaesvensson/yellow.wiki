@@ -73,12 +73,7 @@ You can add more [settings](https://github.com/markseu/yellowcms/wiki/Yellow-API
 `Author` = page author(s), comma separated  
 
 ## Changing navigation and footer
-At the top of your website is the navigation, it's automatically created from your content folders. Only folders with a prefix are shown in the navigation. To add something to the navigation, create a new content folder with a numerical prefix:
-
-`content/1-home/` is available as `http://website/`  
-`content/2-blog/` is available as `http://website/blog/`  
-`content/3-wiki/` is available as `http://website/wiki/`  
-`content/4-themes/` is available as `http://website/themes/`  
+At the top of your website is the navigation, it's automatically created from your content folders. Only folders with a prefix are shown in the navigation. To add something to the navigation, create a new content folder with a numerical prefix.
 
 On the bottom of your website is the footer, it shows sitename and more information. Open the file `system/snippets/footer.php`. Let's add the [sitemap template](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap):
 
