@@ -14,8 +14,8 @@ Yellow ist für Menschen die Webseiten machen. [Besuche die Yellow-Webseite](htt
 ## Anleitungen
 
 * [Benutzerkonto hinzufügen](How-to-add-a-user-account)
-* [Blog einrichten](How-to-make-a-blog)
-* [Webseiten bereitstellen](How-to-make-a-website)
+* [Blog erstellen](How-to-make-a-blog)
+* [Webseiten erstellen](How-to-make-a-website)
 * [Wiki erstellen](How-to-make-a-wiki)
 * [Dropbox benutzten](How-to-use-Dropbox)
 
