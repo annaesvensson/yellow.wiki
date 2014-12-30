@@ -13,7 +13,7 @@ Dateien und Verzeichnisse
 Die Navigation wird automatisch aus deinen Content-Verzeichnissen erstellt. Es werden nur Verzeichnisse mit einem Präfix in der Navigation angezeigt. Verzeichnisse mit Präfix sind für sichtbare Seiten, Verzeichnisse ohne Präfix sind für unsichtbare Seiten. Der Unterschied ist dass unsichtbare Seiten nicht in Navigation, Suche und so weiter auftauchen. Alle Dateien und Verzeichnisse können einen Präfix zum Sortieren benutzen:
 
 1. Verzeichnisse können einen numerischen Präfix haben, z.B. `1-home` `2-about`
-2. Dateien mit Datumspräfix zum Sortieren, z.B. `2013-04-07-blog-article.txt`
+2. Dateien können einen Datumspräfix haben, z.B. `2013-04-07-blog-article.txt`
 3. Ohne Präfix bedeutet es gibt keine besondere Reihenfolge, z.B. `wiki-article.txt`
 
 Präfix und Suffix werden aus der Adresse entfernt, damit es besser aussieht. Zum Beispiel ist das Verzeichnis `content/2-about/` vorhanden als `http://website/about/`. Die Datei `content/2-about/contact.txt` wird zu `http://website/about/contact`.
