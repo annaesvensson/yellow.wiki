@@ -12,8 +12,8 @@
 ------
 Вот, как использовать изображения и фотографии на странице. Откройте файл `content/1-home/page.txt` в вашем любимом редакторе. Добавьте `![image](icon.png)` к тексту страницы. Теперь домашняя страница показывает значок. 
 
-`![image](icon.png)` показывает изображение `http://website/images/icon.png`  
-`![image](picture.jpg)` показывает изображение `http://website/images/picture.jpg`  
+`![image](icon.png)` показывает `http://website/images/icon.png`  
+`![image](picture.jpg)` показывает `http://website/images/picture.jpg`  
 
 Чтобы использовать несколько изображений, добавьте несколько файлов в папку изображений.
 
@@ -21,8 +21,8 @@
 ------------
 Yellow не имеет встроенного механизма управления размерами изображений, но есть [плагин image](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/image) для изменения размера изображений и миниатюр.
 
-`[image icon.png]` показывает изображение `http://website/images/icon.png`  
-`[image picture.jpg]` показывает изображение `http://website/images/picture.jpg`  
+`[image icon.png]` показывает `http://website/images/icon.png`  
+`[image picture.jpg]` показывает `http://website/images/picture.jpg`  
 
 Различные стили:
 
@@ -40,8 +40,8 @@ Yellow не имеет встроенного механизма управле�
 ------
 Yellow не имеет встроенной поддержки видео, но вы можете использовать плагины [Youtube](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/youtube) и [Vimeo](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/vimeo) чтобы вставлять видео.
 
-`[youtube fhs55HEl-Gc]` показывает видео `http://www.youtube.com/watch?v=fhs55HEl-Gc`  
-`[vimeo 13387502]` показывает видео `http://vimeo.com/13387502`  
+`[youtube fhs55HEl-Gc]` показывает `http://www.youtube.com/watch?v=fhs55HEl-Gc`  
+`[vimeo 13387502]` показывает `http://vimeo.com/13387502`  
 
 Вставить видео с YouTube:
 
