@@ -40,5 +40,5 @@ Open Dropbox website. Select the `www` folder, click on the 'Share' button and e
 * **Syncing files**: You can edit your website from any computer
 * **Working offline**: You can update files anywhere and sync them later
 * **Version control**: You can see when something has changed
-* **Backup**: You can restore files that were accidentally deleted
+* **Backup**: You can restore files that were accidentally changed or deleted
 * **No FTP**: Files are automatically uploaded to your website
