@@ -31,4 +31,8 @@ Yellow для людей, которые делают сайты. [Посети�
 * [Yellow CLI](Yellow-CLI)
 * [Участники Yellow](Yellow-contributors)
 
+<a href="https://github.com/markseu/yellowcms/wiki/Home.ru"><img src="/markseu/yellowcms/wiki/images/language-ru.png" alt="Русский" align="right"></a> 
+<a href="https://github.com/markseu/yellowcms/wiki/Home"><img src="/markseu/yellowcms/wiki/images/language-en.png" alt="English" align="right"></a> 
+<a href="https://github.com/markseu/yellowcms/wiki/Home.de"><img src="/markseu/yellowcms/wiki/images/language-de.png" alt="Deutsch" align="right"></a>
+
 У вас возникли вопросы или проблемы? Свяжитесь с помощью [GitHub](https://github.com/markseu/yellowcms/issues) или [Email](http://datenstrom.se/contact/).
