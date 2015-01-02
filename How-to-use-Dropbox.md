@@ -3,7 +3,7 @@ Learn how to sync your website with Dropbox and update it from anywhere.
 ## Install Dropbox
 Download and install the [Dropbox Linux version](https://www.dropbox.com/install?os=lnx).
 
-:exclamation: Requirements: You need a web server with SSH access and install permissions. This does not work on a shared web hosting. If unsure, check with your web hosting provider.
+:exclamation: Important: You need a web server with SSH access and install permissions. This does not work on a shared web hosting. If unsure, check with your web hosting provider.
 
 If you're running Dropbox for the first time on your server, you will be asked to copy and paste a link in a web browser. This will connect your server to a Dropbox account. It's best to create a new Dropbox account for your server. Do not use your main Dropbox account or all files will be synced. Once you connected your account it will be synced with the `~/Dropbox` folder on the server.
 
