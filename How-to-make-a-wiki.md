@@ -4,7 +4,7 @@ Learn how to make a wiki with Yellow and work together with multiple people.
 
 Download and install the [Yellow wiki extension](https://github.com/markseu/yellowcms-extensions/tree/master/templates/wiki).
 
-Your wiki is available as `http://website/wiki/` or `http://website/`, depending on how you configure your content folder. If you want the wiki on your home page, rename the wiki folder to '1-wiki' and delete '1-home'. If there's no home folder then the first content folder will be used as home page.
+Your wiki is available as `http://website/wiki/` or `http://website/`, depending on how you configure your `content` folder. If you want the wiki on your home page, rename the wiki folder to '1-wiki' and delete '1-home'. If there's no home folder then the first folder will be used as home page.
 
 The main configuration for your wiki is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
 
@@ -12,7 +12,7 @@ The visual design of your wiki is defined with themes. You can change the defaul
 
 ## Writing wiki pages
 
-Have a look inside your content folder, there's a wiki folder with all your wiki pages. Open the file `wiki-page.txt`. You'll see settings and text of the page. You can change `Title` and other settings at the top of a page. Here's an example:
+Have a look inside your `content` folder, there's a wiki folder with all your wiki pages. Open the file `wiki-page.txt`. You'll see settings and text of the page. You can change `Title` and other settings at the top of a page. Here's an example:
 
 ```
 ---
