@@ -35,4 +35,4 @@ Yellow is for people who make websites. [Visit the Yellow website](http://datens
 <a href="https://github.com/markseu/yellowcms/wiki/Home"><img src="/markseu/yellowcms/wiki/images/language-en.png" alt="English" align="right"></a> 
 <a href="https://github.com/markseu/yellowcms/wiki/Home.de"><img src="/markseu/yellowcms/wiki/images/language-de.png" alt="Deutsch" align="right"></a>
 
-Do you have questions or problems? Get in touch via [GitHub](https://github.com/markseu/yellowcms/issues) or [Email](http://datenstrom.se/contact/).
+Do you have questions? Get in touch via [GitHub](https://github.com/markseu/yellowcms/issues) or [Email](http://datenstrom.se/contact/).
