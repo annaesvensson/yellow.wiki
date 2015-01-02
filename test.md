@@ -5,3 +5,7 @@ test 1
 test 2
 
 <img src="images//welcome-yellow.jpg" alt="English" align="right">
+
+test 3
+
+<img src="images/language-en.png" alt="English" align="right">
