@@ -21,7 +21,7 @@ Your website works!
 You can now edit this page or use your text editor. 
 ```
 
-To create a new page, add a new file to a content folder. Set the `Title` at the top of a page. Here's another example:
+At the top of your website is the navigation, it's automatically created from your content folders. To add something to the navigation, create a new content folder with a numerical prefix. To create a new page, add a new file to a content folder. Set the `Title` at the top of a page. Here's another example:
 
 ```
 ---
@@ -71,22 +71,6 @@ You can add more [settings](https://github.com/markseu/yellowcms/wiki/Yellow-API
 `Description` = page description  
 `Keywords` = page keyword(s), comma separated  
 `Author` = page author(s), comma separated  
-
-## Changing navigation and footer
-At the top of your website is the navigation, it's automatically created from your content folders. Only folders with a prefix are shown in the navigation. To add something to the navigation, create a new content folder with a numerical prefix.
-
-On the bottom of your website is the footer, it shows sitename and more information. Open the file `system/snippets/footer.php`. Let's add the [sitemap template](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap):
-
-```php
-<div class="footer">
-<a href="<?php echo $yellow->page->base."/" ?>">&copy; 2014 <?php echo $yellow->page->getHtml("sitename") ?></a>.
-<a href="<?php echo $yellow->page->base."/sitemap/" ?>">Sitemap</a>. 
-<a href="http://datenstrom.se/yellow">Made with Yellow</a>.
-</div>
-</div>
-</body>
-</html>
-```
 
 Check out the result on the [demo server](http://demo.datenstrom.se/).
 
