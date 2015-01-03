@@ -12,7 +12,7 @@ Eine Möglichkeit deine Webseite zu bearbeiten ist der Webbrowser. Klicke auf de
 
 Dateimanager
 ------------
-Eine weitere Möglichkeit deine Webseite zu bearbeiten ist der Dateimanager. Alles besteht nur aus Dateien und Verzeichnissen. Du kannst deinen Lieblingseditor benutzen. Du musst keine neue Textverarbeitung erlernen, benutze das was du bereits kennst. Erfahrene Benutzer können auch die Befehlszeile verwenden, beispielsweise um statische Seiten zu erstellen und Dinge zu automatisieren.
+Eine weitere Möglichkeit deine Webseite zu bearbeiten ist der Dateimanager. Alles besteht nur aus Dateien und Verzeichnissen. Du kannst deinen Lieblingseditor benutzen. Du musst keine neue Textverarbeitung erlernen, nimm einfach das was du bereits kennst. Erfahrene Benutzer können auch die Befehlszeile verwenden, beispielsweise um statische Seiten zu erstellen und Dinge zu automatisieren.
 
 Nicht viel zu lernen
 --------------------
