@@ -29,21 +29,15 @@
     
     Теперь Вы можете редактировать эту страницу или использовать текстовый редактор.
 
-Не стесняйтесь использовать несколько языков и международных символов.
+Вы можете писать страницы в [Markdown](http://ru.wikipedia.org/wiki/Markdown). По большей части, пишите текст, как по электронной почте, и она станет страницей. Расширенное форматирование возможно с [HTML](http://ru.wikipedia.org/wiki/HTML) и [плагинами](https://github.com/markseu/yellowcms-extensions/tree/master/plugins). Как отформатировать текст:
 
-Форматирование текста
----------------
-Вы можете писать страницы в [Markdown](http://ru.wikipedia.org/wiki/Markdown). По большей части, пишите текст, как по электронной почте, и она станет страницей. Расширенное форматирование возможно с [HTML](http://ru.wikipedia.org/wiki/HTML) и [плагинами](https://github.com/markseu/yellowcms-extensions/tree/master/plugins).
-
-Выделяйте текст:
-
-    Normal *italic* **bold** `code`
+    Normal *курсивом* **жирным шрифтом** `code`
 
 Составляйте списки:
 
-    * item one
-    * item two
-    * item three
+    * Пункт один
+    * Пункт два
+    * Пункт три
 
 Публикуйте ссылки:
 
