@@ -1,16 +1,18 @@
 Yellow offers an API for developers.
 
-$yellow
--------
-**[$yellow->page](#yellow-page)** is the current page  
+Yellow objects
+--------------
+**[$yellow->page](#yellow-page)** gives access to current page  
 **[$yellow->pages](#yellow-pages)** gives access to pages from file system  
 **[$yellow->config](#yellow-config)** gives access to configuration  
 **[$yellow->text](#yellow-text)** gives access to text strings  
-**[$yellow->toolbox](#yellow-toolbox)** gives access to toolbox with helpers  
-**[$yellow->plugins](#yellow-plugins)** gives access to plugins
+**[$yellow->plugins](#yellow-plugins)** gives access to plugins  
+**[$yellow->toolbox](#yellow-toolbox)** is a toolbox with helpers  
 
-$yellow->page
--------------
+Yellow page
+-----------
+The following gives access to current page:
+
 **$yellow->page->get($key)**  
 Return page [meta data](#meta-data)  
 
@@ -30,10 +32,10 @@ Return parent page relative to current page, NULL if none
 Return top-level page for current page, NULL if none
 
 **$yellow->page->getSiblings($showInvisible = false)**  
-Return pages on the same level as current page
+Return [page collection](#yellow-page-collection) with pages on the same level as current page
 
 **$yellow->page->getChildren($showInvisible = false)**  
-Return child pages relative to current page
+Return [page collection](#yellow-page-collection) with child pages relative to current page
 
 **$yellow->page->getLocation()**  
 Return absolute page location
@@ -71,24 +73,9 @@ Check if page is visible in navigation
 **$yellow->page->isCacheable()**  
 Check if page is cacheable
 
-$yellow->pages
---------------
-**$yellow->pages->find($location, $absoluteLocation = false)**  
-Return one page from file system, NULL if not found
-
-**$yellow->pages->index($showInvisible = false, $showLanguages = false, $levelMax = 0)**  
-Return page collection with all pages from file system
-
-**$yellow->pages->top($showInvisible = false)**  
-Return page collection with top-level navigation
-
-**$yellow->pages->path($location, $absoluteLocation = false)**  
-Return page collection with path ancestry
-
-**$yellow->pages->translation($location, $absoluteLocation = false, $showInvisible = false)**  
-Return page collection with multiple languages
-
-The following works for any page collection:
+Yellow page collection
+----------------------
+The following is available for a collection of pages:
 
 **$pages->filter($key, $value, $exactMatch = true)**  
 Filter page collection by [meta data](#meta-data)  
@@ -144,8 +131,29 @@ Return last page in page collection
 **$pages->isPagination()**  
 Check if there is an active pagination
 
-$yellow->config
----------------
+Yellow pages
+------------
+The following gives access to pages from file system:
+
+**$yellow->pages->find($location, $absoluteLocation = false)**  
+Return one page from file system, NULL if not found
+
+**$yellow->pages->index($showInvisible = false, $showLanguages = false, $levelMax = 0)**  
+Return [page collection](#yellow-page-collection) with all pages from file system
+
+**$yellow->pages->top($showInvisible = false)**  
+Return [page collection](#yellow-page-collection) with top-level navigation
+
+**$yellow->pages->path($location, $absoluteLocation = false)**  
+Return [page collection](#yellow-page-collection) with path ancestry
+
+**$yellow->pages->translation($location, $absoluteLocation = false, $showInvisible = false)**  
+Return [page collection](#yellow-page-collection) with multiple languages
+
+Yellow config
+-------------
+The following gives access to configuration:
+
 **$yellow->config->get($key)**  
 Return configuration
 
@@ -161,8 +169,10 @@ Return configuration modification time, Unix time
 **$yellow->config->isExisting($key)**  
 Check if configuration exists
 
-$yellow->text
--------------
+Yellow text
+-----------
+The following gives access to text strings:
+
 **$yellow->text->get($key)**  
 Return text string
 
@@ -178,41 +188,9 @@ Return text modification time, Unix time
 **$yellow->text->isExisting($key)**  
 Check if text string exists
 
-$yellow->toolbox
----------------
-**$yellow->toolbox->normaliseLocation($location, $pageBase, $pageLocation, $filterStrict = true)**  
-Normalise location, make absolute location
-
-**$yellow->toolbox->normaliseArgs($text, $appendSlash = true, $filterStrict = true)**  
-Normalise location arguments
-
-**$yellow->toolbox->normaliseName($text, $removePrefix = true, $removeExtension = false, $filterStrict = false)**  
-Normalise file/directory/attribute name
-
-**$yellow->toolbox->getHttpStatusFormatted($statusCode)**  
-Return human readable HTTP server status
-
-**$yellow->toolbox->getHttpTimeFormatted($timestamp)**  
-Return human readable HTTP time
-
-**$yellow->toolbox->getTextArgs($text, $optional = "-")**  
-Return arguments from text string
-
-**$yellow->toolbox->createTextDescription($text, $lengthMax, $removeHtml = true, $endMarker = "", $endMarkerText = "")**  
-Create description from text string
-
-**$yellow->toolbox->createTextKeywords($text, $keywordsMax)**  
-Create keywords from text string
-
-$yellow->plugins
-----------------
-**$yellow->plugins->register($name, $class, $version)**  
-Register plugin
-
-**$yellow->plugins->isExisting($name)**  
-Check if plugin exists
-
-The following events are available for plugins:
+Yellow plugins
+--------------
+The following is available for plugins:
 
 **function onLoad($yellow)**  
 Handle plugin initialisation
@@ -244,8 +222,36 @@ Handle command help
 **function onCommand($args)**  
 Handle command
 
-Debugging
----------
+**$yellow->plugins->register($name, $class, $version)**  
+Register plugin
+
+**$yellow->plugins->isExisting($name)**  
+Check if plugin exists
+
+Yellow toolbox
+--------------
+The following helpers are available:
+
+**$yellow->toolbox->normaliseLocation($location, $pageBase, $pageLocation, $filterStrict = true)**  
+Normalise location, make absolute location
+
+**$yellow->toolbox->normaliseArgs($text, $appendSlash = true, $filterStrict = true)**  
+Normalise location arguments
+
+**$yellow->toolbox->normaliseName($text, $removePrefix = true, $removeExtension = false, $filterStrict = false)**  
+Normalise file/directory/attribute name
+
+**$yellow->toolbox->getHttpStatusFormatted($statusCode)**  
+Return human readable HTTP server status
+
+**$yellow->toolbox->getHttpTimeFormatted($timestamp)**  
+Return human readable HTTP time
+
+**$yellow->toolbox->getTextArgs($text, $optional = "-")**  
+Return arguments from text string
+
+Yellow debugging
+----------------
 Open `system/core/core.php` and change first line to `<?php define("DEBUG", 1);`
 ```
 Yellow::sendPage Content-Type: text/html; charset=UTF-8
@@ -272,29 +278,16 @@ YellowToolbox::findLocationFromFile /blog/fika-is-good-for-you <- content/2-blog
 ```
 
 The following debug levels are available:
-- 1 = request information
-- 2 = more information, files and folders
-- 3 = lots of details, configuration 
-- 4 = everything
 
-Benchmarking
-------------
-Here are some Yellow benchmarks for the [Yellow demo](https://github.com/markseu/yellowcms-demo/) and a [single page](https://github.com/markseu/yellowcms/blob/master/content/1-home/page.txt):
-
-```
-Yellow 0.4.10
-YellowCommandline::buildStatic time:626 ms
-Yellow::request time:6 ms
-```
-
-```
-Yellow 0.3.19
-YellowCommandline::buildStatic time:1310 ms
-Yellow::request time:6 ms
-```
+* 1 = request information
+* 2 = more information, files and folders
+* 3 = lots of details, configuration 
+* 4 = everything, hardcore
 
 Meta data
 ---------
+The following settings are available in pages:
+
 `title` = page title  
 `titleContent` = page title shown in content  
 `titleNavigation` = page title shown in navigation  
