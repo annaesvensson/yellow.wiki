@@ -25,17 +25,11 @@ Lass uns einen Blick auf Textdateien werfen. Öffne die Datei `content/1-home/pa
     ---
     Title: Home
     ---
-    Your website works!
+    Deine Webseite funktioniert!
     
-    You can now edit this page or use your text editor.
+    Du kannst jetzt diese Seite editieren oder deinen Texteditor benutzen.
 
-Es ist möglich mehrere Sprachen und internationale Zeichen zu verwenden.
-
-Textformatierung
-----------------
-Du kannst Seiten mit [Markdown](http://de.wikipedia.org/wiki/Markdown) schreiben. Schreibe Text größtenteils wie eine E-Mail und es wird zur Webseite. Erweitertes Formatieren ist mit [HTML](http://de.wikipedia.org/wiki/HTML) und [Plugins](https://github.com/markseu/yellowcms-extensions/tree/master/plugins) möglich.
-
-Text hervorheben:
+Du kannst Seiten mit [Markdown](http://de.wikipedia.org/wiki/Markdown) schreiben. Es ist eine praktische Art Webseiten zu bearbeiten. Schreibe Text größtenteils wie eine E-Mail und es wird zur Webseite. Erweitertes Formatieren ist mit [HTML](http://de.wikipedia.org/wiki/HTML) und [Plugins](https://github.com/markseu/yellowcms-extensions/tree/master/plugins) möglich. Wie man Text formatiert mit Markdown:
 
     Normal *Kursiv* **Fettschrift** `Code`
 
