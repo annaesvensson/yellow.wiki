@@ -4,9 +4,9 @@ Here's how to set up a website with better security.
 
 Open `system/config/config.ini` and change `webinterfaceServerScheme = https`.
 
-If you are editing your website in a web browser, enable secure connection and your browser communicates over a secure channel ([HTTPS](https://en.wikipedia.org/wiki/HTTP_Secure)). This will protect your login information, for example when using a wireless Internet ([WI-FI](https://en.wikipedia.org/wiki/Wi-Fi)).
-
 **Important:** You need a web server with SSL support and valid certificate. If unsure, check with your web hosting provider.
+
+If you are editing your website in a web browser, enable secure connection and your browser communicates over a secure channel ([HTTPS](https://en.wikipedia.org/wiki/HTTP_Secure)). This will protect your login information, for example when using a wireless Internet ([WI-FI](https://en.wikipedia.org/wiki/Wi-Fi)).
 
 ## Safe mode
 
