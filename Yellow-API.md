@@ -286,7 +286,7 @@ The following debug levels are available:
 
 Meta data
 ---------
-The following settings are available in pages:
+The following page settings are available:
 
 `title` = page title  
 `titleContent` = page title shown in content  
