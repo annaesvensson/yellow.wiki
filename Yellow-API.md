@@ -199,7 +199,7 @@ Handle plugin initialisation
 Handle request
 
 **function onParseMeta($page, $text)**  
-Handle page meta data parsing
+Handle page [meta data](#meta-data) parsing
 
 **function onParseContentText($page, $text)**  
 Handle page content parsing of raw format
