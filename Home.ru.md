@@ -2,7 +2,7 @@
 
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/markseu/yellowcms) 
 
-Yellow для людей, которые делают сайты. [Посетить веб-сайт](http://datenstrom.se/yellow).
+Yellow для людей, которые делают сайты. [Посетить веб-сайт Yellow](http://datenstrom.se/yellow/yellow-русский).
 
 ## Узнайте больше
 
