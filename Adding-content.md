@@ -27,7 +27,7 @@ Let's have a closer look at text files. Open the file `content/1-home/page.txt` 
     
     You can now edit this page or use your text editor.
 
-You can write pages in [Markdown](http://en.wikipedia.org/wiki/Markdown). For the most part, write text like an email and it becomes a web page.  Advanced formatting is possible with [HTML](http://en.wikipedia.org/wiki/HTML) and [plugins](https://github.com/markseu/yellowcms-extensions/tree/master/plugins). Here's how you can format text with Markdown:
+You can write pages in [Markdown](http://en.wikipedia.org/wiki/Markdown). It's a practical way to edit web pages. For the most part, write text like an email and it becomes a web page.  Advanced formatting is possible with [HTML](http://en.wikipedia.org/wiki/HTML) and [plugins](https://github.com/markseu/yellowcms-extensions/tree/master/plugins). Here's how you format text with Markdown:
 
     Normal *italic* **bold** `code`
 
