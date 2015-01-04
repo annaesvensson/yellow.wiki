@@ -311,7 +311,7 @@ The following page settings are available:
 
 Example
 -------
-Here's how to write a template from scratch. Let's start with a very basic example:
+Here's how to write a page template from scratch. Let's start with a very basic example:
 
 ```php
 <html xmlns="http://www.w3.org/1999/xhtml">
