@@ -419,3 +419,5 @@ If you want breadcrumbs with a different separator, pass an argument to the snip
 ```
 
 Congratulations you are now an Yellow expert.
+
+[Next: Yellow CLI →](Yellow-CLI)

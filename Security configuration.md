@@ -23,3 +23,5 @@ You can test the safe mode on the [demo server](http://demo.datenstrom.se/).
 * **Link filter**: You can restrict links to http/https/ftp/mailto protocol
 * **Secure login**: Passwords are stored with bcrypt per default 
 * **No default login**: For your own security there's no default user
+
+[Next: Developers →](Home)

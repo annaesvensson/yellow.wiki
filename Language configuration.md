@@ -60,3 +60,5 @@ As a final step translate language files. There should be one language file per 
 * [How to show available languages on a page](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/languagepage)
 * [How to add a language selection to website](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/languagesite)
 * [How to restrict which users can edit a page](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
+
+[Next: Nginx configuration →](Nginx-configuration)

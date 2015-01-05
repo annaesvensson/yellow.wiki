@@ -54,3 +54,5 @@ server {
 * **High performance**: faster than Apache, especially under high load
 * **Low memory usage**: small memory consumption, ideal for static files 
 * **Popular**: one of the most used web servers (according to Netcraft)
+
+[Next: Security configuration →](Security-configuration)

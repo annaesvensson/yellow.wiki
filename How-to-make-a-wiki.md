@@ -110,3 +110,5 @@ Check out the result in the [demo wiki](http://demo.datenstrom.se/wiki/).
 * [How to add a user account to your wiki](https://github.com/markseu/yellowcms/wiki/How-to-add-a-user-account)
 * [How to restrict which users can edit your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
 * [How to enable safe mode on your wiki](https://github.com/markseu/yellowcms/wiki/Security-configuration)
+
+[Next: How to use Dropbox →](How-to-use-Dropbox)

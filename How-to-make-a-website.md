@@ -92,3 +92,5 @@ Check out the result on the [demo server](http://demo.datenstrom.se/).
 * [How to include multiple files on your website](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/include)
 * [How to use multiple languages on your website](https://github.com/markseu/yellowcms/wiki/Language-configuration)
 * [How to use Dropbox to sync your website](https://github.com/markseu/yellowcms/wiki/How-to-use-Dropbox)
+
+[Next: How to make a wiki →](How-to-make-a-wiki)

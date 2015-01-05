@@ -42,3 +42,5 @@ Open Dropbox website. Select the `www` folder, click on the 'Share' button and e
 * **Version control**: You can see when something has changed
 * **Backup**: You can restore files that were accidentally changed or deleted
 * **No FTP**: Files are automatically uploaded to your website
+
+[Next: Configurations →](Home)

@@ -23,3 +23,5 @@ All users are stored in file `system/config/user.ini`. The configuration file us
 * **Multiple languages**: You can set an individual language for each user
 * **Home pages**: You can set an individual home page for each user
 * **No database**: Everything is just files and folders.
+
+[Next: How to make a blog →](How-to-make-a-blog)
