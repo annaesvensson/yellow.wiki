@@ -44,20 +44,16 @@ The screenshot shows the folders `1-en`, `2-de` and `3-fr`.  It gives you the fo
 
 ![Screenshot](images/multi-language-default.png)
 
-The screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives you URLs with language prefix `http://website/en/` `http://website/de/` `http://website/fr/`, plus a landing page that detects the visitor's language.
+The screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives you URLs with language prefix `http://website/en/` `http://website/de/` `http://website/fr/`, plus a landing page that detects the visitor's language. You can also add a [language selection](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/multilanguage).
 
 As a final step translate language files. There should be one language file per language. The default language file is `system/config/language-en.ini`. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
 
 ## Language features
 * **Default language**: You can select a default language for all pages
-* **Language prefix**: You can use multiple languages and URLs with a prefix
-* **Landing page**: You can automatically detect a visitor's language
+* **Language prefix**: You can use URLs with a language prefix
+* **Landing page**: You can detect a visitor's language
 * **Admin friendly**: Your templates and snippets work unchanged
 * **SEO friendly**: Your website is search engine friendly and uses clean-URLs
 * **No database**: Everything is just files and folders.
-
-## Advanced features
-* [How to add a language selection to your website](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/multilanguage)
-* [How to restrict which users can edit a page](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
 
 [Next: Nginx configuration →](Nginx-configuration)
