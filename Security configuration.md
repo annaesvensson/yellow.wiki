@@ -22,4 +22,4 @@ You can test the safe mode on the [demo server](http://demo.datenstrom.se/).
 * **Script filter**: You can remove JavaScript, VBscript and obfuscations 
 * **Link filter**: You can restrict links to http/https/ftp/mailto protocol
 * **Secure login**: Passwords are stored with bcrypt per default 
-* **No default login**: For your own security, there's no default password
+* **No default login**: For your own security there's no default user or password
