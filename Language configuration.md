@@ -34,7 +34,7 @@ Oiseaux du même plumage volent ensemble.
 
 There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
 
-## Whole website
+## Multi language mode
 
 The second option is to enable multi language mode and translate the whole website. Open file `system/config/config.ini` and change `multiLanguageMode = 1`. Create a new folder `1-en` in your `content` folder, put all your previous content inside this folder. This is now the default language for your website.
 
@@ -57,7 +57,7 @@ As a final step translate language files. There should be one language file per 
 * **No database**: Everything is just files and folders.
 
 ## Advanced features
-* [How to add a language selection to website](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/multilanguage)
+* [How to add a language selection to your website](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/multilanguage)
 * [How to restrict which users can edit a page](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
 
 [Next: Nginx configuration →](Nginx-configuration)
