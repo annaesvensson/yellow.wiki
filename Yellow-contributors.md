@@ -14,6 +14,7 @@ Everything is open source, made by the people who use Yellow. Development and im
 * [Juh Nibreh](https://github.com/nibreh), translation
 * [Mark Seuffert](https://github.com/markseu), core
 * [Robin Vannieuwenhuijse](https://github.com/RobskiV), translation
+* Ufo Vyhuleny, translation
 
 ## Let's make Yellow better
 
