@@ -1,6 +1,6 @@
 Inhalt hinzufügen
 =================
-Alle Inhalte befinden sich im **Content-Verzeichnis**. Hier aktualisiere du deine Webseite. 
+Alle Inhalte befinden sich im **Content-Verzeichnis**. Hier aktualisierst du deine Webseite. 
 
 ![Screenshot](images/content-screenshot.png)
 
