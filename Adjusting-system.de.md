@@ -28,7 +28,7 @@ Fange mit einem Theme an das du magst. Es gibt [Themes](https://github.com/marks
 
 Templates
 ---------
-Die Ausgabe von Seiten wird durch Templates gesteuert. Es gibt ein Standart-Template in der Datei `system/config/config.ini`. Ein unterschiedliches Template kann man in den Einstellungen einer Seite festlegen, z.B. `Theme: blog` benutzt die Datei `system/templates/blog.php`. Ansonsten wird das Standart-Template oder das mit dem Verzeichnisnamen benutzt.
+Die Ausgabe von Seiten wird durch Templates gesteuert. Es gibt ein Standart-Template in der Datei `system/config/config.ini`. Ein unterschiedliches Template kann man in den Einstellungen einer Seite festlegen, z.B. `Template: blog` benutzt die Datei `system/templates/blog.php`. Ansonsten wird das Standart-Template oder das mit dem Verzeichnisnamen benutzt.
 
 
 Das Standart-Template einer Webseite ist die Datei `system/templates/default.php`:
