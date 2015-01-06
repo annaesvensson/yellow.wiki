@@ -46,10 +46,10 @@ The screenshot shows the folders `1-en`, `2-de` and `3-fr`.  It gives you the fo
 
 The screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives you URLs with language prefix `http://website/en/` `http://website/de/` `http://website/fr/`, plus a landing page that detects the visitor's language. 
 
-After setting up the content, make sure there's one language file per language. The default language file is `system/config/language-en.ini`. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download. You can also add the [multilanguage snippet](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/multilanguage) to show all available languages. 
+After setting up the content, make sure there's one language file per language. The default language file is `system/config/language-en.ini`. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download. You can also add the [multilanguage snippet](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/multilanguage) to show available languages. 
 
 ## Language features
-* **Default language**: You can select a default language for all pages
+* **Multiple languages**: You can can create pages in different languages
 * **Language prefix**: You can use URLs with a language prefix
 * **Landing page**: You can detect a visitor's language
 * **Admin friendly**: Your templates and snippets work unchanged
