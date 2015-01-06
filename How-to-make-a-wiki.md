@@ -107,8 +107,7 @@ Check out the result in the [demo wiki](http://demo.datenstrom.se/wiki/).
 * [How to add a contact page to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/templates/contact)
 * [How to add syntax highlighting for source code](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/syntaxhighlight)
 * [How to add breadcrumbs to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs)
-* [How to add a user account to your wiki](https://github.com/markseu/yellowcms/wiki/How-to-add-a-user-account)
 * [How to restrict which users can edit your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
 * [How to enable safe mode on your wiki](https://github.com/markseu/yellowcms/wiki/Security-configuration)
 
-[Next: How to use Dropbox →](How-to-use-Dropbox)
+[Next: How to add a user account →](How-to-add-a-user-account)
