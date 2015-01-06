@@ -24,4 +24,4 @@ All users are stored in file `system/config/user.ini`. The configuration file us
 * **Home pages**: You can set an individual home page for each user
 * **No database**: Everything is just files and folders.
 
-[Next: How to make a blog →](How-to-make-a-blog)
+[Next: How to use Dropbox →](How-to-use-Dropbox)
