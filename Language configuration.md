@@ -12,7 +12,7 @@ Language: en
 Birds of a feather flock together.
 ```
 
-Let's translate it to German:
+Let's translate into German:
 
 ```
 ---
@@ -22,7 +22,7 @@ Language: de
 Wo zusammenwächst was zusammen gehört.
 ```
 
-Now translate it to French:
+Now translate into French:
 
 ```
 ---
