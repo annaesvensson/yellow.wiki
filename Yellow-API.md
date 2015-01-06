@@ -190,7 +190,7 @@ Check if text string exists
 
 Yellow plugins
 --------------
-The following is available for plugins:
+The following gives access to plugins:
 
 **function onLoad($yellow)**  
 Handle plugin initialisation
