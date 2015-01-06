@@ -148,7 +148,7 @@ Return [page collection](#yellow-page-collection) with top-level navigation
 Return [page collection](#yellow-page-collection) with path ancestry
 
 **$yellow->pages->multi($location, $absoluteLocation = false, $showInvisible = false)**  
-Return [page collection](#yellow-page-collection) with multiple languages
+Return [page collection](#yellow-page-collection) with multiple languages for one page
 
 Yellow config
 -------------
