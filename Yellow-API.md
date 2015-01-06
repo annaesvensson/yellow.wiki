@@ -138,7 +138,7 @@ The following gives access to pages from file system:
 **$yellow->pages->find($location, $absoluteLocation = false)**  
 Return one page from file system, NULL if not found
 
-**$yellow->pages->index($showInvisible = false, $showLanguages = false, $levelMax = 0)**  
+**$yellow->pages->index($showInvisible = false, $showMulti = false, $levelMax = 0)**  
 Return [page collection](#yellow-page-collection) with all pages from file system
 
 **$yellow->pages->top($showInvisible = false)**  
@@ -147,7 +147,7 @@ Return [page collection](#yellow-page-collection) with top-level navigation
 **$yellow->pages->path($location, $absoluteLocation = false)**  
 Return [page collection](#yellow-page-collection) with path ancestry
 
-**$yellow->pages->translation($location, $absoluteLocation = false, $showInvisible = false)**  
+**$yellow->pages->multi($location, $absoluteLocation = false, $showInvisible = false)**  
 Return [page collection](#yellow-page-collection) with multiple languages
 
 Yellow config
