@@ -98,6 +98,9 @@ Limit the number of pages in page collection
 **$pages->reverse()**  
 Reverse page collection
 
+**$pages->shuffle()**  
+Randomize page collection
+
 **$pages->pagination($limit, $reverse = true)**  
 Paginate page collection
 
@@ -224,6 +227,9 @@ Handle command
 
 **$yellow->plugins->register($name, $class, $version)**  
 Register plugin
+
+**$yellow->plugins->get($name)**  
+Return plugin object
 
 **$yellow->plugins->isExisting($name)**  
 Check if plugin exists
