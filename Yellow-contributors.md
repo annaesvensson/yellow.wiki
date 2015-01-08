@@ -18,5 +18,5 @@ Yellow is free and open source, made by the people who use Yellow. Development a
 
 ## Let's make it better
 
-We are looking for people to help make Yellow better. Let's build it together.  
+We are looking for people to help make Yellow better. Let's do this together.  
 You can [report issues](https://github.com/markseu/yellowcms/issues) on GitHub and send [pull requests](https://help.github.com/articles/using-pull-requests/) for improvements.
