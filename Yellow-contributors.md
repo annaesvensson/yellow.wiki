@@ -2,7 +2,7 @@ Yellow is made by a team.
 
 ## Thank you for contributing
 
-Everything is open source, made by the people who use Yellow. Development and improvements depend on people like you. Please consider contributing to Yellow, it makes the product useful and vibrant. Here's a list of contributors:
+Yellow is free and open source, made by the people who use Yellow. Development and improvements depend on people like you. Please consider contributing to Yellow, it makes the product useful and vibrant. Here's a list of contributors:
 
 * [Сергей Ворон](https://github.com/vorons), documentation
 * [Daniel Schmid](https://github.com/dcschmid), documentation
@@ -16,7 +16,7 @@ Everything is open source, made by the people who use Yellow. Development and im
 * [Robin Vannieuwenhuijse](https://github.com/RobskiV), translation
 * Ufo Vyhuleny, translation
 
-## Let's make Yellow better
+## Let's make it better
 
 We are looking for people to help make Yellow better. Let's build it together.  
 You can [report issues](https://github.com/markseu/yellowcms/issues) on GitHub and send [pull requests](https://help.github.com/articles/using-pull-requests/) for improvements.
