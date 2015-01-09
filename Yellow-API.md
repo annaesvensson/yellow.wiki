@@ -188,7 +188,10 @@ Return text strings
 **$yellow->text->getModified($httpFormat = false)**  
 Return text modification time, Unix time
 
-**$yellow->text->isExisting($key)**  
+**$yellow->text->isLanguage($language)**  
+Check if language exists
+
+**$yellow->text->isExisting($key, $language = "")**  
 Check if text string exists
 
 Yellow plugins
