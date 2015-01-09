@@ -1,4 +1,4 @@
-Learn how to make a wiki with Yellow and work together with multiple people.
+Learn how to make a [wiki](https://en.wikipedia.org/wiki/Wiki) with Yellow and work together with multiple people.
 
 ## Install wiki
 
