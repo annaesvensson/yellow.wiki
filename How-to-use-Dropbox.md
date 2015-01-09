@@ -1,4 +1,4 @@
-Learn how to sync your website with Dropbox and update it from anywhere.
+Learn how to sync your website with [Dropbox](http://dropbox.com) and update it from anywhere.
 
 ## Install Dropbox
 Download and install the [Dropbox Linux version](https://www.dropbox.com/install?os=lnx).
