@@ -24,6 +24,7 @@ Yellow is for people who make websites. [Visit the Yellow website](http://datens
 * [Language configuration](Language-configuration)
 * [Nginx configuration](Nginx-configuration)
 * [Security configuration](Security-configuration)
+* [Static configuration](Static-configuration)
 
 ## Developers
 
