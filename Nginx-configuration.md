@@ -11,15 +11,15 @@ server {
     error_page 404 /error404.html;
 
     location /cache {
-        rewrite ^(.*)$ /error404 break;
+        rewrite ^(.*)$ /error break;
     }
 
     location /content {
-        rewrite ^(.*)$ /error404 break;
+        rewrite ^(.*)$ /error break;
     }
 
     location /system {
-        rewrite ^(.*)$ /error404 break;
+        rewrite ^(.*)$ /error break;
     }
 
     location / {
