@@ -6,9 +6,13 @@ server {
     server_name example.com;
     root /var/www/example/;
     charset utf-8;
-    index index.php index.html index.htm yellow.php;
+    index index.html yellow.php;
 
     error_page 404 /error404.html;
+
+    location /cache {
+        rewrite ^(.*)$ /error404 break;
+    }
 
     location /content {
         rewrite ^(.*)$ /error404 break;
@@ -19,22 +23,6 @@ server {
     }
 
     location / {
-        if (!-e $request_filename){
-            rewrite ^/robots.txt$ /system/config/robots.txt break;
-        }
-
-        if (!-e $request_filename){
-            rewrite ^/media/plugins/(core-.+) /system/core/$1 break;
-        }
-
-        if (!-e $request_filename){
-            rewrite ^/media/plugins/(.+) /system/plugins/$1 break;
-        }
-
-        if (!-e $request_filename){
-            rewrite ^/media/themes/(.+) /system/themes/$1 break;
-        }
-
         if (!-e $request_filename) {
             rewrite ^/(.*)$ /yellow.php last;
             break;
