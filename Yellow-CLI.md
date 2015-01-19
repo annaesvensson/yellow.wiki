@@ -2,8 +2,8 @@ Yellow comes with a built-in command line interface.
 
 ## Commands
 ```
-Syntax: yellow.php build DIRECTORY [LOCATION]
-        yellow.php clean DIRECTORY [LOCATION]
+Syntax: yellow.php build [DIRECTORY LOCATION]
+        yellow.php clean [DIRECTORY LOCATION]
         yellow.php stats [DAYS FILENAME]
         yellow.php user EMAIL PASSWORD [NAME LANGUAGE HOME]
         yellow.php version
@@ -12,10 +12,10 @@ Syntax: yellow.php build DIRECTORY [LOCATION]
 **php yellow.php**  
 Show available commands
 
-**php yellow.php build DIRECTORY [LOCATION]**  
+**php yellow.php build [DIRECTORY LOCATION]**  
 Build static pages
 
-**php yellow.php clean DIRECTORY [LOCATION]**  
+**php yellow.php clean [DIRECTORY LOCATION]**  
 Clean static pages
 
 **php yellow.php stats [DAYS FILENAME]**  
@@ -29,8 +29,8 @@ Show software version
 
 ## Example
 `php yellow.php`  
-`php yellow.php build latest`  
-`php yellow.php clean latest`  
+`php yellow.php build`  
+`php yellow.php clean`  
 `php yellow.php stats`  
 `php yellow.php user email@example.com horsebattery`  
 `php yellow.php version`  
