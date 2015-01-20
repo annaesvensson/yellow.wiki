@@ -1,7 +1,7 @@
 Here's how to set up a website with static pages.
 
 ## Individual pages
-This option is best when you want to cache individual pages. You can build static pages from the [command line](https://github.com/markseu/yellowcms/wiki/Yellow-CLI):
+You can build static pages from the [command line](https://github.com/markseu/yellowcms/wiki/Yellow-CLI):
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.
@@ -10,7 +10,7 @@ This option is best when you want to cache individual pages. You can build stati
 This will add a static page to the cache. You can add more files to the cache. Here's another example: `php yellow.php build cache /blog/blog-article`. To clean the cache type the following line: `php yellow.php clean`.
 
 ## Static website
-You can turn Yellow into a static site generator and don't need a CMS anymore.
+You can turn Yellow into a static site generator and don't need a CMS anymore:
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.
