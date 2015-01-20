@@ -6,6 +6,7 @@ Yellow is free and open source, made by the people who use Yellow. Development a
 
 * [Сергей Ворон](https://github.com/vorons), documentation
 * [Daniel Schmid](https://github.com/dcschmid), documentation
+* [David Garcia](https://github.com/daviga), translation
 * [David Fehrmann](https://github.com/wunderfeyd), core
 * [Diogo Costa](https://github.com/diogocostaw), translation
 * [Dominik Wilkowski](https://github.com/dominikwilkowski), feedback
