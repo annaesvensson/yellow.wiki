@@ -16,11 +16,12 @@ You can turn Yellow into a static site generator:
 2. Go to your Yellow installation, where the yellow.php is.
 3. Type the following line: `php yellow.php build /var/www/website`
 
-This will build a complete, static website in folder `/var/www/website`. A static website doesn't need a Yellow installation anymore. Most websites, blogs and wikis can be generated this way. Upload it to your web hosting and build a new version when needed.
+This will build a complete, static website in folder `/var/www/website`. A static website doesn't need a Yellow installation anymore. Most websites, blogs and wikis can be made this way. Upload it to your web hosting and build a new version when needed.
 
 ## Static features
 * **High performance**: Fast, especially under high load
 * **Hosting friendly:** You can host your website anywhere
+* **Publishing friendly:** You can create snapshots or your website
 * **No CMS needed**: You can run a website without CMS
 * **No database**: Everything is just files and folders.
 
