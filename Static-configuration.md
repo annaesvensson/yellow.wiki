@@ -7,7 +7,7 @@ This option is best when you want to cache individual pages.
 2. Go to your Yellow installation, where the yellow.php is.
 3. Type the following line: `php yellow.php build cache /`
 
-This will build a static page in the `cache` folder. You can add more files to the cache. Here's another example: `php yellow.php build cache /blog/blog-article`. To clean the cache type the following line: `php yellow.php clean`.
+This will add a static page in the cache. You can add more files to the cache. Here's another example: `php yellow.php build cache /blog/blog-article`. To clean the cache type the following line: `php yellow.php clean`.
 
 ## Static website
 You can turn Yellow into a static site generator and don't need a CMS anymore.
