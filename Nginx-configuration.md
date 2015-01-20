@@ -3,8 +3,8 @@ Here's a working configuration for [Nginx](http://nginx.org/) web server.
 ```nginx
 server {
     listen 80;
-    server_name example.com;
-    root /var/www/example/;
+    server_name website.com;
+    root /var/www/website/;
     charset utf-8;
     index index.html yellow.php;
 
