@@ -9,7 +9,7 @@ You can create an user account online:
 
 ## Adding user via command line
 
-You can add a user account from the [command line interface](https://github.com/markseu/yellowcms/wiki/Yellow-CLI):
+You can add a user account from the [command line](https://github.com/markseu/yellowcms/wiki/Yellow-CLI):
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.
