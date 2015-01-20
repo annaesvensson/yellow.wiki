@@ -1,17 +1,27 @@
-Here's how to generate a static website.
+Here's how to set up a website with static pages.
 
-## Static website
-You can turn Yellow into a static site generator and don't need a CMS anymore. **TODO**
+## Individual pages
+This option is best when you want to cache individual pages.
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.
-3. Type the following line: `php yellow.php build website`
+3. Type the following line: `php yellow.php build cache /`
 
-## Individual pages
-This option is best when you want to cache individual pages. **TODO**
+This will build a static page in the `cache` folder. You can add more files to the cache. Here's another example: `php yellow.php build cache /blog/blog-article`. To clean the cache type the following line: `php yellow.php clean`.
+
+## Static website
+You can turn Yellow into a static site generator and don't need a CMS anymore.
+
+1. Open a terminal window.
+2. Go to your Yellow installation, where the yellow.php is.
+3. Type the following line: `php yellow.php build /var/www/website`
+
+This will build a static website in folder `/var/www/website`. Most blogs and wikis can be generated as static website. Yellow will tell you when something goes wrong. 
 
 ## Static features
 * **High performance**: Fast, especially under high load
+* **Hosting friendly:** You can host your website anywhere
 * **No CMS needed**: You can run a website without CMS
+* **No database**: Everything is just files and folders.
 
 [Next: Developers →](Home)
