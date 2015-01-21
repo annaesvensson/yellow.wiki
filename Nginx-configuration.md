@@ -39,8 +39,8 @@ server {
 ```
 
 ## Nginx features
-* **High performance**: faster than Apache, especially under high load
-* **Low memory usage**: small memory consumption, ideal for static files 
-* **Popular**: one of the most used web servers (according to Netcraft)
+* **High performance**: Faster than Apache, especially under high load
+* **Low memory usage**: Small memory consumption, ideal for static files 
+* **Popular**: One of the most used web servers (according to Netcraft)
 
 [Next: Security configuration →](Security-configuration)
