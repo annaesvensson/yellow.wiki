@@ -6,7 +6,7 @@ Yellow для людей, которые делают сайты. [Посети�
 
 ## Узнайте больше
 
-* [Добро пожаловать](Welcome.ru)
+* [Добро пожаловать в Yellow](Welcome-to-Yellow.ru)
 * [Добавление контента](Adding-content.ru)
 * [Добавление медиа](Adding-media.ru)
 * [Настройка системы](Adjusting-system.ru)

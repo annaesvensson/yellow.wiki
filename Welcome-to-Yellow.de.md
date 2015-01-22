@@ -1,5 +1,5 @@
-Wilkommen
-=========
+Wilkommen bei Yellow
+====================
 ![Yellow](images/welcome-yellow.jpg)
 
 Yellow ist für Menschen die Webseiten machen. Erstelle kleine Webseiten, Blogs und Wikis. Der Fokus ist auf Menschen und dass es nützlich für dich ist. Keine Datenbank, kein Adminpanel, kein kompliziertes Framework. Nicht jeder braucht das. Stattdessen auf das Wesentliche konzentrieren und auf Werkzeuge die zusammenarbeiten.

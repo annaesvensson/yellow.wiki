@@ -6,7 +6,7 @@ Yellow ist für Menschen die Webseiten machen. [Besuche die Yellow-Webseite](htt
 
 ## Erfahre mehr darüber
 
-* [Willkommen](Welcome.de)
+* [Willkommen bei Yellow](Welcome-to-Yellow.de)
 * [Inhalt hinzufügen](Adding-content.de)
 * [Medien hinzufügen](Adding-media.de)
 * [System angleichen](Adjusting-system.de)
