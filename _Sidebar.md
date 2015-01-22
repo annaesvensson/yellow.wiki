@@ -1,4 +1,4 @@
-#### Navigation
+#### Languages
 
 * [English](https://github.com/markseu/yellowcms/wiki)
 * [Deutsch](https://github.com/markseu/yellowcms/wiki/Home.de)
