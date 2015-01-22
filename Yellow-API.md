@@ -298,7 +298,7 @@ Meta data
 The following page settings are available:
 
 `title` = page title  
-`titleContent` = page title shown in content, '-' means no title  
+`titleContent` = page title shown in content, minus sign (-) to show no title 
 `titleNavigation` = page title shown in navigation  
 `titleHeader` = page title used in header  
 `description` = page description  
