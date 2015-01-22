@@ -1,17 +1,17 @@
-## Navigation
+### Navigation
 
 * [English](https://github.com/markseu/yellowcms/wiki)
 * [Deutsch](https://github.com/markseu/yellowcms/wiki/Home.de)
 * [Russian](https://github.com/markseu/yellowcms/wiki/Home.ru)
 
-### Documentation
+#### Documentation
 
 * [Welcome](Welcome)
 * [Adding content](Adding-content)
 * [Adding media](Adding-media)
 * [Adjusting system](Adjusting-system)
 
-### Tutorials
+#### Tutorials
 
 * [How to make a blog](How-to-make-a-blog)
 * [How to make a website](How-to-make-a-website)
@@ -19,14 +19,14 @@
 * [How to add a user account](How-to-add-a-user-account)
 * [How to use Dropbox](How-to-use-Dropbox)
 
-### Configurations
+#### Configurations
 
 * [Language configuration](Language-configuration)
 * [Nginx configuration](Nginx-configuration)
 * [Security configuration](Security-configuration)
 * [Static configuration](Static-configuration)
 
-### Developers
+#### Developers
 
 * [Yellow API](Yellow-API)
 * [Yellow CLI](Yellow-CLI)
