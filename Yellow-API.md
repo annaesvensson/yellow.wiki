@@ -253,8 +253,8 @@ Normalise file/directory/attribute name
 **$yellow->toolbox->getHttpStatusFormatted($statusCode)**  
 Return human readable HTTP server status
 
-**$yellow->toolbox->getHttpTimeFormatted($timestamp)**  
-Return human readable HTTP time
+**$yellow->toolbox->getHttpDateFormatted($timestamp)**  
+Return human readable HTTP date
 
 **$yellow->toolbox->getTextArgs($text, $optional = "-")**  
 Return arguments from text string
@@ -308,10 +308,11 @@ The following page settings are available:
 `theme` = page theme  
 `template` = page template  
 `parser` = page parser  
-`modified` = page modification time, [YYYY-MM-DD](http://en.wikipedia.org/wiki/ISO_8601) format  
+`modified` = page modification date, [YYYY-MM-DD](http://en.wikipedia.org/wiki/ISO_8601) format  
 `published` = page publication date, [YYYY-MM-DD](http://en.wikipedia.org/wiki/ISO_8601) format  
 `tag` = tag(s) for categorisation, comma separated  
 `redirect` = new location or URL  
+`robots` = robots meta data, comma separated  
 `status` = status for workflow   
 `sitename` = sitename used in header and footer  
 `pageRead` = URL for reading page  
