@@ -19,6 +19,9 @@ Return page [meta data](#meta-data)
 **$yellow->page->getHtml($key)**  
 Return page [meta data](#meta-data), HTML encoded  
 
+**$yellow->getFormatted($key, $dateFormat = "")**  
+Return page meta data as human readable date, HTML encoded  
+
 **$yellow->page->getContent($rawFormat = false)**  
 Return page content, HTML encoded or raw format
 
@@ -44,10 +47,10 @@ Return absolute page location
 Return page URL, with server scheme and server name
 
 **$yellow->page->getModified($httpFormat = false)**  
-Return page modification time, Unix time
+Return page modification date, Unix time or HTTP format
 
 **$yellow->page->getStatusCode($httpFormat = false)**  
-Return page status code
+Return page status code, number or HTTP format
 
 **$yellow->page->error($statusCode, $pageError = "")**  
 Respond with error page
@@ -123,7 +126,7 @@ Return absolute location for next page in pagination
 Return current page filter
 
 **$pages->getModified($httpFormat = false)**  
-Return last modification time for page collection, Unix time
+Return last modification date for page collection, Unix time or HTTP format
 
 **$pages->first()**  
 Return first page in page collection
@@ -167,7 +170,7 @@ Return configuration, HTML encoded
 Return configuration strings
 
 **$yellow->config->getModified($httpFormat = false)**  
-Return configuration modification time, Unix time
+Return configuration modification date, Unix time or HTTP format
 
 **$yellow->config->isExisting($key)**  
 Check if configuration exists
@@ -186,7 +189,7 @@ Return text string, HTML encoded
 Return text strings
 
 **$yellow->text->getModified($httpFormat = false)**  
-Return text modification time, Unix time
+Return text modification date, Unix time or HTTP format
 
 **$yellow->text->isLanguage($language)**  
 Check if language exists
