@@ -20,7 +20,7 @@ Return page [meta data](#meta-data)
 Return page [meta data](#meta-data), HTML encoded  
 
 **$yellow->getFormatted($key, $dateFormat = "")**  
-Return page meta data as human readable date, HTML encoded  
+Return page [meta data](#meta-data) as human readable date, HTML encoded  
 
 **$yellow->page->getContent($rawFormat = false)**  
 Return page content, HTML encoded or raw format
