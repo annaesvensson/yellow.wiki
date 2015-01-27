@@ -105,6 +105,7 @@ Check out the result in the [demo wiki](http://demo.datenstrom.se/wiki/).
 * [How to add a search to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/templates/search)
 * [How to add a sitemap to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap)
 * [How to add a contact page to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/templates/contact)
+* [How to add a table of contents to a wiki page](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/toc)
 * [How to add syntax highlighting for source code](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/syntaxhighlight)
 * [How to add breadcrumbs to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs)
 * [How to restrict which users can edit your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
