@@ -273,7 +273,8 @@ Yellow debugging
 Open `system/core/core.php` and change first line to `<?php define("DEBUG", 1);`
 ```
 Yellow::sendPage Content-Type: text/html; charset=UTF-8
-Yellow::sendPage Last-Modified: Fri, 14 Nov 2014 09:30:12 GMT
+Yellow::sendPage Content-Modified: Fri, 30 Jan 2015 09:30:12 GMT
+Yellow::sendPage Last-Modified: Mon, 02 Feb 2015 13:19:03 GMT
 Yellow::sendPage template:system/templates/blogarticles.php theme:system/themes/flatsite.css parser:markdownextra
 Yellow::processRequest handler:core file:content/2-blog/blog.txt
 Yellow::request status:200 location:/blog/
