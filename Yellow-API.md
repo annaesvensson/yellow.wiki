@@ -47,7 +47,10 @@ Return absolute page location
 Return page URL, with server scheme and server name
 
 **$yellow->page->getModified($httpFormat = false)**  
-Return page modification date, Unix time or HTTP format
+Return page content modification date, Unix time or HTTP format
+
+**$yellow->page->getLastModified($httpFormat = false)**  
+Return last modification date, Unix time or HTTP format
 
 **$yellow->page->getStatusCode($httpFormat = false)**  
 Return page status code, number or HTTP format
@@ -126,7 +129,7 @@ Return absolute location for next page in pagination
 Return current page filter
 
 **$pages->getModified($httpFormat = false)**  
-Return last modification date for page collection, Unix time or HTTP format
+Return page collection modification date, Unix time or HTTP format
 
 **$pages->first()**  
 Return first page in page collection
@@ -236,6 +239,9 @@ Register plugin
 
 **$yellow->plugins->get($name)**  
 Return plugin object
+
+**$yellow->plugins->getModified($httpFormat = false)**  
+Return plugins modification date, Unix time or HTTP format
 
 **$yellow->plugins->isExisting($name)**  
 Check if plugin exists
