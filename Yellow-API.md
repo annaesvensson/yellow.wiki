@@ -189,7 +189,7 @@ Return text string
 Return text string, HTML encoded
 
 **$yellow->page->getDateFormatted($dateFormat, $timestamp)**  
-Return human readable date, HTML encoded  
+Return [human readable date](http://php.net/manual/en/function.date.php), HTML encoded  
 
 **$yellow->text->getData($filterStart = "", $language = "")**  
 Return text strings
