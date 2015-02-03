@@ -19,7 +19,7 @@ Return page [meta data](#meta-data)
 **$yellow->page->getHtml($key)**  
 Return page [meta data](#meta-data), HTML encoded  
 
-**$yellow->page->getFormatted($key, $dateFormat = "")**  
+**$yellow->page->getFormatted($key)**  
 Return page [meta data](#meta-data) as human readable date, HTML encoded  
 
 **$yellow->page->getContent($rawFormat = false)**  
@@ -187,6 +187,9 @@ Return text string
 
 **$yellow->text->getHtml($key)**  
 Return text string, HTML encoded
+
+**$yellow->page->getDateFormatted($dateFormat, $timestamp)**  
+Return human readable date, HTML encoded  
 
 **$yellow->text->getData($filterStart = "", $language = "")**  
 Return text strings
