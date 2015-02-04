@@ -19,8 +19,8 @@ Return page [meta data](#meta-data)
 **$yellow->page->getHtml($key)**  
 Return page [meta data](#meta-data), HTML encoded  
 
-**$yellow->page->getFormatted($key)**  
-Return page [meta data](#meta-data) as human readable date, HTML encoded  
+**$yellow->page->getDate($key, $dateFormat = "")**  
+Return page [meta data](#meta-data) as human readable date  
 
 **$yellow->page->getContent($rawFormat = false)**  
 Return page content, HTML encoded or raw format
@@ -188,11 +188,11 @@ Return text string
 **$yellow->text->getHtml($key)**  
 Return text string, HTML encoded
 
-**$yellow->page->getDateFormatted($dateFormat, $timestamp)**  
-Return [human readable date](http://php.net/manual/en/function.date.php), HTML encoded  
-
 **$yellow->text->getData($filterStart = "", $language = "")**  
 Return text strings
+
+**$yellow->page->getDateFormatted($timestamp, $format)**  
+Return text string with human readable date, [custom date format](http://php.net/manual/en/function.date.php)  
 
 **$yellow->text->getModified($httpFormat = false)**  
 Return text modification date, Unix time or HTTP format
