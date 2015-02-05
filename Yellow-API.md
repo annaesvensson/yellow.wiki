@@ -192,7 +192,7 @@ Return text string, HTML encoded
 Return text strings
 
 **$yellow->text->getDateFormatted($timestamp, $format)**  
-Return text string with human readable date, [custom date](http://php.net/manual/en/function.date.php) format  
+Return text string with human readable date, [custom date](http://php.net/manual/en/function.date.php)  
 
 **$yellow->text->getModified($httpFormat = false)**  
 Return text modification date, Unix time or HTTP format
@@ -306,6 +306,13 @@ The following debug levels are available:
 * 3 = lots of details, configuration 
 * 4 = everything, hardcore
 
+Date format
+-----------
+The following date formats should be used:
+
+`YYYY-MM-DD` = starting with the year, e.g. `2013-04-07`  
+`YYYY-MM-DD HH:MM:SS` = date and time, e.g. `2013-04-07 11:30:00`  
+
 Meta data
 ---------
 The following page settings are available:
@@ -331,13 +338,6 @@ The following page settings are available:
 `pageRead` = URL for reading page  
 `pageEdit` = URL for editing page  
 `pageError` = description of page error  
-
-Date format
------------
-The following date formats should be used:
-
-`YYYY-MM-DD` = starting with the year, e.g. `2013-04-07`  
-`YYYY-MM-DD HH:MM:SS` = date and time, e.g. `2013-04-07 11:30:00`  
 
 Template example
 ----------------
