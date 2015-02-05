@@ -192,7 +192,7 @@ Return text string, HTML encoded
 Return text strings
 
 **$yellow->text->getDateFormatted($timestamp, $format)**  
-Return text string with human readable date, [custom date](http://php.net/manual/en/function.date.php)  
+Return text string with human readable date, [custom date](http://php.net/manual/en/function.date.php) format  
 
 **$yellow->text->getModified($httpFormat = false)**  
 Return text modification date, Unix time or HTTP format
@@ -313,7 +313,7 @@ Dates should be written in the format:
 `YYYY-MM-DD` = starting with the year, e.g. `2013-04-07`  
 `YYYY-MM-DD HH:MM:SS` = date and time, e.g. `2013-04-07 11:30:00`  
 
-When dates are displayed on a page they are shown in language specific format.
+When dates are displayed on a page they will be converted to a language specific format.
 
 Meta data
 ---------
