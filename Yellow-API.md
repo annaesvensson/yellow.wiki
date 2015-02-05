@@ -450,6 +450,6 @@ If you want breadcrumbs with a different separator, pass an argument to the snip
 <?php $yellow->snippet("footer") ?>
 ```
 
-Congratulations you are now an Yellow expert.
+Congratulations you are now an Yellow expert. :smile:
 
 [Next: Yellow CLI →](Yellow-CLI)
