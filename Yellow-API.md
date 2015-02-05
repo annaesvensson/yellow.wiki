@@ -308,10 +308,12 @@ The following debug levels are available:
 
 Date format
 -----------
-The following date formats should be used:
+Dates should be written in the format:
 
 `YYYY-MM-DD` = starting with the year, e.g. `2013-04-07`  
 `YYYY-MM-DD HH:MM:SS` = date and time, e.g. `2013-04-07 11:30:00`  
+
+When dates are displayed on a page they are shown in language specific format.
 
 Meta data
 ---------
