@@ -52,6 +52,6 @@ Have a look at some of the existing snippets. There are [snippets](https://githu
 
 Error handling
 --------------
-Yellow will tell you when something goes wrong. For example a missing file shows "File not found" with [HTTP status code](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes). The file `system/config/error404.txt` defines how a missing file looks like. Check the web server logfile for further information.
+Yellow will tell you when something goes wrong. A missing file shows "File not found" with corresponding [HTTP status code](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes). The file `system/config/error404.txt` defines how a missing file looks like. Check the web server logfile for further information.
 
 [Next: Tutorials →](Home)
