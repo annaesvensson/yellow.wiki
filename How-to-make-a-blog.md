@@ -26,7 +26,7 @@ tempor incididunt ut labore et dolore magna pizza. Ut enim ad minim veniam,
 quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo. 
 ```
 
-To create a new blog article, add a new file to the blog folder. Set `Published` and more settings at the top of an article. Dates should be written in the format [YYYY-MM-DD](http://en.wikipedia.org/wiki/ISO_8601). The publishing date will be used to sort blog articles. You can also use `Tag` to group similar articles together. Here's another example:
+To create a new blog article, add a new file to the blog folder. Set `Published` and more settings at the top of an article. Dates should be written in the format [YYYY-MM-DD](Yellow-API#date-format). The publishing date will be used to sort blog articles. You can also use `Tag` to group similar articles together. Here's another example:
 
 ```
 ---
