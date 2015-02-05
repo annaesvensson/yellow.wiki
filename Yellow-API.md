@@ -311,7 +311,7 @@ Meta data
 The following page settings are available:
 
 `title` = page title  
-`titleContent` = page title shown in content, minus sign (-) to show no title 
+`titleContent` = page title shown in content, minus sign (-) to show no title  
 `titleNavigation` = page title shown in navigation  
 `titleHeader` = page title used in header  
 `description` = page description  
@@ -321,8 +321,8 @@ The following page settings are available:
 `theme` = page theme  
 `template` = page template  
 `parser` = page parser  
-`modified` = page modification date, [YYYY-MM-DD](http://en.wikipedia.org/wiki/ISO_8601) format  
-`published` = page publication date, [YYYY-MM-DD](http://en.wikipedia.org/wiki/ISO_8601) format  
+`modified` = page modification date, [YYYY-MM-DD](#date-format) format  
+`published` = page publication date, [YYYY-MM-DD](#date-format) format  
 `tag` = tag(s) for categorisation, comma separated  
 `redirect` = new location or URL  
 `robots` = robots meta data, comma separated  
@@ -332,8 +332,15 @@ The following page settings are available:
 `pageEdit` = URL for editing page  
 `pageError` = description of page error  
 
-Example
--------
+Date format
+-----------
+The following date formats are available:
+
+`YYYY-MM-DD` = starting with the year, e.g. `2013-04-07`  
+`YYYY-MM-DD HH:MM:SS` = date and time, e.g. `2013-04-07 11:30:00`  
+
+Template example
+----------------
 Here's how to write a page template from scratch. Let's start with a very basic example:
 
 ```php
