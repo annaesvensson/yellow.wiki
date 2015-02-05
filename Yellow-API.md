@@ -334,7 +334,7 @@ The following page settings are available:
 
 Date format
 -----------
-The following date formats are available:
+The following date formats should be used:
 
 `YYYY-MM-DD` = starting with the year, e.g. `2013-04-07`  
 `YYYY-MM-DD HH:MM:SS` = date and time, e.g. `2013-04-07 11:30:00`  
