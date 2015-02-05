@@ -192,7 +192,7 @@ Return text string, HTML encoded
 Return text strings
 
 **$yellow->text->getDateFormatted($timestamp, $format)**  
-Return text string with human readable date, custom [date format](http://php.net/manual/en/function.date.php)  
+Return text string with human readable date, [custom date](http://php.net/manual/en/function.date.php) format  
 
 **$yellow->text->getModified($httpFormat = false)**  
 Return text modification date, Unix time or HTTP format
