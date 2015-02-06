@@ -33,6 +33,7 @@ Die Ausgabe von Seiten wird durch Templates gesteuert. Es gibt ein Standart-Temp
 
 Das Standart-Template einer Webseite ist die Datei `system/templates/default.php`:
 
+    <?php /* Default template */ ?>
     <?php $yellow->snippet("header") ?>
     <?php $yellow->snippet("sitename") ?>
     <?php $yellow->snippet("navigation") ?>
