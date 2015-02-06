@@ -30,6 +30,7 @@ The output of pages is controlled with templates. There's a default template def
 
 The default template for a website is file `system/templates/default.php`:
 
+    <?php /* Default template */ ?>
     <?php $yellow->snippet("header") ?>
     <?php $yellow->snippet("sitename") ?>
     <?php $yellow->snippet("navigation") ?>
