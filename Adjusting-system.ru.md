@@ -32,6 +32,7 @@
 
 Шаблон по умолчанию для сайта это файл `system/templates/default.php`:
 
+    <?php /* Default template */ ?>
     <?php $yellow->snippet("header") ?>
     <?php $yellow->snippet("sitename") ?>
     <?php $yellow->snippet("navigation") ?>
