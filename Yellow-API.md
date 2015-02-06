@@ -421,6 +421,7 @@ There's room for improvements. Let's show a better navigation with [$yellow->pag
 The template is getting bigger. Let's break it up into smaller pieces called [snippets](https://github.com/markseu/yellowcms/tree/master/system/snippets):
 
 ```php
+<?php /* Example template */ ?>
 <?php $yellow->snippet("header") ?>
 <?php $yellow->snippet("sitename") ?>
 <?php $yellow->snippet("navigation") ?>
@@ -431,21 +432,11 @@ The template is getting bigger. Let's break it up into smaller pieces called [sn
 There are snippets you can download. Let's add the [breadcrumbs snippet](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs):  
 
 ```php
+<?php /* Example template */ ?>
 <?php $yellow->snippet("header") ?>
 <?php $yellow->snippet("sitename") ?>
 <?php $yellow->snippet("navigation") ?>
 <?php $yellow->snippet("breadcrumbs") ?>
-<?php $yellow->snippet("content") ?>
-<?php $yellow->snippet("footer") ?>
-```
-
-If you want breadcrumbs with a different separator, pass an argument to the snippet:  
-
-```php
-<?php $yellow->snippet("header") ?>
-<?php $yellow->snippet("sitename") ?>
-<?php $yellow->snippet("navigation") ?>
-<?php $yellow->snippet("breadcrumbs", ":") ?>
 <?php $yellow->snippet("content") ?>
 <?php $yellow->snippet("footer") ?>
 ```
