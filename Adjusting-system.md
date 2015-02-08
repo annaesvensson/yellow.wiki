@@ -20,13 +20,13 @@ These settings can be overwritten in the individual settings of a page. There ar
 
 Themes
 ------
-The visual design of pages is defined with themes. There's a default theme defined in file `system/config/config.ini`. A different theme can be defined in the settings of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Otherwise, the name of the current folder or the default theme is used. 
+The visual design of pages is defined with themes. There's a default theme for all pages. A different theme can be defined in the settings of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Otherwise, the name of the current folder or the default theme is used. 
 
 Start with a theme that you like. There are [themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes) you can download.
 
 Templates and snippets
 ----------------------
-The functionality of pages is defined with templates. Templates are often made from smaller building blocks called snippets. There's a default template defined in file `system/config/config.ini`. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. Otherwise, the name of the current folder or the default template is used. 
+The functionality of pages is defined with templates. Templates are often made from smaller building blocks called snippets. There's a default template for all pages. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. Otherwise, the name of the current folder or the default template is used. 
 
 Create your own templates. There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) and [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets) you can download.
 
