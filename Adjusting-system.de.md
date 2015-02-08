@@ -22,7 +22,7 @@ Diese Einstellungen kann man in den individuellen Einstellungen einer Seite übe
 
 Themes
 ------
-Das visuelle Design von Seiten legt man mit Themes fest. Es gibt ein Standart-Theme in der Datei `system/config/config.ini`. Ein unterschiedliches Theme kann man in den Einstellungen einer Seite festlegen, z.B. `Theme: popular` benutzt die Datei `system/themes/popular.css`. Ansonsten wird der aktuelle Verzeichnisname oder das Standart-Theme benutzt.
+Das visuelle Design von Seiten legt man mit Themes fest. Es gibt ein Standart-Theme in der Datei `system/config/config.ini`. Ein unterschiedliches Theme kann man in den Einstellungen einer Seite festlegen, z.B. `Theme: flatsite` benutzt die Datei `system/themes/flatsite.css`. Ansonsten wird der aktuelle Verzeichnisname oder das Standart-Theme benutzt.
 
 Fange mit einem Theme an das du magst. Es gibt [Themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes) die man herunterladen kann.
 
