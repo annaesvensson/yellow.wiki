@@ -2,7 +2,7 @@ All system files are located in the **system folder**. You can change your setti
 
 ![Screenshot](images/system-screenshot.png)
 
-The `config` folder contains configuration files. The `core` folder is for the Yellow software itself. The `plugins` folder is for additional Yellow features. Most configuration happens in the `snippets` and `templates` folders, this is where the website functionality is defined. The `themes` folder stores the visual design of your website.
+The `config` folder contains configuration files. The `core` folder is for the Yellow software itself. The `plugins` folder is for additional Yellow features. The `snippets` folder and `templates` folder define the functionality of your website. The `themes` folder stores the visual design of your website.
 
 Changes in these folders affect the entire website.
 
@@ -20,36 +20,15 @@ These settings can be overwritten in the individual settings of a page. There ar
 
 Themes
 ------
-The visual design of pages is defined with themes. There's a default theme defined in file `system/config/config.ini`. A different theme can be defined in the settings of a page, for example `Theme: popular` uses the file `system/themes/popular.css`. Otherwise, the default theme or the name of the folder is used. 
+The visual design of pages is defined with themes. There's a default theme defined in file `system/config/config.ini`. A different theme can be defined in the settings of a page, for example `Theme: popular` uses the file `system/themes/popular.css`. Otherwise, the name of the current folder or the default theme is used. 
 
 Start with a theme that you like. There are [themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes) you can download.
 
-Templates
----------
-The output of pages is controlled with templates. There's a default template defined in file `system/config/config.ini`. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. Otherwise, the default template or the name of the folder is used. 
+Templates and snippets
+----------------------
+The functionality of pages is defined with templates. Templates are often made from smaller building blocks called snippets. There's a default template defined in file `system/config/config.ini`. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. Otherwise, the name of the current folder or the default template is used. 
 
-The default template for a website is file `system/templates/default.php`:
-
-    <?php /* Default template */ ?>
-    <?php $yellow->snippet("header") ?>
-    <?php $yellow->snippet("sitename") ?>
-    <?php $yellow->snippet("navigation") ?>
-    <?php $yellow->snippet("content") ?>
-    <?php $yellow->snippet("footer") ?>
-
-Write your own templates with the [Yellow API](Yellow-API). There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
-
-Snippets
---------
-Snippets are pieces of code. They allow to re-use the same code in multiple templates:
-
-    <?php $yellow->snippet("navigation") ?>
-
-You can pass arguments to snippets:
-
-    <?php $yellow->snippet("example", $argument1, $argument2) ?>
-
-Have a look at some of the existing snippets. There are [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets) you can download.
+Create your own templates. There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) and [snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets) you can download.
 
 Error handling
 --------------
