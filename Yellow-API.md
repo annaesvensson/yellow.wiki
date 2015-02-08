@@ -418,7 +418,7 @@ There's room for improvements. Let's show a better navigation with [$yellow->pag
 </html>
 ```
 
-The template is getting bigger. Let's break it up into smaller pieces called [snippets](https://github.com/markseu/yellowcms/tree/master/system/snippets):
+The template is getting bigger. Let's break it up into smaller blocks called [snippets](https://github.com/markseu/yellowcms/tree/master/system/snippets):
 
 ```php
 <?php /* Example template */ ?>
