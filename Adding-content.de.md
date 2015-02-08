@@ -16,7 +16,7 @@ Die Navigation wird automatisch aus deinen `content`-Verzeichnissen erstellt. Es
 2. Dateien können einen Datumspräfix haben, z.B. `2013-04-07-blog-article.txt`
 3. Ohne Präfix bedeutet es gibt keine besondere Reihenfolge, z.B. `wiki-article.txt`
 
-Präfix und Suffix werden aus der Adresse entfernt, damit es besser aussieht. Zum Beispiel ist das Verzeichnis `content/2-about/` vorhanden als `http://website/about/`. Die Datei `content/2-about/contact.txt` wird zu `http://website/about/contact`.
+Präfix und Suffix werden aus der Adresse entfernt, damit es besser aussieht. Zum Beispiel ist Verzeichnis `content/2-about/` vorhanden als `http://website/about/`. Die Datei `content/2-about/contact.txt` wird zu `http://website/about/contact`.
 
 Textdateien
 -----------
