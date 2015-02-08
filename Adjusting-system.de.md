@@ -22,13 +22,13 @@ Diese Einstellungen kann man in den individuellen Einstellungen einer Seite übe
 
 Themes
 ------
-Das visuelle Design von Seiten legt man mit Themes fest. Es gibt ein Standart-Theme in der Datei `system/config/config.ini`. Ein unterschiedliches Theme kann man in den Einstellungen einer Seite festlegen, z.B. `Theme: flatsite` benutzt die Datei `system/themes/flatsite.css`. Ansonsten wird der aktuelle Verzeichnisname oder das Standart-Theme benutzt.
+Das visuelle Design von Seiten legt man mit Themes fest. Es gibt ein Standart-Theme für alle Seiten. Ein unterschiedliches Theme kann man in den Einstellungen einer Seite festlegen, z.B. `Theme: flatsite` benutzt die Datei `system/themes/flatsite.css`. Ansonsten wird der aktuelle Verzeichnisname oder das Standart-Theme benutzt.
 
 Fange mit einem Theme an das du magst. Es gibt [Themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes) die man herunterladen kann.
 
 Templates und Snippets
 ----------------------
-Die Funktionalität von Seiten wird durch Templates gesteuert. Templates werden häufig aus kleineren Bausteinen erstellt, die man Snippets nennt. Es gibt ein Standart-Template in der Datei `system/config/config.ini`. Ein unterschiedliches Template kann man in den Einstellungen einer Seite festlegen, z.B. `Template: blog` benutzt die Datei `system/templates/blog.php`. Ansonsten wird der aktuelle Verzeichnisname oder das Standart-Template benutzt.
+Die Funktionalität von Seiten wird durch Templates gesteuert. Templates werden häufig aus kleineren Bausteinen erstellt, die man Snippets nennt. Es gibt ein Standart-Template für alle Seiten. Ein unterschiedliches Template kann man in den Einstellungen einer Seite festlegen, z.B. `Template: blog` benutzt die Datei `system/templates/blog.php`. Ansonsten wird der aktuelle Verzeichnisname oder das Standart-Template benutzt.
 
 Erstelle eigene Templates. Es gibt [Templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) und [Snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets) die man herunterladen kann.
 
