@@ -10,7 +10,7 @@ Das `config`-Verzeichnis enthält Konfigurationsdateien. Das `core`-Verzeichnis 
 
 Einstellungen
 -------------
-Die zentrale Konfigurationsdateie ist `system/config/config.ini`. Dort kannst du die Standardeinstellungen deiner Webseite festlegen. Bei einer neuen Installation sollte man Sitename, Author und Sprache einstellen:
+Die zentrale Konfigurationsdatei ist `system/config/config.ini`. Dort kannst du die Standardeinstellungen deiner Webseite festlegen. Bei einer neuen Installation sollte man Sitename, Author und Sprache einstellen:
 
     sitename = Anna Svensson Design
     author = Anna Svensson
