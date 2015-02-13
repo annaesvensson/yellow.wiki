@@ -2,8 +2,8 @@ Yellow is for people who make websites. Create small web pages, blogs and wikis.
 
 [Download](https://github.com/markseu/yellowcms/archive/master.zip) and [Yellow demo](http://demo.datenstrom.se/).
 
-Web browser
------------
+Create small websites
+---------------------
 One way to edit your website is the web browser. Click the edit link on a page. You can also open your website and append 'edit' to the address bar. It's a great way to update a website. You can use the normal website navigation, make some changes and see the results immediately.
 
 Files and folders
