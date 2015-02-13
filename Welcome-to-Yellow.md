@@ -4,11 +4,11 @@ Yellow is for people who make websites. Create small web pages, blogs and wikis.
 
 Web browser
 -----------
-One way to edit your website is the web browser. Click the edit link on a page. You can also open your website and append 'edit' to the address bar. For example `http://website/edit/`. It's a great way to update a website. You can use the normal website navigation, make some changes and see the results immediately.
+One way to edit your website is the web browser. Click the edit link on a page. You can also open your website and append 'edit' to the address bar. It's a great way to update a website. You can use the normal website navigation, make some changes and see the results immediately.
 
-File manager
-------------
-Another way to edit your website is the file manager. Everything is just files and folders. You can edit pages in your favorite text editor. You don't need to learn a new editing software, use something you already know. Experienced users can also use the command line, for example to build static pages and automate things.
+Files and folders
+-----------------
+Another way to edit your website is the file manager. You can edit pages in your favorite text editor. You don't need to learn a new software, use something you already know. Experienced users can also use the command line, for example to build static pages and automate things.
 
 Not much to learn
 -----------------
