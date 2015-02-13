@@ -4,13 +4,13 @@ Yellow ist für Menschen die Webseiten machen. Erstelle kleine Webseiten, Blogs 
 
 [Herunterladen](https://github.com/markseu/yellowcms/archive/master.zip) und [Yellow-Demo](http://demo.datenstrom.se/).
 
-Webbrowser
-----------
+Erstelle kleine Webseiten
+-------------------------
 Eine Möglichkeit deine Webseite zu bearbeiten ist der Webbrowser. Klicke auf den Edit-Link einer Seite. Du kannst auch "edit" an die Adresszeile anhängen. Es ist eine grossartige Art Webseiten zu aktualisieren. Du kannst die Navigation benutzten, Änderungen machen und das Ergebnis sofort ansehen.
 
 Dateien und Verzeichnisse
 -------------------------
-Eine weitere Möglichkeit deine Webseite zu bearbeiten ist der Dateimanager. Du kannst deinen Lieblingseditor benutzen. Du musst keine neue Software erlernen, nimm einfach etwas das du bereits kennst. Erfahrene Benutzer können auch die Befehlszeile verwenden, beispielsweise um statische Seiten zu erstellen und Dinge zu automatisieren.
+Eine weitere Möglichkeit deine Webseite zu bearbeiten ist der Dateimanager. Du kannst deinen Lieblingseditor benutzen. Du musst keine neue Software erlernen, nimm einfach was du bereits kennst. Erfahrene Benutzer können auch die Befehlszeile verwenden, beispielsweise um statische Seiten zu erstellen und Dinge zu automatisieren.
 
 Nicht viel zu lernen
 --------------------
