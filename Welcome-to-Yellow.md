@@ -8,7 +8,7 @@ One way to edit your website is the web browser. Click the edit link on a page. 
 
 Just files and folders
 ----------------------
-Another way to edit your website is the file manager. You can edit pages in your favorite text editor. You don't need to learn a new software, use something you already know. Experienced users can also use the command line, for example to build static pages and automate things.
+Another way to edit your website is the file manager. You can edit pages in your favorite text editor. You don't need to learn a new software, use something you know. Experienced users can also use the command line, for example to build static pages and automate things.
 
 Not much to learn
 -----------------
