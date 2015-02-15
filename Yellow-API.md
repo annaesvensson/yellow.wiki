@@ -44,7 +44,7 @@ Return [page collection](#yellow-page-collection) with child pages relative to c
 Return absolute page location
 
 **$yellow->page->getUrl()**  
-Return page URL, with server scheme and server name
+Return page URL with server scheme and server name
 
 **$yellow->page->getModified($httpFormat = false)**  
 Return page content modification date, Unix time or HTTP format
