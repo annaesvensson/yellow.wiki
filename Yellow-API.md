@@ -310,7 +310,7 @@ Date format
 -----------
 Dates should be written in the format:
 
-`YYYY-MM-DD` = starting with the year, e.g. `2013-04-07`  
+`YYYY-MM-DD` = date starting with the year, e.g. `2013-04-07`  
 `YYYY-MM-DD HH:MM:SS` = date and time, e.g. `2013-04-07 11:30:00`  
 
 When dates are displayed on a page they will be converted to a language specific format.
