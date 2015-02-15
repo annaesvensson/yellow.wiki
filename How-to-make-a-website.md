@@ -67,9 +67,9 @@ You can add more [settings](https://github.com/markseu/yellowcms/wiki/Yellow-API
 `Title` = page title  
 `TitleContent` = page title shown in content, minus sign (-) to show no title  
 `TitleNavigation` = page title shown in navigation  
-`Language` = page language
-`Theme` = page theme
-`Template` = page template
+`Language` = page language  
+`Theme` = page theme  
+`Template` = page template  
 
 Check out the result on the [demo server](http://demo.datenstrom.se/).
 
