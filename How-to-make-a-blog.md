@@ -99,4 +99,4 @@ Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 * [How to add a tag cloud to your blog](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/blogtagcloud)
 * [How to make a draft page](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/draft)
 
-[Next: How to make a website →](How-to-make-a-website)
+[Next: How to make a wiki →](How-to-make-a-wiki)

@@ -15,8 +15,8 @@ Yellow is for people who make websites. [Visit the Yellow website](http://datens
 
 ## Tutorials
 
-* [How to make a blog](How-to-make-a-blog)
 * [How to make a website](How-to-make-a-website)
+* [How to make a blog](How-to-make-a-blog)
 * [How to make a wiki](How-to-make-a-wiki)
 * [How to add a user account](How-to-add-a-user-account)
 * [How to use Dropbox](How-to-use-Dropbox)

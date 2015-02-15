@@ -15,8 +15,8 @@ Yellow для людей, которые делают сайты. [Посети�
 
 ## Уроки
 
-* [Как сделать блог](How-to-make-a-blog)
 * [Как сделать веб-сайт](How-to-make-a-website)
+* [Как сделать блог](How-to-make-a-blog)
 * [Как сделать wiki](How-to-make-a-wiki)
 * [Как добавить аккаунт пользователя](How-to-add-a-user-account)
 * [Как использовать Dropbox](How-to-use-Dropbox)

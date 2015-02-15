@@ -94,4 +94,4 @@ Check out the result on the [demo server](http://demo.datenstrom.se/).
 * [How to restrict which users can edit your website](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
 * [How to use Dropbox to sync your website](https://github.com/markseu/yellowcms/wiki/How-to-use-Dropbox)
 
-[Next: How to make a wiki →](How-to-make-a-wiki)
+[Next: How to make a blog →](How-to-make-a-blog)
