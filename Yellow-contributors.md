@@ -4,7 +4,7 @@ Yellow is made by a team.
 
 Yellow is free and open source, made by the people who use Yellow. Development and improvements depend on people like you. Please consider contributing to Yellow, it makes the product more useful. Here's a list of contributors:
 
-* [Сергей Ворон](https://github.com/vorons), documentation
+* [Сергей Ворон](https://github.com/vorons), translation
 * [Daniel Schmid](https://github.com/dcschmid), documentation
 * [David Garcia](https://github.com/daviga), translation
 * [David Fehrmann](https://github.com/wunderfeyd), core
