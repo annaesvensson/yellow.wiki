@@ -345,7 +345,7 @@ Template example
 ----------------
 Here's how to write a page template from scratch. Let's start with a very basic example:
 
-```php
+```
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
 <title>Page title</title>
@@ -358,7 +358,7 @@ Hello world!
 
 So far it's a static HTML page. Let's add dynamic content with [$yellow->page](#yellow-page):
 
-```php
+```
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
 <title><?php echo $yellow->page->getHtml("titleHeader") ?></title>
@@ -371,7 +371,7 @@ So far it's a static HTML page. Let's add dynamic content with [$yellow->page](#
 
 Now let's add more to the template. The page gets a sitename, navigation and footer:
 
-```php
+```
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
 <title><?php echo $yellow->page->getHtml("titleHeader") ?></title>
@@ -395,7 +395,7 @@ Now let's add more to the template. The page gets a sitename, navigation and foo
 
 There's room for improvements. Let's show a better navigation with [$yellow->pages](#yellow-pages):
 
-```php
+```
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
 <title><?php echo $yellow->page->getHtml("titleHeader") ?></title>
@@ -420,7 +420,7 @@ There's room for improvements. Let's show a better navigation with [$yellow->pag
 
 The template is getting bigger. Let's break it up into smaller blocks called [snippets](https://github.com/markseu/yellowcms/tree/master/system/snippets):
 
-```php
+```
 <?php /* Example template */ ?>
 <?php $yellow->snippet("header") ?>
 <?php $yellow->snippet("sitename") ?>
@@ -431,7 +431,7 @@ The template is getting bigger. Let's break it up into smaller blocks called [sn
 
 There are snippets you can download. Let's add the [breadcrumbs snippet](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs):  
 
-```php
+```
 <?php /* Example template */ ?>
 <?php $yellow->snippet("header") ?>
 <?php $yellow->snippet("sitename") ?>
