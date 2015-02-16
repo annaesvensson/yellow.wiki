@@ -369,31 +369,7 @@ So far it's a static HTML page. Let's add dynamic content with [$yellow->page](#
 </html>
 ```
 
-Now let's add more to the template. The page gets a sitename, navigation and footer:
-
-```
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-<title><?php echo $yellow->page->getHtml("titleHeader") ?></title>
-</head>
-<body>
-<div class="sitename"><?php echo $yellow->page->getHtml("sitename") ?></div>
-<div class="navigation">
-<ul>
-<li>Home</li> 
-<li>About</li>
-</ul>
-</div>
-<div class="content">
-<h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
-<?php echo $yellow->page->getContent() ?>
-</div>
-<div class="footer">Made with Yellow</div>
-</body>
-</html>
-```
-
-There's room for improvements. Let's show a better navigation with [$yellow->pages](#yellow-pages):
+Now let's add more to the template. Let's show a better navigation with [$yellow->pages](#yellow-pages):
 
 ```
 <html xmlns="http://www.w3.org/1999/xhtml">
