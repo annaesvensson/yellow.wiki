@@ -403,18 +403,6 @@ The template is getting bigger. Let's break it up into smaller blocks called [sn
 <?php $yellow->snippet("footer") ?>
 ```
 
-There are snippets you can download. Let's add the [breadcrumbs snippet](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs):  
-
-```
-<?php /* Example template */ ?>
-<?php $yellow->snippet("header") ?>
-<?php $yellow->snippet("sitename") ?>
-<?php $yellow->snippet("navigation") ?>
-<?php $yellow->snippet("breadcrumbs") ?>
-<?php $yellow->snippet("content") ?>
-<?php $yellow->snippet("footer") ?>
-```
-
 Congratulations you are now an Yellow expert. :smile:
 
 [Next: Yellow CLI →](Yellow-CLI)
