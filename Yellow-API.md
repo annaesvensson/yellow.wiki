@@ -369,7 +369,7 @@ So far it's a static HTML page. Let's add dynamic content with [$yellow->page](#
 </html>
 ```
 
-Time to add more to the template. Let's show a navigation with [$yellow->pages](#yellow-pages):
+We add more to the template. Let's show a navigation with [$yellow->pages](#yellow-pages):
 
 ```
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -388,7 +388,6 @@ Time to add more to the template. Let's show a navigation with [$yellow->pages](
 <h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
 <?php echo $yellow->page->getContent() ?>
 </div>
-<div class="footer">Made with Yellow</div>
 </body>
 </html>
 ```
