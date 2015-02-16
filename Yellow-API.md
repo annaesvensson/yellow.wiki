@@ -369,7 +369,7 @@ So far it's a static HTML page. Let's add content with [$yellow->page](#yellow-p
 </html>
 ```
 
-It's now a dynamic HTML page. Let's show a navigation with [$yellow->pages](#yellow-pages):
+Now it's a dynamic HTML page. Let's show a navigation with [$yellow->pages](#yellow-pages):
 
 ```
 <html xmlns="http://www.w3.org/1999/xhtml">
