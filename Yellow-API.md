@@ -10,10 +10,10 @@ The following objects are available:
 **[$yellow->text](#yellow-text)** gives access to text strings  
 **[$yellow->plugins](#yellow-plugins)** gives access to plugins  
 
-Read more about: [Meta data](#meta-data),
-[Date format](#date-format),
-[Templates](#templates),
-[Debugging](#debugging)
+Read more about [meta data](#meta-data),
+[date format](#date-format),
+[templates](#templates),
+[debugging](#debugging).
 
 Yellow page
 -----------
