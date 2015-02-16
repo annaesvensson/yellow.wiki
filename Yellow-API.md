@@ -356,7 +356,7 @@ Hello world!
 </html>
 ```
 
-So far it's a static HTML page. Let's add dynamic content with [$yellow->page](#yellow-page):
+So far it's a static HTML page. Let's add content with [$yellow->page](#yellow-page):
 
 ```
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -369,7 +369,7 @@ So far it's a static HTML page. Let's add dynamic content with [$yellow->page](#
 </html>
 ```
 
-We add more to the template. Let's show a navigation with [$yellow->pages](#yellow-pages):
+It's now a dynamic HTML page. Let's show a navigation with [$yellow->pages](#yellow-pages):
 
 ```
 <html xmlns="http://www.w3.org/1999/xhtml">
