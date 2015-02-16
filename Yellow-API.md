@@ -1,13 +1,19 @@
 Yellow offers an API for developers.
 
-Yellow objects
---------------
+Overview
+--------
+The following objects are available:
+
 **[$yellow->page](#yellow-page)** gives access to current page  
 **[$yellow->pages](#yellow-pages)** gives access to pages from file system  
 **[$yellow->config](#yellow-config)** gives access to configuration  
 **[$yellow->text](#yellow-text)** gives access to text strings  
 **[$yellow->plugins](#yellow-plugins)** gives access to plugins  
-**[$yellow->toolbox](#yellow-toolbox)** is a toolbox with helpers  
+
+Read more about: [Meta data](#meta-data),
+[Date format](#date-format),
+[Templates](#templates),
+[Debugging](#debugging)
 
 Yellow page
 -----------
@@ -249,72 +255,6 @@ Return plugins modification date, Unix time or HTTP format
 **$yellow->plugins->isExisting($name)**  
 Check if plugin exists
 
-Yellow toolbox
---------------
-The following helpers are available:
-
-**$yellow->toolbox->normaliseLocation($location, $pageBase, $pageLocation, $filterStrict = true)**  
-Normalise location, make absolute location
-
-**$yellow->toolbox->normaliseArgs($text, $appendSlash = true, $filterStrict = true)**  
-Normalise location arguments
-
-**$yellow->toolbox->normaliseName($text, $removePrefix = true, $removeExtension = false, $filterStrict = false)**  
-Normalise file/directory/attribute name
-
-**$yellow->toolbox->getHttpStatusFormatted($statusCode)**  
-Return human readable HTTP server status
-
-**$yellow->toolbox->getHttpDateFormatted($timestamp)**  
-Return human readable HTTP date
-
-**$yellow->toolbox->getTextArgs($text, $optional = "-")**  
-Return arguments from text string
-
-Yellow debugging
-----------------
-Open `system/core/core.php` and change first line to `<?php define("DEBUG", 1);`
-```
-Yellow::sendPage Content-Type: text/html; charset=UTF-8
-Yellow::sendPage Content-Modified: Fri, 30 Jan 2015 09:30:12 GMT
-Yellow::sendPage Last-Modified: Mon, 02 Feb 2015 13:19:03 GMT
-Yellow::sendPage template:system/templates/blogarticles.php theme:system/themes/flatsite.css parser:markdownextra
-Yellow::processRequest handler:core file:content/2-blog/blog.txt
-Yellow::request status:200 location:/blog/
-Yellow::request time:25 ms
-```
-
-Get even more information by increasing debug level to `<?php define("DEBUG", 2);`
-```
-YellowConfig::load file:system/config/config.ini
-YellowText::load file:system/config/language-en.ini
-YellowToolbox::findFileFromLocation /blog/ -> content/2-blog/blog.txt
-YellowPage::parseContent location:/blog/
-YellowPages::scanChildren location:/blog/
-YellowToolbox::findLocationFromFile /blog/blog-article <- content/2-blog/2013-04-07-blog-article.txt
-YellowToolbox::findLocationFromFile /blog/blog-article-2 <- content/2-blog/2013-04-22-blog-article-2.txt
-YellowToolbox::findLocationFromFile /blog/blog-article-3 <- content/2-blog/2013-05-01-blog-article-3.txt
-YellowToolbox::findLocationFromFile /blog/blog-article-4 <- content/2-blog/2013-05-02-blog-article-4.txt
-YellowToolbox::findLocationFromFile /blog/blog-article-5 <- content/2-blog/2013-05-03-blog-article-5.txt
-YellowToolbox::findLocationFromFile /blog/fika-is-good-for-you <- content/2-blog/2013-06-01-fika-is-good-for-you.txt
-```
-
-The following debug levels are available:
-
-* 1 = request information
-* 2 = more information, files and folders
-* 3 = lots of details, configuration 
-* 4 = everything, hardcore
-
-Date format
------------
-Dates should be written in the format:
-
-`YYYY-MM-DD` = date starting with the year, e.g. `2013-04-07`  
-`YYYY-MM-DD HH:MM:SS` = date and time, e.g. `2013-04-07 11:30:00`  
-
-When dates are displayed on a page they will be converted to a language specific format.
-
 Meta data
 ---------
 The following page settings are available:
@@ -341,9 +281,18 @@ The following page settings are available:
 `pageEdit` = URL for editing page  
 `pageError` = description of page error  
 
-Template example
-----------------
-Here's how to write a page template from scratch. Let's start with a very basic example:
+Date format
+-----------
+The following date formats are available:
+
+`YYYY-MM-DD` = date starting with the year, e.g. `2013-04-07`  
+`YYYY-MM-DD HH:MM:SS` = date and time, e.g. `2013-04-07 11:30:00`  
+
+When dates are displayed on a page they are converted to a language specific format.
+
+Templates
+---------
+Templates can be written with help of the API. Here's a basic example:
 
 ```
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -402,6 +351,41 @@ The template is getting bigger. Let's break it up into smaller blocks called [sn
 <?php $yellow->snippet("content") ?>
 <?php $yellow->snippet("footer") ?>
 ```
+
+Debugging
+---------
+Open `system/core/core.php` and change first line to `<?php define("DEBUG", 1);`
+```
+Yellow::sendPage Content-Type: text/html; charset=UTF-8
+Yellow::sendPage Content-Modified: Fri, 30 Jan 2015 09:30:12 GMT
+Yellow::sendPage Last-Modified: Mon, 02 Feb 2015 13:19:03 GMT
+Yellow::sendPage template:system/templates/blogarticles.php theme:system/themes/flatsite.css parser:markdownextra
+Yellow::processRequest handler:core file:content/2-blog/blog.txt
+Yellow::request status:200 location:/blog/
+Yellow::request time:25 ms
+```
+
+Get even more information by increasing debug level to `<?php define("DEBUG", 2);`
+```
+YellowConfig::load file:system/config/config.ini
+YellowText::load file:system/config/language-en.ini
+YellowToolbox::findFileFromLocation /blog/ -> content/2-blog/blog.txt
+YellowPage::parseContent location:/blog/
+YellowPages::scanChildren location:/blog/
+YellowToolbox::findLocationFromFile /blog/blog-article <- content/2-blog/2013-04-07-blog-article.txt
+YellowToolbox::findLocationFromFile /blog/blog-article-2 <- content/2-blog/2013-04-22-blog-article-2.txt
+YellowToolbox::findLocationFromFile /blog/blog-article-3 <- content/2-blog/2013-05-01-blog-article-3.txt
+YellowToolbox::findLocationFromFile /blog/blog-article-4 <- content/2-blog/2013-05-02-blog-article-4.txt
+YellowToolbox::findLocationFromFile /blog/blog-article-5 <- content/2-blog/2013-05-03-blog-article-5.txt
+YellowToolbox::findLocationFromFile /blog/fika-is-good-for-you <- content/2-blog/2013-06-01-fika-is-good-for-you.txt
+```
+
+The following debug levels are available:
+
+* 1 = request information
+* 2 = more information, files and folders
+* 3 = lots of details, configuration 
+* 4 = everything, hardcore
 
 Congratulations you are now an Yellow expert. :smile:
 
