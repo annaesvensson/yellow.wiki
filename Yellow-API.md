@@ -377,6 +377,7 @@ YellowToolbox::findLocationFromFile /blog/blog-article-2 <- content/2-blog/2013-
 YellowToolbox::findLocationFromFile /blog/blog-article-3 <- content/2-blog/2013-05-01-blog-article-3.txt
 YellowToolbox::findLocationFromFile /blog/blog-article-4 <- content/2-blog/2013-05-02-blog-article-4.txt
 YellowToolbox::findLocationFromFile /blog/blog-article-5 <- content/2-blog/2013-05-03-blog-article-5.txt
+YellowToolbox::findLocationFromFile /blog/made-for-people <- content/2-blog/2013-05-30-made-for-people.txt
 YellowToolbox::findLocationFromFile /blog/fika-is-good-for-you <- content/2-blog/2013-06-01-fika-is-good-for-you.txt
 ```
 
