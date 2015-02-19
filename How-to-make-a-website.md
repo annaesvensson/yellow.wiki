@@ -70,7 +70,7 @@ You can add more [settings](https://github.com/markseu/yellowcms/wiki/Yellow-API
 `Theme` = page theme  
 `Template` = page template  
 
-Check out the result on the [demo server](http://demo.datenstrom.se/).
+Check out the result in the [Yellow demo](http://demo.datenstrom.se/).
 
 ## Website features
 * **Multiple themes**: You can can create pages with different designs
