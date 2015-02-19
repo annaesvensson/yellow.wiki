@@ -1,7 +1,5 @@
 Yellow is for people who make websites. Create small web pages, blogs and wikis. The focus is on people and that it's useful for you. No database, no admin panel, no upload manager, no complex framework. Most people don't need all of this. Let's concentrate on the essential aspects and tools that work together.
 
-[See Yellow demo](http://demo.datenstrom.se/).
-
 Create small websites
 ---------------------
 One way to edit your website is the web browser. Click the edit link on a page. You can also open your website and append 'edit' to the address bar. It's a great way to update a website. You can use the normal website navigation, make some changes and see the results immediately.
