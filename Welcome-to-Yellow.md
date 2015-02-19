@@ -2,7 +2,7 @@ Yellow is for people who make websites. Create small web pages, blogs and wikis.
 
 Create small websites
 ---------------------
-One way to edit your website is the web browser. Click the edit link on a page. You can also open your website and append 'edit' to the address bar. It's a great way to update a website. You can use the normal website navigation, make some changes and see the results immediately.
+One way to edit your website is the web browser. Click the edit link on a page. You can also open your website and append 'edit' to the address bar. It's a great way to update a website. You can use the normal navigation, make some changes and see the results immediately.
 
 Just files and folders
 ----------------------
