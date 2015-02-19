@@ -2,7 +2,7 @@ Willkommen bei Yellow
 =====================
 Yellow ist für Menschen die Webseiten machen. Erstelle kleine Webseiten, Blogs und Wikis. Der Fokus ist auf Menschen und dass es nützlich für dich ist. Keine Datenbank, kein Adminpanel, kein kompliziertes Framework. Die meisten Menschen brauchen das nicht. Besser auf das Wesentliche konzentrieren und Werkzeuge die zusammenarbeiten.
 
-[Herunterladen](https://github.com/markseu/yellowcms/archive/master.zip) und [Yellow-Demo](http://demo.datenstrom.se/).
+[Siehe Yellow-Demo](http://demo.datenstrom.se/).
 
 Erstelle kleine Webseiten
 -------------------------
