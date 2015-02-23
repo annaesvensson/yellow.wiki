@@ -13,6 +13,7 @@ Yellow is free and open source, made by the people who use Yellow. Development a
 * [Hyson Lee](https://github.com/hysonlee), translation
 * [Jimmy Ofisia](https://github.com/merdekaataoemati), translation
 * [Juh Nibreh](https://github.com/nibreh), translation
+* [Luca Lischetti](https://github.com/sirLisko), translation
 * [Mark Seuffert](https://github.com/markseu), core
 * [Robin Vannieuwenhuijse](https://github.com/RobskiV), translation
 * Ufo Vyhuleny, translation
