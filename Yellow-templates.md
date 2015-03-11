@@ -1,3 +1,7 @@
+Yellow offers templates.
+
+Example
+-------
 Templates can be written with help of the API. Here's a basic example:
 
 ```
@@ -11,7 +15,7 @@ Hello world!
 </html>
 ```
 
-So far it's a static HTML page. Let's add content with [$yellow->page](#yellow-page):
+So far it's a static HTML page. Let's add content with [$yellow->page](Yellow-API#yellow-page):
 
 ```
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -24,7 +28,7 @@ So far it's a static HTML page. Let's add content with [$yellow->page](#yellow-p
 </html>
 ```
 
-Now it's a dynamic HTML page. Let's show a navigation with [$yellow->pages](#yellow-pages):
+Now it's a dynamic HTML page. Let's show a navigation with [$yellow->pages](Yellow-API#yellow-pages):
 
 ```
 <html xmlns="http://www.w3.org/1999/xhtml">
