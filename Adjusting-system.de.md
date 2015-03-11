@@ -1,5 +1,5 @@
-System angleichen
-=================
+System anpassen
+===============
 Alle Systemdateien befinden sich im **System-Verzeichnis**. Hier änderst du Einstellungen.
 
 ![Screenshot](images/system-screenshot.png)
