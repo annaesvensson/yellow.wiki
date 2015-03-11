@@ -325,6 +325,4 @@ The following debug levels are available:
 * 3 = lots of details, configuration 
 * 4 = everything, hardcore
 
-Congratulations you are now an Yellow expert. :smile:
-
 [Next: Yellow CLI →](Yellow-CLI)
