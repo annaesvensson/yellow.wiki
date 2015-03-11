@@ -8,7 +8,7 @@
 * [Welcome to Yellow](Welcome-to-Yellow)
 * [Adding content](Adding-content)
 * [Adding media](Adding-media)
-* [Changing settings](Changing-settings)
+* [Settings](Settings)
 
 #### Tutorials
 
