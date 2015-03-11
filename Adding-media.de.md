@@ -53,4 +53,4 @@ Ein Vimeo-Video einbinden:
     [vimeo 13387502]
     [vimeo 13387502 right 200 112]
 
-[Weiter: Einstellnugen →](Settings.de)
+[Weiter: Einstellungen →](Settings.de)
