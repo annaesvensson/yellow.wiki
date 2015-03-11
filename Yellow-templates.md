@@ -1,8 +1,8 @@
-Yellow offers templates.
+Yellow allows to make custom templates.
 
 Example
 -------
-Templates can be written with help of the API. Here's a basic example:
+Templates can be written with help of the [API](Yellow-API). Here's a basic example:
 
 ```
 <html xmlns="http://www.w3.org/1999/xhtml">
