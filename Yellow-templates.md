@@ -1,4 +1,4 @@
-Yellow allows to make custom templates.
+Yellow supports custom templates.
 
 Example
 -------
