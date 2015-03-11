@@ -62,4 +62,6 @@ The template is getting bigger. Let's break it up into smaller blocks called [sn
 <?php $yellow->snippet("footer") ?>
 ```
 
+Congratulations you are now an Yellow expert. :smile:
+
 [Next: Yellow contributors →](Yellow-contributors)
