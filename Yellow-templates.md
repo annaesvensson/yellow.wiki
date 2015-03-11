@@ -61,3 +61,5 @@ The template is getting bigger. Let's break it up into smaller blocks called [sn
 <?php $yellow->snippet("content") ?>
 <?php $yellow->snippet("footer") ?>
 ```
+
+[Next: Yellow contributors →](Yellow-contributors)
