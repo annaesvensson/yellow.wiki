@@ -51,4 +51,4 @@ Embed a Vimeo video:
     [vimeo 13387502]
     [vimeo 13387502 right 200 112]
 
-[Next: Changing settings →](Changing-settings)
+[Next: Settings →](Settings)
