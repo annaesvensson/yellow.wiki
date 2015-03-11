@@ -1,6 +1,6 @@
-System anpassen
+Einstellungen
 ===============
-Alle Systemdateien befinden sich im **System-Verzeichnis**. Hier änderst du Einstellungen.
+Alle Einstellungen befinden sich im **System-Verzeichnis**. Hier macht man Anpassungen.
 
 ![Screenshot](images/system-screenshot.png)
 
