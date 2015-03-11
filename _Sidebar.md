@@ -29,4 +29,5 @@
 
 * [Yellow API](Yellow-API)
 * [Yellow CLI](Yellow-CLI)
+* [Yellow templates](Yellow-templates)
 * [Yellow contributors](Yellow-contributors)
