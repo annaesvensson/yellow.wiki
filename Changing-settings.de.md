@@ -26,10 +26,6 @@ Das visuelle Design von Seiten legt man mit Themes fest. Es gibt ein Standart-Th
 
 Fange mit einem Theme an das du magst. Es gibt [Themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes) die man herunterladen kann.
 
-Templates und Snippets
-----------------------
-Die Funktionalität von Seiten wird durch Templates gesteuert. Templates werden häufig aus kleineren Bausteinen erstellt, die man Snippets nennt. Es gibt ein Standart-Template für alle Seiten. Ein unterschiedliches Template kann man in den Einstellungen einer Seite festlegen, z.B. `Template: blog` benutzt die Datei `system/templates/blog.php`. Ansonsten wird der aktuelle Verzeichnisname oder das Standart-Template benutzt.
-
 Erstelle eigene Templates. Es gibt [Templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) und [Snippets](https://github.com/markseu/yellowcms-extensions/tree/master/snippets) die man herunterladen kann.
 
 Fehlerbehandlung
