@@ -11,7 +11,7 @@ Yellow ist für Menschen die Webseiten machen. [Besuche die Yellow-Webseite](htt
 * [Willkommen bei Yellow](Welcome-to-Yellow.de)
 * [Inhalt hinzufügen](Adding-content.de)
 * [Medien hinzufügen](Adding-media.de)
-* [Einstellungen](Settings.de)
+* [Einstellungen ändern](Changing-settings.de)
 
 ## Anleitungen
 
