@@ -1,5 +1,5 @@
-Einstellungen
-===============
+Einstellungen ändern
+====================
 Alle Einstellungen befinden sich im **System-Verzeichnis**. Hier machst du Anpassungen.
 
 ![Screenshot](images/system-screenshot.png)
