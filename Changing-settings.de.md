@@ -28,6 +28,6 @@ Fange mit einem Theme an das du magst. Es gibt [Themes](https://github.com/marks
 
 Fehler
 ------
-Yellow meldet wenn etwas falsch läuft. Eine fehlende Datei zeigt "File not found" an mit entsprechenden [HTTP-Statuscode](http://de.wikipedia.org/wiki/Statuscode). Die Datei `system/config/error404.txt` legt fest wie eine fehlende Datei aussieht.
+Yellow meldet wenn etwas falsch läuft. Eine fehlende Datei zeigt "File not found" an mit entsprechenden [Statuscode](http://de.wikipedia.org/wiki/HTTP-Statuscode). Die Datei `system/config/error404.txt` legt fest wie eine fehlende Datei aussieht.
 
 [Weiter: Anleitungen →](Home.de)
