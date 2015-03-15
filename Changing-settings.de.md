@@ -26,8 +26,8 @@ Das visuelle Design von Seiten legt man mit Themes fest. Es gibt ein Standart-Th
 
 Fange mit einem Theme an das du magst. Es gibt [Themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes) die man herunterladen kann.
 
-Fehlerbehandlung
-----------------
-Yellow meldet wenn etwas falsch läuft. Eine fehlende Datei zeigt "File not found" an mit entsprechenden [HTTP-Statuscode](http://de.wikipedia.org/wiki/HTTP-Statuscode). Die Datei `system/config/error404.txt` legt fest wie eine fehlende Datei aussieht. Siehe Webserver-Log für weitere Informationen.
+Fehler
+------
+Yellow meldet wenn etwas falsch läuft. Eine fehlende Datei zeigt "File not found" an mit entsprechenden [HTTP-Statuscode](http://de.wikipedia.org/wiki/HTTP-Statuscode). Die Datei `system/config/error404.txt` legt fest wie eine fehlende Datei aussieht.
 
 [Weiter: Anleitungen →](Home.de)
