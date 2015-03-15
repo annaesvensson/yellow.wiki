@@ -24,8 +24,8 @@ The visual design of pages is defined with themes. There's a default theme for a
 
 Start with a theme that you like. There are [themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes) you can download.
 
-Error handling
---------------
+Errors
+------
 Yellow will tell you when something goes wrong. A missing file shows "File not found" with corresponding [HTTP status code](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes). The file `system/config/error404.txt` defines how a missing file looks like. Check the web server logfile for further information.
 
 [Next: Tutorials →](Home)
