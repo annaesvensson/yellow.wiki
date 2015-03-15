@@ -30,9 +30,9 @@ Yellow ist für Menschen die Webseiten machen. [Besuche die Yellow-Webseite](htt
 
 ## Entwickler
 
+* [Yellow-Anpassung](Yellow-customisation)
 * [Yellow-API](Yellow-API)
 * [Yellow-CLI](Yellow-CLI)
-* [Yellow-Templates](Yellow-templates)
 * [Yellow-Mitarbeiter](Yellow-contributors) 
 
 Hast du Fragen? Nimm Kontakt auf über [GitHub](https://github.com/markseu/yellowcms/issues) oder [Email](http://datenstrom.se/contact/).
