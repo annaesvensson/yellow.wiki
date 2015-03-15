@@ -70,4 +70,4 @@ The template is getting bigger. Let's break it up into smaller blocks called [sn
 
 Congratulations you are now an Yellow expert. :smile:
 
-[Next: Yellow contributors →](Yellow-contributors)
+[Next: Yellow API →](Yellow-API)
