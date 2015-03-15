@@ -27,7 +27,7 @@ Let's have a closer look at text files. Open the file `content/1-home/page.txt` 
     
     You can now edit this page or use your text editor.
 
-You can write pages in [Markdown](http://en.wikipedia.org/wiki/Markdown) and [HTML](http://en.wikipedia.org/wiki/HTML). Markdown is a practical way to edit web pages. For the most part, write text like an email and it becomes a web page. Here's how to format text:
+You can write pages in [Markdown](http://en.wikipedia.org/wiki/Markdown) and [HTML](http://en.wikipedia.org/wiki/HTML). Markdown is a practical way to edit web pages. For the most part, write text like an email and it becomes a web page. Here's an example how to format text:
 
     Normal *italic* **bold** `code`
 
