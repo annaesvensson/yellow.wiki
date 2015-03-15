@@ -26,6 +26,6 @@ Start with a theme that you like. There are [themes](https://github.com/markseu/
 
 Errors
 ------
-Yellow will tell you when something goes wrong. A missing file shows "File not found" and the file `system/config/error404.txt` defines how a missing file looks like.
+Yellow will tell you when something goes wrong. A missing file shows "File not found" with corresponding [status code](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes). The file `system/config/error404.txt` defines how a missing file looks like.
 
 [Next: Tutorials →](Home)
