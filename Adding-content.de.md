@@ -29,7 +29,7 @@ Lass uns einen Blick auf Textdateien werfen. Öffne die Datei `content/1-home/pa
     
     Du kannst jetzt diese Seite bearbeiten oder deinen Texteditor benutzen.
 
-Du kannst Seiten mit [Markdown](http://de.wikipedia.org/wiki/Markdown) schreiben. Es ist eine praktische Art Webseiten zu bearbeiten. Schreibe Text größtenteils wie eine E-Mail und es wird zur Webseite. Erweitertes Formatieren ist mit [HTML](http://de.wikipedia.org/wiki/HTML) und [Plugins](https://github.com/markseu/yellowcms-extensions/tree/master/plugins) möglich. Wie man Text formatiert:
+Du kannst Seiten mit [Markdown](http://de.wikipedia.org/wiki/Markdown) und  [HTML](http://de.wikipedia.org/wiki/HTML) schreiben. Markdown ist eine praktische Art Webseiten zu bearbeiten. Schreibe Text größtenteils wie eine E-Mail und es wird zur Webseite. Hier ist ein Beispiel wie man Text formatiert:
 
     Normal *Kursiv* **Fettschrift** `Code`
 
@@ -41,8 +41,8 @@ Eine Liste erstellen:
 
 Einen Link erstellen:
 
-    http://datenstrom.se/yellow
-    [Yellow](http://datenstrom.se/yellow)
+    [Home](/)
     [About](/about/)
+    [Yellow](http://datenstrom.se/yellow)
 
 [Weiter: Medien hinzufügen →](Adding-media.de)
