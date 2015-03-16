@@ -22,8 +22,10 @@ Dort kannst du die Standardeinstellungen festlegen. Bei einer neuen Installation
 
 Das visuelle Design von Seiten legt man mit Themes fest. Du kannst das Standart-Theme verändern oder eines der [Yellow-Themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes) herunterladen.
 
-Fehler
-------
-Yellow meldet wenn etwas falsch läuft. Eine fehlende Datei zeigt "File not found" an mit entsprechenden [Statuscode](http://de.wikipedia.org/wiki/HTTP-Statuscode). Die Datei `system/config/error404.txt` legt fest wie eine fehlende Datei aussieht.
+Falls Probleme auftreten wird eine Fehlerseite mit einem [Statuscode](http://de.wikipedia.org/wiki/HTTP-Statuscode) angezeigt. Die Datei `system/config/error404.txt` legt fest wie eine fehlende Datei aussieht.
+
+Erweiterungen
+-------------
+Die Installation von Yellow kommt nicht mit vielen Funktionen. Es ist nur das Wichtigste dabei das man braucht und man kann selbst neue Funktionen hinzufügen. Zum Beispiel ein Blog, ein Wiki oder eine Suche. Es gibt [Templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) zum Herunterladen.
 
 [Weiter: Anleitungen →](Home.de)

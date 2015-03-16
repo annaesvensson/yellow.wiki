@@ -20,8 +20,10 @@ You can define the default settings of your website here. For a new installation
 
 The visual design of your website is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/). 
 
-Errors
-------
-Yellow will tell you when something goes wrong. A missing file shows "File not found" with corresponding [status code](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes). The file `system/config/error404.txt` defines how a missing file looks like.
+When something goes wrong your website will show an error page with a [status code](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes). The file `system/config/error404.txt` defines how a missing file looks like.
+
+Extensions
+----------
+The installation of Yellow doesn't come with a lot of features. You get the most important things to build your website and can add new features yourself. For example a blog, a wiki or a search. There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
 
 [Next: Tutorials →](Home)
