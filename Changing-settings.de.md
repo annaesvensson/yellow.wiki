@@ -10,7 +10,7 @@ Das `config`-Verzeichnis enthält Konfigurationsdateien. Das `core`-Verzeichnis 
 
 Einstellungen
 -------------
-Die zentrale Konfigurationsdatei ist `system/config/config.ini`. Dort kannst du die Standardeinstellungen deiner Webseite festlegen. Bei einer neuen Installation sollte man Sitename, Author und Sprache einstellen:
+Die zentrale Konfigurationsdatei ist `system/config/config.ini`. Hier ist ein Beispiel:
 
     sitename = Anna Svensson Design
     author = Anna Svensson
@@ -18,13 +18,9 @@ Die zentrale Konfigurationsdatei ist `system/config/config.ini`. Dort kannst du 
     template = default
     language = de
 
-Diese Einstellungen kann man in einer Seite überschreiben. Es gibt [Sprachen](https://github.com/markseu/yellowcms-extensions/tree/master/languages) die man herunterladen kann.
+Dort kannst du die Standardeinstellungen deiner Webseite festlegen. Bei einer neuen Installation sollte man Sitename, Author und Sprache einstellen. Es gibt [Sprachen](https://github.com/markseu/yellowcms-extensions/tree/master/languages) die man herunterladen kann.
 
-Themes
-------
-Das visuelle Design von Seiten legt man mit Themes fest. Es gibt ein Standart-Theme für alle Seiten. Ein unterschiedliches Theme kann man in den Einstellungen einer Seite festlegen, z.B. `Theme: flatsite` benutzt die Datei `system/themes/flatsite.css`. Ansonsten wird der aktuelle Verzeichnisname oder das Standart-Theme benutzt.
-
-Fange mit einem Theme an das du magst. Es gibt [Themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes) die man herunterladen kann.
+Das visuelle Design von Seiten legt man mit Themes fest. Du kannst das Standart-Theme verändern oder eines der [Yellow-Themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes) herunterladen.
 
 Fehler
 ------
