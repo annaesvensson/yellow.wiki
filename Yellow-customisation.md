@@ -1,4 +1,4 @@
-Yellow supports custom templates.
+Yellow supports custom templates and themes.
 
 Templates 
 ---------
