@@ -4,7 +4,7 @@ Alle Einstellungen befinden sich im **System-Verzeichnis**. Hier machst du Anpas
 
 ![Screenshot](images/system-screenshot.png)
 
-Das `config`-Verzeichnis enthält Konfigurationsdateien. Das `core`-Verzeichnis ist für die Yellow-Software. Das `plugin`-Verzeichnis ist für Yellow-Erweiterungen. Das `snippets`-Verzeichnis und `templates`-Verzeichnis bestimmen die Funktionalität einer Webseite. Im `themes`-Verzeichnis speichert man das visuelle Design einer Webseite.
+Das `config`-Verzeichnis enthält Konfigurationsdateien. Das `core`-Verzeichnis und das `plugin`-Verzeichnis sind für die Yellow-Software. Das `snippets`-Verzeichnis und `templates`-Verzeichnis bestimmen die Funktionalität einer Webseite. Im `themes`-Verzeichnis speichert man das visuelle Design einer Webseite.
 
 Änderungen in diesen Verzeichnissen wirkt sich auf die gesamte Webseite aus.
 
