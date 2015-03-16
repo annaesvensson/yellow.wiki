@@ -18,7 +18,7 @@ Die zentrale Konfigurationsdatei ist `system/config/config.ini`. Hier ist ein Be
     template = default
     language = de
 
-Dort kannst du die Standardeinstellungen deiner Webseite festlegen. Bei einer neuen Installation sollte man Sitename, Author und Sprache einstellen. Es gibt [Sprachen](https://github.com/markseu/yellowcms-extensions/tree/master/languages) die du herunterladen kannst.
+Dort kannst du die Standardeinstellungen festlegen. Bei einer neuen Installation sollte man Sitename, Author und Sprache einstellen. Es gibt [Sprachen](https://github.com/markseu/yellowcms-extensions/tree/master/languages) die du herunterladen kannst.
 
 Das visuelle Design von Seiten legt man mit Themes fest. Du kannst das Standart-Theme verändern oder eines der [Yellow-Themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes) herunterladen.
 
