@@ -20,7 +20,7 @@ Die zentrale Konfigurationsdatei ist `system/config/config.ini`. Hier ist ein Be
 
 Dort kannst du die Standardeinstellungen festlegen. Bei einer neuen Installation sollte man Sitename, Author und Sprache einstellen. Es gibt [Sprachen](https://github.com/markseu/yellowcms-extensions/tree/master/languages) zum Herunterladen.
 
-Das visuelle Design von Seiten legt man mit Themes fest. Du kannst das Standart-Theme verändern oder eines der [Yellow-Themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes) herunterladen.
+Das visuelle Design von Seiten legt man mit Themes fest. Du kannst das Standart-Theme verändern oder eines der [Yellow-Themes](http://demo.datenstrom.se/themes/) herunterladen.
 
 Falls Probleme auftreten wird eine Fehlerseite mit einem [Statuscode](http://de.wikipedia.org/wiki/HTTP-Statuscode) angezeigt. Die Datei `system/config/error404.txt` legt fest wie eine fehlende Datei aussieht.
 
