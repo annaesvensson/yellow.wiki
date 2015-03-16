@@ -2,9 +2,7 @@ Yellow supports custom templates and themes.
 
 Templates 
 ---------
-The functionality of pages is defined with templates. You can change the default template or download one of the [Yellow templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates). 
-
-Templates are often made from smaller building blocks called snippets. There's a default template for all pages of your website. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. Otherwise, the name of the current folder or the default template is used. 
+The functionality of pages is defined with templates. Templates are often made from smaller building blocks called snippets. There's a default template for all pages of your website. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. Otherwise, the name of the current folder or the default template is used. You can change the default template or download one of the [Yellow templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates). 
 
 Themes
 ------
