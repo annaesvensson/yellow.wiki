@@ -8,17 +8,17 @@ Changes in these folders affect the entire website.
 
 Configuration
 -------------
-The main configuration file is `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download. 
-
-The visual design of your website is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/). 
-
-Here's an example:
+The main configuration file is `system/config/config.ini`. Here's an example:
 
     sitename = Anna Svensson Design
     author = Anna Svensson
     theme = default
     template = default
     language = en
+
+You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download. 
+
+The visual design of your website is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/). 
 
 Errors
 ------
