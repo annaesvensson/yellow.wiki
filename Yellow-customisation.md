@@ -6,6 +6,12 @@ The functionality of pages is defined with templates. You can change the default
 
 Templates are often made from smaller building blocks called snippets. There's a default template for all pages of your website. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. Otherwise, the name of the current folder or the default template is used. 
 
+Themes
+------
+The visual design of pages is defined with themes. You can change the default theme or download one of the  [Yellow themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes).
+
+There's a default theme for all pages of your website. A different theme can be defined in the settings of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Otherwise, the name of the current folder or the default theme is used. 
+
 Example
 -------
 Templates can be written with help of the [API](Yellow-API). Here's a basic example:
