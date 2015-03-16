@@ -6,7 +6,7 @@ The functionality of pages is defined with templates. There's a default template
 
 Themes
 ------
-The visual design of pages is defined with themes. There's a default theme for all pages of your website. A different theme can be defined in the settings of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Otherwise, the name of the current folder or the default theme is used. You can change the default theme or download one of the  [Yellow themes](https://github.com/markseu/yellowcms-extensions/tree/master/themes).
+The visual design of pages is defined with themes. There's a default theme for all pages of your website. A different theme can be defined in the settings of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Otherwise, the name of the current folder or the default theme is used. You can change the default theme or download one of the  [Yellow themes](http://demo.datenstrom.se/themes/).
 
 Example
 -------
