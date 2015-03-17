@@ -14,9 +14,9 @@ Die zentrale Konfigurationsdatei ist `system/config/config.ini`. Hier ist ein Be
 
     sitename = Anna Svensson Design
     author = Anna Svensson
+    language = de
     theme = default
     template = default
-    language = de
 
 Dort kannst du die Standardeinstellungen festlegen. Bei einer neuen Installation sollte man Sitename, Author und Sprache einstellen. Es gibt [Sprachen](https://github.com/markseu/yellowcms-extensions/tree/master/languages) zum Herunterladen.
 
