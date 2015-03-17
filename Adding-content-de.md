@@ -45,4 +45,4 @@ Einen Link erstellen:
     [About](/about/)
     [Yellow](http://datenstrom.se/yellow)
 
-[Weiter: Medien hinzufügen →](Adding-media.de)
+[Weiter: Medien hinzufügen →](Adding-media-de)

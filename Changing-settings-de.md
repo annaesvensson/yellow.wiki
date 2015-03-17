@@ -28,4 +28,4 @@ Erweiterungen
 -------------
 Die Installation von Yellow kommt nicht mit vielen Funktionen. Es ist nur das Wichtigste dabei das man braucht und man kann selbst neue Funktionen hinzufügen. Zum Beispiel ein Blog, ein Wiki oder eine Suche. Es gibt [Templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) zum Herunterladen.
 
-[Weiter: Anleitungen →](Home.de)
+[Weiter: Anleitungen →](Home-de)
