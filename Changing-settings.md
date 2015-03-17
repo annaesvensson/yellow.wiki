@@ -12,9 +12,9 @@ The main configuration file is `system/config/config.ini`. Here's an example:
 
     sitename = Anna Svensson Design
     author = Anna Svensson
+    language = en
     theme = default
     template = default
-    language = en
 
 You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download. 
 
