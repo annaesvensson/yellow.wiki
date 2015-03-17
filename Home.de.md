@@ -1,3 +1,3 @@
 # Yellow Dokumentation
 
-[Umgezogen zu Home-de](Home-de)
+[Umgezogen zur neuen Adresse](Home-de)
