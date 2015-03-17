@@ -18,7 +18,7 @@ Die zentrale Konfigurationsdatei ist `system/config/config.ini`. Hier ist ein Be
     theme = default
     template = default
 
-Dort kannst du die Standardeinstellungen festlegen. Bei einer neuen Installation sollte man Sitename, Author und Sprache einstellen. Es gibt [Sprachen](https://github.com/markseu/yellowcms-extensions/tree/master/languages) zum Herunterladen.
+Dort kannst du die Standardeinstellungen festlegen. Bei einer neuen Installation sollte man `sitename`, `author` und `language` einstellen. Es gibt [Sprachen](https://github.com/markseu/yellowcms-extensions/tree/master/languages) zum Herunterladen.
 
 Das visuelle Design von Seiten legt man mit Themes fest. Du kannst das Standart-Theme verändern oder eines der [Yellow-Themes](http://demo.datenstrom.se/themes/) herunterladen.
 
