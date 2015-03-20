@@ -4,7 +4,7 @@ Yellow ist für Menschen die Webseiten machen. Erstelle kleine Webseiten, Blogs 
 
 Erstelle kleine Webseiten
 -------------------------
-Eine Möglichkeit deine Webseite zu bearbeiten ist der Webbrowser. Klicke auf den Edit-Link einer Seite. Du kannst auch "edit" an die Adresszeile anhängen. Es ist eine grossartige Art Webseiten zu aktualisieren. Du kannst die Navigation benutzten, Änderungen machen und das Ergebnis sofort ansehen.
+Eine Möglichkeit deine Webseite zu bearbeiten ist der Webbrowser. Klicke auf den Edit-Link einer Seite. Du kannst auch "edit" an die Adresszeile anhängen. Es ist eine grossartige Art Webseiten zu aktualisieren. Du kannst die normale Navigation benutzten, Änderungen machen und das Ergebnis sofort ansehen.
 
 Dateien und Verzeichnisse
 -------------------------
