@@ -24,6 +24,6 @@ When something goes wrong your website will show an error page with a [status co
 
 Extensions
 ----------
-The installation of Yellow doesn't come with a lot of features. You get the most important things to build your website and can add new features yourself. For example a blog, a wiki or a search. There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
+The installation of Yellow doesn't come with a lot of features. You get the most important things to build your website and can add more features yourself. For example a blog, a wiki or a search. There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
 
 [Next: Tutorials →](Home)
