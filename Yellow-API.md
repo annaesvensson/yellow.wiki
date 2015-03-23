@@ -10,8 +10,8 @@ The following objects are available:
 **[$yellow->text](#yellow-text)** gives access to text strings  
 **[$yellow->plugins](#yellow-plugins)** gives access to plugins  
 
-Read more about [meta data](#meta-data), [date format](#date-format), 
-[events](#events), [debugging](#debugging).
+Read more about [events](#events), [meta data](#meta-data), 
+[date format](#date-format), [debugging](#debugging).
 
 Yellow page
 -----------
@@ -223,6 +223,40 @@ Register plugin to [events](#events)
 **$yellow->plugins->isExisting($name)**  
 Check if plugin exists
 
+Events
+------
+The following events are available:
+
+**function onLoad($yellow)**  
+Handle plugin initialisation
+
+**function onRequest($serverScheme, $serverName, $base, $location, $fileName)**  
+Handle request
+
+**function onParseMeta($page, $text)**  
+Handle page [meta data](#meta-data) parsing
+
+**function onParseContentText($page, $text)**  
+Handle page content parsing of raw format
+
+**function onParseContent($page, $text)**  
+Handle page content parsing
+
+**function onParseType($page, $name, $text, $typeShortcut)**  
+Handle page custom type parsing
+
+**function onHeaderExtra($page)**  
+Handle page extra header
+
+**function onUserPermission($location, $fileName, $users)**  
+Handle permission to modify page
+
+**function onCommandHelp()**  
+Handle command help
+
+**function onCommand($args)**  
+Handle command
+
 Meta data
 ---------
 The following page settings are available:
@@ -257,40 +291,6 @@ The following date formats are available:
 `YYYY-MM-DD HH:MM:SS` = date and time, e.g. `2013-04-07 11:30:00`  
 
 When dates are displayed on a page they are converted to a language specific format.
-
-Events
-------
-The following events are available:
-
-**function onLoad($yellow)**  
-Handle plugin initialisation
-
-**function onRequest($serverScheme, $serverName, $base, $location, $fileName)**  
-Handle request
-
-**function onParseMeta($page, $text)**  
-Handle page [meta data](#meta-data) parsing
-
-**function onParseContentText($page, $text)**  
-Handle page content parsing of raw format
-
-**function onParseContent($page, $text)**  
-Handle page content parsing
-
-**function onParseType($page, $name, $text, $typeShortcut)**  
-Handle page custom type parsing
-
-**function onHeaderExtra($page)**  
-Handle page extra header
-
-**function onUserPermission($location, $fileName, $users)**  
-Handle permission to modify page
-
-**function onCommandHelp()**  
-Handle command help
-
-**function onCommand($args)**  
-Handle command
 
 Debugging
 ---------
