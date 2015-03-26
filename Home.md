@@ -1,6 +1,6 @@
 # Yellow documentation
 
-[![Yellow](/markseu/yellowcms/wiki/images/yellowcms.jpg)](http://datenstrom.se/yellow)
+[![Yellow](/datenstrom/yellow/wiki/images/yellow.jpg)](http://datenstrom.se/yellow)
 
 Yellow is for people who make websites. [Visit the Yellow website](http://datenstrom.se/yellow).
 
@@ -33,4 +33,4 @@ Yellow is for people who make websites. [Visit the Yellow website](http://datens
 * [Yellow CLI](Yellow-CLI)
 * [Yellow contributors](Yellow-contributors)
 
-Do you have questions? Get in touch via [GitHub](https://github.com/markseu/yellowcms/issues) or [Email](http://datenstrom.se/contact/).
+Do you have questions? Get in touch via [GitHub](https://github.com/datenstrom/yellow/issues) or [Email](http://datenstrom.se/contact/).
