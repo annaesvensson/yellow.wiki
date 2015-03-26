@@ -4,11 +4,11 @@ Yellow ist für Menschen die Webseiten machen. Erstelle kleine Webseiten, Blogs 
 
 Erstelle kleine Webseiten
 -------------------------
-Eine Möglichkeit deine Webseite zu bearbeiten ist der Webbrowser. Klicke auf den Edit-Link einer Seite. Du kannst auch "edit" an die Adresszeile anhängen. Es ist eine grossartige Art Webseiten zu aktualisieren. Du kannst die normale Navigation benutzten, Änderungen machen und das Ergebnis sofort ansehen.
+Eine Möglichkeit deine Webseite zu bearbeiten ist der Webbrowser. Klicke auf den Edit-Link einer Seite. Du kannst auch "edit" an die Adresszeile anhängen. Es ist eine grossartige Art Webseiten zu aktualisieren. Du kannst die normale Navigation benutzten, Änderungen machen und das Ergebnis sofort sehen.
 
 Dateien und Verzeichnisse
 -------------------------
-Eine weitere Möglichkeit deine Webseite zu bearbeiten ist der Dateimanager. Du musst keine neue Software erlernen, nimm einfach was du bereits kennst. Yellow ist ein Flat-File-CMS. Du kannst Dateien in deinem Lieblingseditor bearbeiten. Erfahrene Benutzer können auch die Befehlszeile verwenden um statische Seiten zu erstellen. 
+Eine weitere Möglichkeit deine Webseite zu bearbeiten ist der Dateimanager. Bearbeite Seiten in deinem Lieblingseditor. Du musst keine neue Software erlernen, nimm einfach was du bereits hast. Erfahrene Benutzer können auch die Befehlszeile verwenden. Yellow ist ein Flat-File-CMS.
 
 Nicht viel zu lernen
 --------------------
