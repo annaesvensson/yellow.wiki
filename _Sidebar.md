@@ -1,7 +1,7 @@
 #### Language
 
-* [Deutsch](https://github.com/markseu/yellowcms/wiki/Home-de)
-* [English](https://github.com/markseu/yellowcms/wiki)
+* [Deutsch](https://github.com/datenstrom/yellow/wiki/Home-de)
+* [English](https://github.com/datenstrom/yellow/wiki)
 
 #### Documentation
 
