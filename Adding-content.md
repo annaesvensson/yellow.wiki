@@ -18,7 +18,7 @@ Prefix and suffix are removed from the location, so that it looks better. For ex
 
 Text files
 ----------
-Let's have a closer look at text files. Open the file `content/1-home/page.txt` in your favorite text editor. You'll see settings and text of the page. You can change `Title` and other [settings](https://github.com/markseu/yellowcms/wiki/Yellow-API#meta-data) at the top of a page. Here's an example:
+Let's have a closer look at text files. Open the file `content/1-home/page.txt` in your favorite text editor. You'll see settings and text of the page. You can change `Title` and other [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) at the top of a page. Here's an example:
 
     ---
     Title: Home

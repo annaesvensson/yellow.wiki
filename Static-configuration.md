@@ -1,7 +1,7 @@
 Here's how to set up a website with static pages.
 
 ## Individual pages
-You can build static pages from the [command line](https://github.com/markseu/yellowcms/wiki/Yellow-CLI):
+You can build static pages from the [command line](https://github.com/datenstrom/yellow/wiki/Yellow-CLI):
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.

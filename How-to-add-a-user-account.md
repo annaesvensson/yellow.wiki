@@ -9,7 +9,7 @@ You can create an user account online:
 
 ## Adding user via command line
 
-You can add a user account from the [command line](https://github.com/markseu/yellowcms/wiki/Yellow-CLI):
+You can add a user account from the [command line](https://github.com/datenstrom/yellow/wiki/Yellow-CLI):
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.
@@ -18,7 +18,7 @@ You can add a user account from the [command line](https://github.com/markseu/ye
 
 All users are stored in file `system/config/user.ini`. The configuration file uses the format `Email, password hash, name, language, home`. Most entries should be self-explaining, the password is stored as bcrypt hash, at the end is the user's home page.
 
-Check out an example configuration in the [Yellow demo](https://github.com/markseu/yellowcms-demo/blob/master/system/config/user.ini).
+Check out an example configuration in the [Yellow demo](https://github.com/datenstrom/yellow-demo/blob/master/system/config/user.ini).
 
 ## User account features
 * **Email and password**: You can create user accounts with email and password

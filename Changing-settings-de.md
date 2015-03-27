@@ -18,7 +18,7 @@ Die zentrale Konfigurationsdatei ist `system/config/config.ini`. Hier ist ein Be
     theme = default
     template = default
 
-Dort kann man Standardeinstellungen festlegen. Bei einer neuen Installation sollte man `sitename`, `author` und `language` anpassen. Es gibt [Sprachen](https://github.com/markseu/yellowcms-extensions/tree/master/languages) zum Herunterladen.
+Dort kann man Standardeinstellungen festlegen. Bei einer neuen Installation sollte man `sitename`, `author` und `language` anpassen. Es gibt [Sprachen](https://github.com/datenstrom/yellow-extensions/tree/master/languages) zum Herunterladen.
 
 Das visuelle Design von Seiten legt man mit Themes fest. Du kannst das Standart-Theme verändern oder eines der [Yellow-Themes](http://demo.datenstrom.se/themes/) herunterladen.
 
@@ -26,6 +26,6 @@ Falls Probleme auftreten wird eine Fehlerseite mit einem [Statuscode](http://de.
 
 Erweiterungen
 -------------
-Die Installation von Yellow kommt nicht mit vielen Funktionen. Es ist nur das Wichtigste dabei das man braucht und man kann selbst mehr Funktionen hinzufügen. Zum Beispiel ein Blog, ein Wiki oder eine Suche. Es gibt [Templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) zum Herunterladen.
+Die Installation von Yellow kommt nicht mit vielen Funktionen. Es ist nur das Wichtigste dabei das man braucht und man kann selbst mehr Funktionen hinzufügen. Zum Beispiel ein Blog, ein Wiki oder eine Suche. Es gibt [Templates](https://github.com/datenstrom/yellow-extensions/tree/master/templates) zum Herunterladen.
 
 [Weiter: Anleitungen →](Home-de)

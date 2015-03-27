@@ -17,7 +17,7 @@ To use more images, add more files to your images folder.
 
 Image resize
 ------------
-Yellow has no built-in image resize, but there's the [image plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/image) to resize images and create thumbnails.
+Yellow has no built-in image resize, but there's the [image plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image) to resize images and create thumbnails.
 
 `[image icon.png]` shows the image `http://website/images/icon.png`  
 `[image picture.jpg]` shows the image `http://website/images/picture.jpg`  
@@ -36,7 +36,7 @@ You can use images in any size.
 
 Videos
 ------
-You can use the [Youtube plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/youtube) and [Vimeo plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/vimeo) to embed videos.
+You can use the [Youtube plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/youtube) and [Vimeo plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/vimeo) to embed videos.
 
 `[youtube fhs55HEl-Gc]` shows `http://www.youtube.com/watch?v=fhs55HEl-Gc`  
 `[vimeo 13387502]` shows `http://vimeo.com/13387502`  

@@ -19,7 +19,7 @@ Um weitere Bilder zu verwenden, lege weiter Dateien in dein Bilder-Verzeichnis.
 
 Bildgrößen ändern
 -----------------
-Yellow hat keine eingebaute Bildbearbeitung, aber es gibt das [Image Plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/image) um Bildgrößen zu ändern und Thumbnails zu erzeugen.
+Yellow hat keine eingebaute Bildbearbeitung, aber es gibt das [Image Plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image) um Bildgrößen zu ändern und Thumbnails zu erzeugen.
 
 `[image icon.png]` zeigt das Bild `http://website/images/icon.png`  
 `[image picture.jpg]` zeigt das Bild `http://website/images/picture.jpg`  
@@ -38,7 +38,7 @@ Du kannst Bilder in beliebiger Größe verwenden.
 
 Videos
 ------
-Du kannst das [Youtube Plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/youtube) und [Vimeo Plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/vimeo) benutzen um Videos einzubinden.
+Du kannst das [Youtube Plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/youtube) und [Vimeo Plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/vimeo) benutzen um Videos einzubinden.
 
 `[youtube fhs55HEl-Gc]` zeigt `http://www.youtube.com/watch?v=fhs55HEl-Gc`  
 `[vimeo 13387502]` zeigt `http://vimeo.com/13387502`  

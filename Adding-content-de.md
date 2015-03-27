@@ -20,7 +20,7 @@ Präfix und Suffix werden aus der Adresse entfernt, damit es besser aussieht. Zu
 
 Textdateien
 -----------
-Lass uns einen Blick auf Textdateien werfen. Öffne die Datei `content/1-home/page.txt` in deinem Lieblingseditor. Es werden Einstellungen und Text der Seite angezeigt. Ganz oben kannst du `Title` und weitere [Einstellungen](https://github.com/markseu/yellowcms/wiki/Yellow-API#meta-data) ändern:
+Lass uns einen Blick auf Textdateien werfen. Öffne die Datei `content/1-home/page.txt` in deinem Lieblingseditor. Es werden Einstellungen und Text der Seite angezeigt. Ganz oben kannst du `Title` und weitere [Einstellungen](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) ändern:
 
     ---
     Title: Home

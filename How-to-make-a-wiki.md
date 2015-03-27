@@ -2,17 +2,17 @@ Learn how to make a [wiki](https://en.wikipedia.org/wiki/Wiki) with Yellow and w
 
 ## Install wiki
 
-Download and install the [Yellow wiki extension](https://github.com/markseu/yellowcms-extensions/tree/master/templates/wiki).
+Download and install the [Yellow wiki extension](https://github.com/datenstrom/yellow-extensions/tree/master/templates/wiki).
 
 Your wiki is available as `http://website/wiki/` or `http://website/`, depending on how you configure your `content` folder. If you want the wiki on your home page, rename the wiki folder to '1-wiki' and delete '1-home'. If there's no home folder then the first folder will be used as home page.
 
-The main configuration for your wiki is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
+The main configuration for your wiki is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
 
 The visual design of your wiki is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/).
 
 ## Writing wiki pages
 
-Have a look inside your `content` folder, there's the wiki folder with all your wiki pages. Open the file `wiki-page.txt`. You'll see settings and text of the page. You can change `Title` and other [settings](https://github.com/markseu/yellowcms/wiki/Yellow-API#meta-data) at the top of a page. Here's an example:
+Have a look inside your `content` folder, there's the wiki folder with all your wiki pages. Open the file `wiki-page.txt`. You'll see settings and text of the page. You can change `Title` and other [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) at the top of a page. Here's an example:
 
 ```
 ---
@@ -44,7 +44,7 @@ what's your favorite.
 3. Enjoy.
 ```
 
-Now let's add an image (with the [image plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/image)):
+Now let's add an image (with the [image plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image)):
 
 ```
 ---
@@ -102,13 +102,13 @@ Check out the result in the [demo wiki](http://demo.datenstrom.se/wiki/).
 * **No database**: Everything is just files and folders.
 
 ## Advanced features
-* [How to add a search to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/templates/search)
-* [How to add a sitemap to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap)
-* [How to add a contact page to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/templates/contact)
-* [How to add a table of contents to wiki pages](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/toc)
-* [How to add syntax highlighting for source code](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/syntaxhighlight)
-* [How to add breadcrumbs to your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/breadcrumbs)
-* [How to restrict which users can edit your wiki](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
-* [How to enable safe mode on your wiki](https://github.com/markseu/yellowcms/wiki/Security-configuration)
+* [How to add a search to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/templates/search)
+* [How to add a sitemap to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/templates/sitemap)
+* [How to add a contact page to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/templates/contact)
+* [How to add a table of contents to wiki pages](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/toc)
+* [How to add syntax highlighting for source code](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/syntaxhighlight)
+* [How to add breadcrumbs to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/breadcrumbs)
+* [How to restrict which users can edit your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/userpermissions)
+* [How to enable safe mode on your wiki](https://github.com/datenstrom/yellow/wiki/Security-configuration)
 
 [Next: How to add a user account →](How-to-add-a-user-account)

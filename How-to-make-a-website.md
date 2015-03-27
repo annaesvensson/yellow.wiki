@@ -1,16 +1,16 @@
 Learn how to make a website with Yellow and make it look the way you want. 
 
 ## Install website
-Download and install [Yellow](https://github.com/markseu/yellowcms/).  
+Download and install [Yellow](https://github.com/datenstrom/yellow/).  
 
 Your website is immediately available. The installation of Yellow comes with two pages, 'Home' and 'About'. They are just an example to get you started, change them as you like. Everything is made of files, there's no database. You can create your website by creating files and folders.
 
-The main configuration for your website is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download.
+The main configuration for your website is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
 
 The visual design of your website is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/). 
 
 ## Writing web pages
-Have a look inside your `content` folder, here are all your web pages. Open the file `content/1-home/page.txt`. You'll see settings and text of the page. You can change `Title` and other [settings](https://github.com/markseu/yellowcms/wiki/Yellow-API#meta-data) at the top of a page. Here's an example:
+Have a look inside your `content` folder, here are all your web pages. Open the file `content/1-home/page.txt`. You'll see settings and text of the page. You can change `Title` and other [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) at the top of a page. Here's an example:
 
 ```
 ---
@@ -33,7 +33,7 @@ Yellow documentation gives you more information about how to create small
 web pages, blogs and wikis.
 ```
 
-Now let's add an image (with the [image plugin](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/image)):
+Now let's add an image (with the [image plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image)):
 
 ```
 ---
@@ -62,7 +62,7 @@ Yellow documentation gives you more information about how to create small
 web pages, blogs and wikis.
 ```
 
-You can add more [settings](https://github.com/markseu/yellowcms/wiki/Yellow-API#meta-data) at the top of a page. Here are typical settings:
+You can add more [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) at the top of a page. Here are typical settings:
 
 `Title` = page title  
 `TitleContent` = page title shown in content  
@@ -82,14 +82,14 @@ Check out the result in the [Yellow demo](http://demo.datenstrom.se/).
 * **No database**: Everything is just files and folders.
 
 ## Advanced
-* [How to add a contact page to your website](https://github.com/markseu/yellowcms-extensions/tree/master/templates/contact)
-* [How to add a sitemap to your websites](https://github.com/markseu/yellowcms-extensions/tree/master/templates/sitemap)
-* [How to add a search to your website](https://github.com/markseu/yellowcms-extensions/tree/master/templates/search)
-* [How to add a sub navigation to your website](https://github.com/markseu/yellowcms-extensions/tree/master/snippets/navigationsub)
-* [How to add icons to your website](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/fontawesome)
-* [How to include multiple files on your website](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/include)
-* [How to use multiple languages on your website](https://github.com/markseu/yellowcms/wiki/Language-configuration)
-* [How to restrict which users can edit your website](https://github.com/markseu/yellowcms-extensions/tree/master/plugins/userpermissions)
-* [How to use Dropbox to sync your website](https://github.com/markseu/yellowcms/wiki/How-to-use-Dropbox)
+* [How to add a contact page to your website](https://github.com/datenstrom/yellow-extensions/tree/master/templates/contact)
+* [How to add a sitemap to your websites](https://github.com/datenstrom/yellow-extensions/tree/master/templates/sitemap)
+* [How to add a search to your website](https://github.com/datenstrom/yellow-extensions/tree/master/templates/search)
+* [How to add a sub navigation to your website](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/navigationsub)
+* [How to add icons to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/fontawesome)
+* [How to include multiple files on your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/include)
+* [How to use multiple languages on your website](https://github.com/datenstrom/yellow/wiki/Language-configuration)
+* [How to restrict which users can edit your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/userpermissions)
+* [How to use Dropbox to sync your website](https://github.com/datenstrom/yellow/wiki/How-to-use-Dropbox)
 
 [Next: How to make a blog →](How-to-make-a-blog)

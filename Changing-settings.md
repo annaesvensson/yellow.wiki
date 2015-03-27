@@ -16,7 +16,7 @@ The main configuration file is `system/config/config.ini`. Here's an example:
     theme = default
     template = default
 
-You can define the default settings of your website here. For a new installation you should set `sitename`, `author` and `language`. There are [languages](https://github.com/markseu/yellowcms-extensions/tree/master/languages) you can download. 
+You can define the default settings of your website here. For a new installation you should set `sitename`, `author` and `language`. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download. 
 
 The visual design of your website is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/). 
 
@@ -24,6 +24,6 @@ When something goes wrong your website will show an error page with a [status co
 
 Extensions
 ----------
-The installation of Yellow doesn't come with a lot of features. You get the most important things to build your website and can add more features yourself. For example a blog, a wiki or a search. There are [templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates) you can download.
+The installation of Yellow doesn't come with a lot of features. You get the most important things to build your website and can add more features yourself. For example a blog, a wiki or a search. There are [templates](https://github.com/datenstrom/yellow-extensions/tree/master/templates) you can download.
 
 [Next: Tutorials →](Home)

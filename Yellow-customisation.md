@@ -6,7 +6,7 @@ The visual design of pages is defined with themes. There's a default theme for a
 
 Templates 
 ---------
-The functionality of pages is defined with templates. There's a default template for all pages of your website. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. Otherwise, the name of the current folder or the default template is used. You can change the default template or download one of the [Yellow templates](https://github.com/markseu/yellowcms-extensions/tree/master/templates). 
+The functionality of pages is defined with templates. There's a default template for all pages of your website. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/templates/blog.php`. Otherwise, the name of the current folder or the default template is used. You can change the default template or download one of the [Yellow templates](https://github.com/datenstrom/yellow-extensions/tree/master/templates). 
 
 Example
 -------
@@ -59,7 +59,7 @@ Now it's a dynamic HTML page. Let's show a navigation with [$yellow->pages](Yell
 </html>
 ```
 
-The template is getting bigger. Let's break it up into smaller blocks called [snippets](https://github.com/markseu/yellowcms/tree/master/system/snippets):
+The template is getting bigger. Let's break it up into smaller blocks called [snippets](https://github.com/datenstrom/yellow/tree/master/system/snippets):
 
 ```
 <?php /* Example template */ ?>
