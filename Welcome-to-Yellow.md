@@ -1,12 +1,12 @@
 Yellow is for people who make websites. Create small web pages, blogs and wikis. The focus is on people and that it's useful for you. No database, no admin panel, no upload manager, no complex framework. Most people don't need all of this.
 
-Create small websites
----------------------
-One way to edit your website is the web browser. Click the edit link on a page. You can also open your website and append 'edit' to the address bar. It's a great way to update a website. You can use the normal navigation, make some changes and see the results immediately.
+Just a lot of fun to use
+------------------------
+Edit your website in a web browser. Click the edit link on a page. You can also open your website and append 'edit' to the address bar. It's a great way to update a website. You can use the normal navigation, make some changes and see the result immediately. Yellow doesn't get in your way.
 
-Just files and folders
+Only files and folders
 ----------------------
-Another way to edit your website is the file manager. Edit pages in your favorite editor. You don't need to learn a new software, just take what you already have. Experienced users can also use the command line. Yellow is a flat-file CMS. Everything is made of files and folder.
+Another way to edit your website is the file manager on your computer. Edit files in your favorite software. You don't need to learn a new software, just take what you already have. Experienced users can also use the command line to create web pages. Yellow is a flat-file CMS.
 
 Not much to learn
 -----------------
