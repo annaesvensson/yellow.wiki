@@ -33,4 +33,4 @@ Yellow ist für Menschen die Webseiten machen. [Besuche die Yellow-Webseite](htt
 * [Yellow-CLI](Yellow-CLI)
 * [Yellow-Mitarbeiter](Yellow-contributors) 
 
-Hast du Fragen? Nimm Kontakt auf über [GitHub](https://github.com/datenstrom/yellow/issues) oder [Email](http://datenstrom.se/contact/).
+Hast du Fragen? Nimm Kontakt auf über [GitHub](https://github.com/datenstrom/yellow/issues), [Twitter](https://twitter.com/datenstromse) oder [Email](http://datenstrom.se/contact/).
