@@ -20,4 +20,4 @@ Yellow is free and open source, made by the people who use Yellow. Development a
 
 ## Let's make it better
 
-We’d love to know what you think. We are looking for people to help make Yellow better. Let's do this together. Please let us know about bugs, ideas and improvements. Get in touch via [GitHub](https://github.com/datenstrom/yellow/issues) or [Email](http://datenstrom.se/contact/). 
+We’d love to know what you think. We are looking for people to help make Yellow better. Let's do this together. Please let us know about bugs, ideas and improvements. Get in touch via [GitHub](https://github.com/datenstrom/yellow/issues), [Twitter](https://twitter.com/datenstromse) or [Email](http://datenstrom.se/contact/). 
