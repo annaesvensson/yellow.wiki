@@ -4,7 +4,7 @@
 
 Yellow is for people who make websites. [Visit the Yellow website](http://datenstrom.se/yellow).
 
-## Learn more about it
+## Getting started
 
 * [Welcome to Yellow](Welcome-to-Yellow)
 * [Adding content](Adding-content)
