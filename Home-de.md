@@ -4,7 +4,7 @@
 
 Yellow ist für Menschen die Webseiten machen. [Besuche die Yellow-Webseite](http://datenstrom.se/yellow/yellow-deutsch).
 
-## Erfahre mehr darüber
+## Erste Schritte
 
 * [Willkommen bei Yellow](Welcome-to-Yellow-de)
 * [Inhalt hinzufügen](Adding-content-de)
