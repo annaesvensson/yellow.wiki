@@ -87,7 +87,6 @@ Check out the result in the [Yellow demo](http://demo.datenstrom.se/).
 * [How to add a search to your website](https://github.com/datenstrom/yellow-extensions/tree/master/templates/search)
 * [How to add a sub navigation to your website](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/navigationsub)
 * [How to add icons to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/fontawesome)
-* [How to include multiple files on your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/include)
 * [How to use multiple languages on your website](https://github.com/datenstrom/yellow/wiki/Language-configuration)
 * [How to restrict which users can edit your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/userpermissions)
 * [How to use Dropbox to sync your website](https://github.com/datenstrom/yellow/wiki/How-to-use-Dropbox)
