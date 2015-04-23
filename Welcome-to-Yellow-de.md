@@ -12,6 +12,6 @@ Eine andere Möglichkeit deine Webseite zu bearbeiten ist der Dateimanager auf d
 
 Nicht viel zu lernen
 --------------------
-Fang damit an deine Webseite zu bearbeiten. Probier es einfach mal aus. Wenn du dir zuerst die gesamte Dokumentation durchlesen musst, dann haben wir wirklich etwas falsch gemacht. Die Yellow-Dokumentation gibt dir weitere Informationen wie man kleine Webseiten, Blogs und Wikis erstellt. Wir sind schon darauf gespannt was du erstellst.
+Fang damit an deine Webseite zu bearbeiten. Probier es einfach mal aus. Wenn du dir zuerst die Dokumentation durchlesen musst, dann haben wir wirklich etwas falsch gemacht. Die Yellow-Dokumentation gibt dir weitere Informationen wie man kleine Webseiten, Blogs und Wikis erstellt. Wir sind schon darauf gespannt was du erstellst.
 
 [Weiter: Inhalt hinzufügen →](Adding-content-de)
