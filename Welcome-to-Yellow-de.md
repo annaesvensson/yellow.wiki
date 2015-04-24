@@ -12,6 +12,6 @@ Eine andere Möglichkeit deine Webseite zu bearbeiten ist der Dateimanager. Bear
 
 Nicht viel zu lernen
 --------------------
-Zum Installieren entpackt man eine Datei und los geht's. Probier es einfach mal aus. Wenn du dir zuerst eine Anleitung durchlesen musst, dann haben wir etwas falsch gemacht. Die Dokumentation gibt dir weitere Informationen wie man kleine Webseiten, Blogs und Wikis erstellt.
+Zum Installieren entpackt man eine Datei und los geht's. Probier es einfach mal aus. Wenn du dir zuerst die Dokumentation durchlesen musst, dann haben wir etwas falsch gemacht. Die Dokumentation gibt dir weitere Informationen wie man kleine Webseiten, Blogs und Wikis erstellt.
 
 [Weiter: Inhalt hinzufügen →](Adding-content-de)
