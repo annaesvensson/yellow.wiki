@@ -2,7 +2,7 @@ Yellow is for people who make websites. Create small web pages, blogs and wikis.
 
 It's just fun to use
 --------------------
-Edit your website in a web browser. Click the edit link on a page. You can browse your website, use the normal navigation, make some changes and see the result immediately. It's such a great way to update websites. Yellow doesn't get in your way.
+Edit your website in a web browser. Click the edit link on a page. You can browse your website, use the normal navigation, make some changes and see the result immediately. It's a great way to update websites. Yellow doesn't get in your way.
 
 Only files and folders
 ----------------------
