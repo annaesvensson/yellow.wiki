@@ -10,6 +10,6 @@ Another way to edit your website is the file manager. Edit files on your compute
 
 Not much to learn
 -----------------
-Installing is unzipping one file and you are ready to go. Just give it a try. If you have to read a documentation first, then we have done something wrong. The documentation gives you more information about how to create small web pages, blogs and wikis.
+Installing is unzipping one file and you are ready to go. Just give it a try. If you have to read the documentation first, then we have done something wrong. The documentation gives you more information about how to create small web pages, blogs and wikis.
 
 [Next: Adding content →](Adding-content)
