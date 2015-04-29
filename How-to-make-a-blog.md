@@ -35,9 +35,10 @@ Published: 2013-06-01
 Author: Yellow
 Tag: Fika
 ---
-Fika is a Swedish custom. It's a social coffee break where people gather 
-to have a cup of coffee or tea together. Fika is such an important part of 
-life in Sweden that it is both a verb and a noun. Do you fika?
+Fika is a Swedish custom. It's a social coffee break where people 
+gather to have a cup of coffee or tea together. Fika is such an 
+important part of life in Sweden that it is both a verb and a noun. 
+Do you fika?
 ```
 
 Now let's add a video (with the [Youtube plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/youtube)):
@@ -49,9 +50,10 @@ Published: 2013-06-01
 Author: Yellow
 Tag: Fika
 ---
-Fika is a Swedish custom. It's a social coffee break where people gather 
-to have a cup of coffee or tea together. Fika is such an important part of 
-life in Sweden that it is both a verb and a noun. Do you fika?
+Fika is a Swedish custom. It's a social coffee break where people 
+gather to have a cup of coffee or tea together. Fika is such an 
+important part of life in Sweden that it is both a verb and a noun. 
+Do you fika?
 
 [youtube aS52d3hcHfs]
 ```
@@ -65,9 +67,10 @@ Published: 2013-06-01
 Author: Yellow
 Tag: Fika
 ---
-Fika is a Swedish custom. It's a social coffee break where people gather 
-to have a cup of coffee or tea together. Fika is such an important part of 
-life in Sweden that it is both a verb and a noun. Do you fika? [--more--]
+Fika is a Swedish custom. It's a social coffee break where people 
+gather to have a cup of coffee or tea together. Fika is such an 
+important part of life in Sweden that it is both a verb and a noun. 
+Do you fika? [--more--]
 
 [youtube aS52d3hcHfs]
 ```
@@ -75,7 +78,7 @@ life in Sweden that it is both a verb and a noun. Do you fika? [--more--]
 Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 
 ## Blog features
-* **Latest pages**: The blog start page shows pages sorted by `Published` date
+* **Latest pages**: The blog shows pages sorted by `Published` date
 * **Sorting by tag**: You can show similar pages filtered by `Tag`
 * **Sorting by author**: You can show all pages for an `Author`
 * **Sorting by date**: You can show pages for a specific month or year
