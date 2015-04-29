@@ -35,10 +35,9 @@ Published: 2013-06-01
 Author: Yellow
 Tag: Fika
 ---
-Fika (*pronounced fee-kaa*) is a Swedish custom. It's a social coffee break
-where people gather to have a cup of coffee or tea together. Fika is such 
-an important part of life in Sweden that it is both a verb and a noun. 
-Do you fika?
+Fika is a Swedish custom. It's a social coffee break where people gather 
+to have a cup of coffee or tea together. Fika is such an important part of 
+life in Sweden that it is both a verb and a noun. Do you fika?
 ```
 
 Now let's add a video (with the [Youtube plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/youtube)):
@@ -50,10 +49,9 @@ Published: 2013-06-01
 Author: Yellow
 Tag: Fika
 ---
-Fika (*pronounced fee-kaa*) is a Swedish custom. It's a social coffee break
-where people gather to have a cup of coffee or tea together. Fika is such 
-an important part of life in Sweden that it is both a verb and a noun. 
-Do you fika?
+Fika is a Swedish custom. It's a social coffee break where people gather 
+to have a cup of coffee or tea together. Fika is such an important part of 
+life in Sweden that it is both a verb and a noun. Do you fika?
 
 [youtube aS52d3hcHfs]
 ```
@@ -67,10 +65,9 @@ Published: 2013-06-01
 Author: Yellow
 Tag: Fika
 ---
-Fika (*pronounced fee-kaa*) is a Swedish custom. It's a social coffee break
-where people gather to have a cup of coffee or tea together. Fika is such 
-an important part of life in Sweden that it is both a verb and a noun. 
-Do you fika? [--more--]
+Fika is a Swedish custom. It's a social coffee break where people gather 
+to have a cup of coffee or tea together. Fika is such an important part of 
+life in Sweden that it is both a verb and a noun. Do you fika? [--more--]
 
 [youtube aS52d3hcHfs]
 ```
@@ -89,9 +86,9 @@ Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 * **No database**: Everything is just files and folders.
 
 ## Advanced features
-* [How to add comments to your pages](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/disqus)
-* [How to add a feed to your pages](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/feed)
-* [How to add a sitemap to your pages](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
+* [How to add comments to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/disqus)
+* [How to add a feed to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/feed)
+* [How to add a sitemap to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
 * [How to add a search to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)
 * [How to add a contact page to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
 * [How to add syntax highlighting for source code](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/syntaxhighlight)
