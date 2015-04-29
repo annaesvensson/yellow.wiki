@@ -6,7 +6,7 @@ The visual design of pages is defined with themes. There's a default theme for a
 
 Templates 
 ---------
-The functionality of pages is defined with templates. There's a default template for all pages of your website. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/themes/templates/blog.html`. Otherwise, the name of the current folder or the default template is used. You can change the default template. 
+The functionality of pages is defined with templates. There's a default template for all pages of your website. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/themes/templates/blog.html`. Otherwise, the name of the current folder or the default template is used.
 
 Example
 -------
