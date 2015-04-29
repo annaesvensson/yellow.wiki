@@ -4,14 +4,15 @@ Overview
 --------
 The following objects are available:
 
-**[$yellow->page](#yellow-page)** gives access to current page  
-**[$yellow->pages](#yellow-pages)** gives access to pages from file system  
-**[$yellow->config](#yellow-config)** gives access to configuration  
-**[$yellow->text](#yellow-text)** gives access to text strings  
-**[$yellow->plugins](#yellow-plugins)** gives access to plugins  
+[$yellow->page](#yellow-page) gives access to current page  
+[$yellow->pages](#yellow-pages) gives access to pages from file system  
+[$yellow->files](#yellow-files) gives access to files from file system  
+[$yellow->plugins](#yellow-plugins) gives access to plugins  
+[$yellow->config](#yellow-config) gives access to configuration  
+[$yellow->text](#yellow-text) gives access to text strings  
 
-Read more about [events](#events), [meta data](#meta-data), 
-[date format](#date-format), [debugging](#debugging).
+Read more about [meta data](#meta-data), [dates](#dates), 
+[events](#events), [debugging](#debugging).
 
 Yellow page
 -----------
@@ -24,13 +25,10 @@ Return page [meta data](#meta-data)
 Return page [meta data](#meta-data), HTML encoded  
 
 **$yellow->page->getDate($key, $dateFormat = "")**  
-Return page [meta data](#meta-data) as human readable date  
+Return page [meta data](#meta-data) as [language specific date](#dates)  
 
 **$yellow->page->getContent($rawFormat = false)**  
 Return page content, HTML encoded or raw format
-
-**$yellow->page->getHeaderExtra()**  
-Return page extra header, HTML encoded
 
 **$yellow->page->getParent()**  
 Return parent page relative to current page, NULL if none
@@ -44,11 +42,23 @@ Return [page collection](#yellow-page-collection) with pages on the same level a
 **$yellow->page->getChildren($showInvisible = false)**  
 Return [page collection](#yellow-page-collection) with child pages relative to current page
 
+**$yellow->page->getFiles($showInvisible = false)**  
+Return [page collection](#yellow-page-collection) with media files for current page
+
+**$yellow->page->getPages()**  
+Return [page collection](#yellow-page-collection) with additional pages for current page
+
 **$yellow->page->getLocation()**  
 Return absolute page location
 
 **$yellow->page->getUrl()**  
 Return page URL with server scheme and server name
+
+**$yellow->page->getExtra()**  
+Return page extra HTML data
+
+**$yellow->page->getHeader($key)**  
+Return page response header
 
 **$yellow->page->getModified($httpFormat = false)**  
 Return page content modification date, Unix time or HTTP format
@@ -62,30 +72,33 @@ Return page status code, number or HTTP format
 **$yellow->page->error($statusCode, $pageError = "")**  
 Respond with error page
 
-**$yellow->page->clean($statusCode, $responseHeader = "")**  
+**$yellow->page->clean($statusCode, location = "")**  
 Respond with status code, no page content
 
-**$yellow->page->header($responseHeader)**  
-Add page response header, HTTP format
-
-**$yellow->page->isExisting($key)**  
-Check if page [meta data](#meta-data) exists  
-
-**$yellow->page->isError()**  
-Check if page with error
-
-**$yellow->page->isActive()**  
-Check if page is within current HTTP request
+**$yellow->page->isAvailable()**  
+Check if page is available
 
 **$yellow->page->isVisible()**  
-Check if page is visible in navigation
+Check if page is visible
+
+**$yellow->page->isActive()**  
+Check if page is within current request
 
 **$yellow->page->isCacheable()**  
 Check if page is cacheable
 
+**$yellow->page->isError()**  
+Check if page with error
+
+**$yellow->page->isHeader($key)**  
+Check if response header exists
+
+**$yellow->page->isExisting($key)**  
+Check if page [meta data](#meta-data) exists  
+
 Yellow page collection
 ----------------------
-The following is available for a collection of pages:
+The following is possible with a collection of pages:
 
 **$pages->filter($key, $value, $exactMatch = true)**  
 Filter page collection by [meta data](#meta-data)  
@@ -114,19 +127,19 @@ Randomize page collection
 **$pages->pagination($limit, $reverse = true)**  
 Paginate page collection
 
-**$pages->getPaginationPage()**  
+**$pages->getPaginationNumber()**  
 Return current page number in pagination
 
 **$pages->getPaginationCount()**  
 Return highest page number in pagination
 
-**$pages->getLocationPage($pageNumber)**  
+**$pages->getPaginationLocation($pageNumber)**  
 Return absolute location for a page in pagination
 
-**$pages->getLocationPrevious()**  
+**$pages->getPaginationPrevious()**  
 Return absolute location for previous page in pagination
 
-**$pages->getLocationNext()**  
+**$pages->getPaginationNext()**  
 Return absolute location for next page in pagination
 
 **$pages->getFilter()**  
@@ -135,24 +148,18 @@ Return current page filter
 **$pages->getModified($httpFormat = false)**  
 Return page collection modification date, Unix time or HTTP format
 
-**$pages->first()**  
-Return first page in page collection
-
-**$pages->last()**  
-Return last page in page collection
-
 **$pages->isPagination()**  
-Check if there is an active pagination
+Check if there is a pagination
 
 Yellow pages
 ------------
 The following gives access to pages from file system:
 
 **$yellow->pages->find($location, $absoluteLocation = false)**  
-Return one page from file system, NULL if not found
+Return [page](#yellow-page) from file system, NULL if not found
 
-**$yellow->pages->index($showInvisible = false, $showMulti = false, $levelMax = 0)**  
-Return [page collection](#yellow-page-collection) with all pages from file system
+**$yellow->pages->index($showInvisible = false, $showMultiLanguage = false, $levelMax = 0)**  
+Return [page collection](#yellow-page-collection) with all pages
 
 **$yellow->pages->top($showInvisible = false)**  
 Return [page collection](#yellow-page-collection) with top-level navigation
@@ -162,6 +169,39 @@ Return [page collection](#yellow-page-collection) with path ancestry
 
 **$yellow->pages->multi($location, $absoluteLocation = false, $showInvisible = false)**  
 Return [page collection](#yellow-page-collection) with multiple languages
+
+**$yellow->pages->clean()**  
+Return [page collection](#yellow-page-collection) thats is empty
+
+
+Yellow files
+------------
+The following gives access to files from file system:
+
+**$yellow->files->find($location, $absoluteLocation = false)**  
+Return [page](#yellow-page) with media file information, NULL if not found
+
+**$yellow->files->index($showInvisible = false, $showMultiPass = false, $levelMax = 0)**  
+Return [page collection](#yellow-page-collection) with all media files
+
+**$yellow->files->clean()**  
+Return [page collection](#yellow-page-collection) thats is empty
+
+Yellow plugins
+--------------
+The following gives access to plugins:
+
+**$yellow->plugins->get($name)**  
+Return plugin
+
+**$yellow->plugins->getModified($httpFormat = false)**  
+Return plugins modification date, Unix time or HTTP format
+
+**$yellow->plugins->register($name, $class, $version)**  
+Register plugin to [events](#events)
+
+**$yellow->plugins->isExisting($name)**  
+Check if plugin exists
 
 Yellow config
 -------------
@@ -207,62 +247,12 @@ Check if language exists
 **$yellow->text->isExisting($key, $language = "")**  
 Check if text string exists
 
-Yellow plugins
---------------
-The following gives access to plugins:
-
-**$yellow->plugins->get($name)**  
-Return plugin object
-
-**$yellow->plugins->getModified($httpFormat = false)**  
-Return plugins modification date, Unix time or HTTP format
-
-**$yellow->plugins->register($name, $class, $version)**  
-Register plugin to [events](#events)
-
-**$yellow->plugins->isExisting($name)**  
-Check if plugin exists
-
-Events
-------
-The following events are available:
-
-**function onLoad($yellow)**  
-Handle plugin initialisation
-
-**function onRequest($serverScheme, $serverName, $base, $location, $fileName)**  
-Handle request
-
-**function onParseMeta($page, $text)**  
-Handle page [meta data](#meta-data) parsing
-
-**function onParseContentText($page, $text)**  
-Handle page content parsing of raw format
-
-**function onParseContent($page, $text)**  
-Handle page content parsing
-
-**function onParseType($page, $name, $text, $typeShortcut)**  
-Handle page custom type parsing
-
-**function onHeaderExtra($page)**  
-Handle page extra header
-
-**function onUserPermission($location, $fileName, $users)**  
-Handle permission to modify page
-
-**function onCommandHelp()**  
-Handle command help
-
-**function onCommand($args)**  
-Handle command
-
 Meta data
 ---------
 The following page settings are available:
 
 `title` = page title  
-`titleContent` = page title shown in content, minus sign (-) to show no title  
+`titleContent` = page title shown in content  
 `titleNavigation` = page title shown in navigation  
 `titleHeader` = page title used in header  
 `description` = page description  
@@ -271,26 +261,67 @@ The following page settings are available:
 `language` = page language  
 `theme` = page theme  
 `template` = page template  
-`parser` = page parser  
-`modified` = page modification date, [YYYY-MM-DD](#date-format) format  
-`published` = page publication date, [YYYY-MM-DD](#date-format) format  
-`tag` = tag(s) for categorisation, comma separated  
+`modified` = page modification date, [YYYY-MM-DD](#dates) format  
+`published` = page publication date, [YYYY-MM-DD](#dates) format  
+`tag` = page tag(s) for categorisation, comma separated  
+`status` = page status for workflow  
 `redirect` = new location or URL  
-`robots` = robots meta data, comma separated  
-`status` = status for workflow   
+`robots` = robots meta data used in header  
 `sitename` = sitename used in header and footer  
+`parser` = parser for text files  
 `pageRead` = URL for reading page  
 `pageEdit` = URL for editing page  
 `pageError` = description of page error  
 
-Date format
------------
-The following date formats are available:
+Dates
+-----
+The following date formats are available: 
 
 `YYYY-MM-DD` = date starting with the year, e.g. `2013-04-07`  
 `YYYY-MM-DD HH:MM:SS` = date and time, e.g. `2013-04-07 11:30:00`  
 
-When dates are displayed on a page they are converted to a language specific format.
+When dates are displayed they are converted to a language specific date:
+
+`dateFormatShort` = short date, e.g. `April 2013`  
+`dateFormatMedium` = medium date, e.g. `2013-04-07` or `07.04.2013`  
+`dateFormatLong` = long date, e.g. `2013-04-07 11:30`   
+
+Events
+------
+The following plugin events are available:
+
+**function onLoad($yellow)**  
+Handle initialisation
+
+**function onRequest($serverScheme, $serverName, $base, $location, $fileName)**  
+Handle request
+
+**function onParseMeta($page)**  
+Handle page [meta data](#meta-data) parsing
+
+**function onParseContentRaw($page, $text)**  
+Handle page content parsing of raw format
+
+**function onParseContentBlock($page, $name, $text, $typeShortcut)**  
+Handle page content parsing of custom block
+
+**function onParseContentText($page, $text)**  
+Handle page content parsing
+
+**function onParsePage()**  
+Handle page parsing
+
+**function onExtra()**  
+Handle page extra HTML data
+
+**function onUserPermission($location, $fileName, $users)**  
+Handle permission to modify page
+
+**function onCommand($args)**  
+Handle command
+
+**function onCommandHelp()**  
+Handle command help
 
 Debugging
 ---------
@@ -299,33 +330,32 @@ Open `system/core/core.php` and change first line to `<?php define("DEBUG", 1);`
 Yellow::sendPage Content-Type: text/html; charset=UTF-8
 Yellow::sendPage Content-Modified: Fri, 30 Jan 2015 09:30:12 GMT
 Yellow::sendPage Last-Modified: Mon, 02 Feb 2015 13:19:03 GMT
-Yellow::sendPage template:system/templates/blogarticles.php theme:system/themes/flatsite.css parser:markdownextra
-Yellow::processRequest handler:core file:content/2-blog/blog.txt
+Yellow::sendPage theme:system/themes/flatsite.css template:blogpages parser:markdown
+Yellow::processRequest file:content/2-blog/blog.txt handler:core
 Yellow::request status:200 location:/blog/
-Yellow::request time:25 ms
+Yellow::request time:19 ms
 ```
 
 Get even more information by increasing debug level to `<?php define("DEBUG", 2);`
 ```
 YellowConfig::load file:system/config/config.ini
 YellowText::load file:system/config/language-en.ini
-YellowToolbox::findFileFromLocation /blog/ -> content/2-blog/blog.txt
-YellowPage::parseContent location:/blog/
-YellowPages::scanChildren location:/blog/
-YellowToolbox::findLocationFromFile /blog/blog-article <- content/2-blog/2013-04-07-blog-article.txt
-YellowToolbox::findLocationFromFile /blog/blog-article-2 <- content/2-blog/2013-04-22-blog-article-2.txt
-YellowToolbox::findLocationFromFile /blog/blog-article-3 <- content/2-blog/2013-05-01-blog-article-3.txt
-YellowToolbox::findLocationFromFile /blog/blog-article-4 <- content/2-blog/2013-05-02-blog-article-4.txt
-YellowToolbox::findLocationFromFile /blog/blog-article-5 <- content/2-blog/2013-05-03-blog-article-5.txt
-YellowToolbox::findLocationFromFile /blog/made-for-people <- content/2-blog/2013-05-30-made-for-people.txt
-YellowToolbox::findLocationFromFile /blog/fika-is-good-for-you <- content/2-blog/2013-06-01-fika-is-good-for-you.txt
+YellowLookup::findFileFromLocation /blog/ -> content/2-blog/blog.txt
+YellowPages::scanLocation location:/blog/
+YellowLookup::findLocationFromFile /blog/blog-example <- content/2-blog/2013-04-07-blog-example.txt
+YellowLookup::findLocationFromFile /blog/blog-example-2 <- content/2-blog/2013-04-22-blog-example-2.txt
+YellowLookup::findLocationFromFile /blog/blog-example-3 <- content/2-blog/2013-05-01-blog-example-3.txt
+YellowLookup::findLocationFromFile /blog/blog-example-4 <- content/2-blog/2013-05-02-blog-example-4.txt
+YellowLookup::findLocationFromFile /blog/enjoy-writing <- content/2-blog/2013-05-03-enjoy-writing.txt
+YellowLookup::findLocationFromFile /blog/made-for-people <- content/2-blog/2013-05-30-made-for-people.txt
+YellowLookup::findLocationFromFile /blog/fika-is-good-for-you <- content/2-blog/2013-06-01-fika-is-good-for-you.txt
 ```
 
 The following debug levels are available:
 
-* 1 = request information
-* 2 = more information, files and folders
-* 3 = lots of details, configuration 
-* 4 = everything, hardcore
+1 = request information  
+2 = file and location information  
+3 = content and configuration  
+4 = everything  
 
 [Next: Yellow CLI →](Yellow-CLI)
