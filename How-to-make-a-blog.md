@@ -79,8 +79,8 @@ Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 
 ## Blog features
 * **Latest pages**: The blog shows pages sorted by `Published` date
-* **Sorting by tag**: You can show similar pages filtered by `Tag`
 * **Sorting by author**: You can show all pages for an `Author`
+* **Sorting by tag**: You can show similar pages filtered by `Tag`
 * **Sorting by date**: You can show pages for a specific month or year
 * **Pagination**: Your blog does automatically create multiple pages for long pages
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
