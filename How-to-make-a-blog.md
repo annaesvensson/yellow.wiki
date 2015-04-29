@@ -41,7 +41,7 @@ important part of life in Sweden that it is both a verb and a noun.
 Do you fika?
 ```
 
-Now let's add a video (with the [Youtube plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/youtube)):
+Now let's add a video with the [Youtube plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/youtube):
 
 ```
 ---
