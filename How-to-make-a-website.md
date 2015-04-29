@@ -28,9 +28,9 @@ To create a new page, add a new file to the home folder. Set the `Title` at the 
 Title: Welcome to the Yellow demo
 ---
 Start by editing this website. Just give it a try. If you have to read the 
-whole documentation first, then we have clearly done something wrong. The 
-Yellow documentation gives you more information about how to create small 
-web pages, blogs and wikis.
+documentation first, then we have done something wrong. The documentation 
+gives you more information about how to create small web pages, blogs and 
+wikis.
 ```
 
 Now let's add an image with the [image plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image):
@@ -42,9 +42,9 @@ Title: Welcome to the Yellow demo
 [image yellow.jpg]
 
 Start by editing this website. Just give it a try. If you have to read the 
-whole documentation first, then we have clearly done something wrong. The 
-Yellow documentation gives you more information about how to create small 
-web pages, blogs and wikis.
+documentation first, then we have done something wrong. The documentation 
+gives you more information about how to create small web pages, blogs and 
+wikis.
 ```
 
 Let's show a different title in the navigation:
@@ -57,9 +57,9 @@ TitleNavigation: Demo
 [image yellow.jpg]
 
 Start by editing this website. Just give it a try. If you have to read the 
-whole documentation first, then we have clearly done something wrong. The 
-Yellow documentation gives you more information about how to create small 
-web pages, blogs and wikis.
+documentation first, then we have done something wrong. The documentation 
+gives you more information about how to create small web pages, blogs and 
+wikis.
 ```
 
 You can add more [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) at the top of a page. Here are typical settings:
