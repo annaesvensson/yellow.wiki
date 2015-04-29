@@ -74,7 +74,7 @@ Check out the result in the [Yellow demo](http://demo.datenstrom.se/).
 
 ## Website features
 * **Multiple themes**: You can can create pages with different designs
-* **Multiple templates**: You can create small web pages, blogs and wikis
+* **Multiple plugins**: You can create small web pages, blogs and wikis
 * **Markdown**: You can write pages in your favorite text editor
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
 * **Mobile friendly**: Your website works with mobile devices and desktop computers
@@ -82,9 +82,9 @@ Check out the result in the [Yellow demo](http://demo.datenstrom.se/).
 * **No database**: Everything is just files and folders.
 
 ## Advanced
-* [How to add a contact page to your website](https://github.com/datenstrom/yellow-extensions/tree/master/templates/contact)
-* [How to add a sitemap to your websites](https://github.com/datenstrom/yellow-extensions/tree/master/templates/sitemap)
-* [How to add a search to your website](https://github.com/datenstrom/yellow-extensions/tree/master/templates/search)
+* [How to add a contact page to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
+* [How to add a sitemap to your websites](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
+* [How to add a search to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)
 * [How to add a sub navigation to your website](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/navigationsub)
 * [How to add icons to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/fontawesome)
 * [How to use multiple languages on your website](https://github.com/datenstrom/yellow/wiki/Language-configuration)

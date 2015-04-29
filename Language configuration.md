@@ -52,7 +52,7 @@ After setting up the content, have a look at your website. You might want to sho
 * **Multiple languages**: You can can create pages in different languages
 * **Language prefix**: You can create URLs with a language prefix
 * **Landing page**: You can detect a visitor's language
-* **Admin friendly**: Your templates and snippets work unchanged
+* **Admin friendly**: Your snippets and templates work unchanged
 * **SEO friendly**: Your website is search engine friendly and uses clean-URLs
 * **No database**: Everything is just files and folders.
 

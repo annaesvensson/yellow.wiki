@@ -90,10 +90,10 @@ Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 
 ## Advanced features
 * [How to add comments to your articles](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/disqus)
-* [How to add a feed to your articles](https://github.com/datenstrom/yellow-extensions/tree/master/templates/feed)
-* [How to add a sitemap to your articles](https://github.com/datenstrom/yellow-extensions/tree/master/templates/sitemap)
-* [How to add a search to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/templates/search)
-* [How to add a contact page to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/templates/contact)
+* [How to add a feed to your articles](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/feed)
+* [How to add a sitemap to your articles](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
+* [How to add a search to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)
+* [How to add a contact page to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
 * [How to add syntax highlighting for source code](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/syntaxhighlight)
 * [How to add an archive to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/blogarchive)
 * [How to add a tag cloud to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/blogtagcloud)

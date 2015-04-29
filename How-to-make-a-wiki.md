@@ -102,9 +102,9 @@ Check out the result in the [demo wiki](http://demo.datenstrom.se/wiki/).
 * **No database**: Everything is just files and folders.
 
 ## Advanced features
-* [How to add a search to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/templates/search)
-* [How to add a sitemap to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/templates/sitemap)
-* [How to add a contact page to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/templates/contact)
+* [How to add a search to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)
+* [How to add a sitemap to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
+* [How to add a contact page to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
 * [How to add a table of contents to wiki pages](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/toc)
 * [How to add syntax highlighting for source code](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/syntaxhighlight)
 * [How to add breadcrumbs to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/breadcrumbs)

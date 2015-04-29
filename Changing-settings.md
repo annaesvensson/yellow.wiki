@@ -14,7 +14,6 @@ The main configuration file is `system/config/config.ini`. Here's an example:
     author = Anna Svensson
     language = en
     theme = default
-    template = default
 
 You can define the default settings of your website here. For a new installation you should set `sitename`, `author` and `language`. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download. 
 
@@ -24,6 +23,6 @@ When something goes wrong your website will show an error page with a [status co
 
 Extensions
 ----------
-The installation of Yellow doesn't come with a lot of features. You get the most important things to build your website and can add more features yourself. For example a blog, a wiki or a search. There are [templates](https://github.com/datenstrom/yellow-extensions/tree/master/templates) you can download.
+The installation of Yellow doesn't come with a lot of features. You get the most important things to build your website and can add more features yourself. For example a blog, a wiki or a search. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins) you can download.
 
 [Next: Tutorials →](Home)
