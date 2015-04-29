@@ -83,7 +83,7 @@ Check out the result in the [Yellow demo](http://demo.datenstrom.se/).
 
 ## Advanced
 * [How to add a contact page to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
-* [How to add a sitemap to your websites](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
+* [How to add a sitemap to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
 * [How to add a search to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)
 * [How to add a sub navigation to your website](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/navigationsub)
 * [How to add icons to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/fontawesome)
