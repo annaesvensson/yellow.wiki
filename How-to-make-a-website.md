@@ -33,7 +33,7 @@ Yellow documentation gives you more information about how to create small
 web pages, blogs and wikis.
 ```
 
-Now let's add an image (with the [image plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image)):
+Now let's add an image with the [image plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image):
 
 ```
 ---
