@@ -10,13 +10,13 @@ The main configuration for your blog is file `system/config/config.ini`. You can
 
 The visual design of your blog is defined with themes. You can change the default theme or select one of the [Yellow themes](http://demo.datenstrom.se/themes/).
  
-## Writing blog articles
+## Writing blog pages
 
-Have a look inside your `content` folder, there's the blog folder with all your blog articles. Open the file `2013-04-07-blog-article.txt`. You'll see settings and text of the page. You can change `Title` and other [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) at the top of a page. Here's an example:
+Have a look inside your `content` folder, there's the blog folder with all your blog pages. Open the file `2013-04-07-blog-example.txt`. You'll see settings and text of the page. You can change `Title` and other [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) at the top of a page. Here's an example:
 
 ```
 ---
-Title: Blog article
+Title: Blog example
 Published: 2013-04-07
 Author: Yellow
 Tag: Example
@@ -26,7 +26,7 @@ tempor incididunt ut labore et dolore magna pizza. Ut enim ad minim veniam,
 quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo. 
 ```
 
-To create a new blog article, add a new file to the blog folder. Set `Published` and more settings at the top of an article. Dates should be written in the format [YYYY-MM-DD](Yellow-API#dates). The publishing date will be used to sort blog articles. You can also use `Tag` to group similar articles together. Here's another example:
+To create a new blog page, add a new file to the blog folder. Set `Published` and more settings at the top of a page. Dates should be written in the format [YYYY-MM-DD](Yellow-API#dates). The publishing date will be used to sort blog pages. You can also use `Tag` to group similar pages together. Here's another example:
 
 ```
 ---
@@ -58,7 +58,7 @@ Do you fika?
 [youtube aS52d3hcHfs]
 ```
 
-Let's show the video only when a visitor clicks on the blog article. We add `[--more--]` where we want the break:
+Let's show the video only when a visitor clicks on the blog page. We add `[--more--]` where we want the break:
 
 ```
 ---
@@ -78,20 +78,20 @@ Do you fika? [--more--]
 Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 
 ## Blog features
-* **Latest articles**: The blog start page shows articles sorted by `Published` date
-* **Sorting by tag**: You can show similar articles filtered by `Tag`
-* **Sorting by author**: You can show all articles for an `Author`
-* **Sorting by date**: You can show articles for a specific month or year
+* **Latest pages**: The blog start page shows pages sorted by `Published` date
+* **Sorting by tag**: You can show similar pages filtered by `Tag`
+* **Sorting by author**: You can show all pages for an `Author`
+* **Sorting by date**: You can show pages for a specific month or year
 * **Pagination**: Your blog does automatically create multiple pages for long pages
-* **Online edit**: Update any article in a web browser, go to `http://website/edit/`
+* **Online edit**: Update any page in a web browser, go to `http://website/edit/`
 * **Mobile friendly**: Your blog works with mobile devices and desktop computers
 * **SEO friendly**: Your blog is search engine friendly and uses clean-URLs
 * **No database**: Everything is just files and folders.
 
 ## Advanced features
-* [How to add comments to your articles](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/disqus)
-* [How to add a feed to your articles](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/feed)
-* [How to add a sitemap to your articles](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
+* [How to add comments to your pages](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/disqus)
+* [How to add a feed to your pages](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/feed)
+* [How to add a sitemap to your pages](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
 * [How to add a search to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)
 * [How to add a contact page to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
 * [How to add syntax highlighting for source code](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/syntaxhighlight)
