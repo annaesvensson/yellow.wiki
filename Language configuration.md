@@ -56,4 +56,4 @@ After setting up the content, have a look at your website. You might want to sho
 * **SEO friendly**: Your website is search engine friendly and uses clean-URLs
 * **No database**: Everything is just files and folders.
 
-[Next: Nginx configuration →](Nginx-configuration)
+[Next: Security configuration →](Security-configuration)

@@ -25,4 +25,4 @@ This will build a complete, static website in folder `/var/www/website`. A stati
 * **No CMS needed**: You can run a website without installing Yellow
 * **No database**: Everything is just files and folders.
 
-[Next: Developers →](Home)
+[Next: Web server configuration →](Web-server-configuration)

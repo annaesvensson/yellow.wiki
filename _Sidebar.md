@@ -20,9 +20,9 @@
 #### Configurations
 
 * [Language configuration](Language-configuration)
-* [Nginx configuration](Nginx-configuration)
 * [Security configuration](Security-configuration)
 * [Static configuration](Static-configuration)
+* [Web server configuration](Web-server-configuration)
 
 #### Developers
 
