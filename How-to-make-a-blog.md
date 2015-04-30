@@ -8,7 +8,7 @@ Your blog is available as `http://website/blog/` or `http://website/`, depending
 
 The main configuration for your blog is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
 
-The visual design of your website is defined with themes. You can change the default theme or create your own. There are [themes](http://demo.datenstrom.se/themes/) you can download.
+The visual design of your blog is defined with themes. You can change the default theme or create your own. There are [themes](http://demo.datenstrom.se/themes/) you can download.
  
 ## Writing blog pages
 
