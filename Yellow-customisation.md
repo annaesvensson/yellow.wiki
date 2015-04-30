@@ -63,7 +63,7 @@ Now it's a dynamic HTML page. Let's show a navigation with [$yellow->pages](Yell
 </html>
 ```
 
-The template is getting bigger. Let's break it up into smaller blocks with snippets:
+The template is getting bigger. Let's break it up into [snippets](https://github.com/datenstrom/yellow/tree/master/system/themes/snippets):
 
 ```
 <?php $yellow->snippet("header") ?>
