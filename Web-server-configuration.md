@@ -1,4 +1,30 @@
-Here's a working configuration for [Nginx](http://nginx.org/) web server.
+## Apache
+
+Here's the default configuration for the [Apache](http://httpd.apache.org) web server.
+
+```
+<IfModule mod_rewrite.c>
+RewriteEngine on
+
+# Yellow dynamic pages
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ yellow.php [L]
+DirectoryIndex index.html yellow.php
+RewriteRule ^(cache|content|system)/ error [L]
+
+# Yellow static pages
+
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^[^\.]+$ - [T=text/html,L]
+ErrorDocument 404 /error.html
+</IfModule>
+```
+
+## Nginx
+
+Here's a working configuration for the [Nginx](http://nginx.org/) web server.
 
 ```nginx
 server {
@@ -38,9 +64,9 @@ server {
 }
 ```
 
-## Nginx features
-* **High performance**: Faster than Apache, especially under high load
-* **Low memory usage**: Small memory consumption, ideal for static files 
-* **Popular**: One of the most used web servers according to [Netcraft](http://news.netcraft.com/archives/category/web-server-survey/)
+## Web server features
+* **High performance**: Fast response time, especially under high load
+* **Low memory usage**: Small memory consumption, especially for static files 
+* **Admin friendly**: Supports popular web servers according to [Netcraft](http://news.netcraft.com/archives/category/web-server-survey/)
 
 [Next: Developers →](Home)
