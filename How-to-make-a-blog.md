@@ -81,8 +81,6 @@ Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 * **Latest pages**: The blog shows pages sorted by `Published` date
 * **Sorting by author**: You can show all pages for an `Author`
 * **Sorting by tag**: You can show similar pages filtered by `Tag`
-* **Sorting by date**: You can show pages for a specific month or year
-* **Pagination**: Your blog does automatically create multiple pages for long pages
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
 * **Mobile friendly**: Your blog works with mobile devices and desktop computers
 * **SEO friendly**: Your blog is search engine friendly and uses clean-URLs
@@ -94,8 +92,6 @@ Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 * [How to add a sitemap to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
 * [How to add a search to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)
 * [How to add a contact page to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
-* [How to add syntax highlighting for source code](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/syntaxhighlight)
-* [How to add an archive to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/blogarchive)
 * [How to add a tag cloud to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/blogtagcloud)
 * [How to make a draft page](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/draft)
 
