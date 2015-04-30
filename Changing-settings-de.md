@@ -15,7 +15,7 @@ Die zentrale Konfigurationsdatei ist `system/config/config.ini`. Hier ist ein Be
     sitename = Anna Svensson Design
     author = Anna Svensson
     language = de
-    theme = default
+    theme = flatsite
 
 Dort kann man Standardeinstellungen festlegen. Bei einer neuen Installation sollte man `sitename`, `author` und `language` anpassen. Es gibt [Sprachen](https://github.com/datenstrom/yellow-extensions/tree/master/languages) zum Herunterladen.
 
