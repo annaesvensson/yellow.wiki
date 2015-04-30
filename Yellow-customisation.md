@@ -6,7 +6,7 @@ The visual design of pages is defined with themes. There's a default theme for a
 
 Snippets
 --------
-Snippets are the building blocks of your website. There are many snippets and most of the customisation happens here. For example the navigation snippet uses the file `system/themes/snippets/navigation.php`. There are [snippets](https://github.com/datenstrom/yellow/tree/master/system/snippets) you can download.
+Snippets are the building blocks of your website. There are many snippets and most of the customisation happens here. For example the navigation snippet uses the file `system/themes/snippets/navigation.php`. There are [snippets](https://github.com/datenstrom/yellow-extensions/tree/master/snippets) you can download.
 
 Templates 
 ---------
