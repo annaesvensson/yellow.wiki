@@ -1,10 +1,10 @@
-Here's how to set up different web servers.
+Here's how to set up different [web servers](http://news.netcraft.com/archives/category/web-server-survey/).
 
 ## Apache
 
 The default configuration for the [Apache](http://httpd.apache.org) web server.
 
-```
+```apache
 <IfModule mod_rewrite.c>
 RewriteEngine on
 
@@ -65,10 +65,5 @@ server {
     }
 }
 ```
-
-## Web server features
-* **High performance**: Fast response time, especially under high load
-* **Low memory usage**: Small memory consumption, especially for static files 
-* **Admin friendly**: Supports popular web servers according to [Netcraft](http://news.netcraft.com/archives/category/web-server-survey/)
 
 [Next: Developers →](Home)
