@@ -26,4 +26,4 @@ Check out an [example configuration](https://github.com/datenstrom/yellow-demo/b
 * **Home pages**: You can set an individual home page for each user
 * **No database**: Everything is just files and folders.
 
-[Next: How to use Dropbox →](How-to-use-Dropbox)
+[Next: Configurations →](Home)

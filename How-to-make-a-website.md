@@ -89,6 +89,5 @@ Check out the result in the [Yellow demo](http://demo.datenstrom.se/).
 * [How to add icons to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/fontawesome)
 * [How to use multiple languages on your website](https://github.com/datenstrom/yellow/wiki/Language-configuration)
 * [How to restrict which users can edit your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/userpermissions)
-* [How to use Dropbox to sync your website](https://github.com/datenstrom/yellow/wiki/How-to-use-Dropbox)
 
 [Next: How to make a blog →](How-to-make-a-blog)
