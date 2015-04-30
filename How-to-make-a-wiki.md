@@ -92,7 +92,7 @@ Check out the result in the [demo wiki](http://demo.datenstrom.se/wiki/).
 
 ## Wiki features
 * **Recent changes**: You can show pages sorted by last modified date
-* **Sorting by tag or title**: You can show similar pages filtered by `Tag` or `Title`
+* **Tags and titles**: You can show similar pages filtered by `Tag` or `Title`
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
 * **Mobile friendly**: Your wiki works with mobile devices and desktop computers
 * **SEO friendly**: Your wiki is search engine friendly and uses clean-URLs
