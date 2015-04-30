@@ -79,7 +79,7 @@ Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 
 ## Blog features
 * **Latest pages**: The blog shows pages sorted by `Published` date
-* **Sorting by author or tag**: You can show all pages for an `Author` or `Tag`
+* **Tags and authors**: You can show similar pages filtered by `Tag` or `Author`
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
 * **Mobile friendly**: Your blog works with mobile devices and desktop computers
 * **SEO friendly**: Your blog is search engine friendly and uses clean-URLs
