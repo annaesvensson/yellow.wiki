@@ -1,12 +1,16 @@
-Yellow supports custom templates and themes.
+Yellow supports custom themes.
 
 Themes
 ------
-The visual design of pages is defined with themes. There's a default theme for all pages of your website. A different theme can be defined in the settings of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Otherwise, the name of the current folder or the default theme is used. You can change the default theme or download one of the  [Yellow themes](http://demo.datenstrom.se/themes/).
+The visual design of pages is defined with themes. There's a default theme for all pages of your website. A different theme can be defined in the settings of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Otherwise, the name of the current folder or the default theme is used. You can change the default theme or create your own. There are [themes](http://demo.datenstrom.se/themes/) you can download. 
+
+Snippets
+--------
+Snippets are the building blocks of your website. There are many snippets and most of the customisation happens here. For example the navigation snippet uses the file `system/themes/navigation.php`. There are [snippets](https://github.com/datenstrom/yellow/tree/master/system/snippets) you can download.
 
 Templates 
 ---------
-The functionality of pages is defined with templates. There's a default template for all pages of your website. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/themes/templates/blog.html`. Otherwise, the name of the current folder or the default template is used.
+There's a default template for all pages of your website. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/themes/templates/blog.html`. Otherwise, the name of the current folder or the default template is used.
 
 Example
 -------
@@ -59,7 +63,7 @@ Now it's a dynamic HTML page. Let's show a navigation with [$yellow->pages](Yell
 </html>
 ```
 
-The template is getting bigger. Let's break it up into smaller blocks called [snippets](https://github.com/datenstrom/yellow/tree/master/system/snippets):
+The template is getting bigger. Let's break it up into smaller blocks with snippets:
 
 ```
 <?php $yellow->snippet("header") ?>
