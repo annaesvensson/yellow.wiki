@@ -5,7 +5,7 @@
 
 #### Documentation
 
-* [Welcome to Yellow](Welcome-to-Yellow)
+* [Welcome](Welcome)
 * [Adding content](Adding-content)
 * [Adding media](Adding-media)
 * [Changing settings](Changing-settings)
