@@ -1,6 +1,8 @@
+Here's how to set up different web servers.
+
 ## Apache
 
-Here's the default configuration for the [Apache](http://httpd.apache.org) web server.
+The default configuration for the [Apache](http://httpd.apache.org) web server.
 
 ```
 <IfModule mod_rewrite.c>
@@ -24,7 +26,7 @@ ErrorDocument 404 /error.html
 
 ## Nginx
 
-Here's a working configuration for the [Nginx](http://nginx.org/) web server.
+A working configuration for the [Nginx](http://nginx.org/) web server.
 
 ```nginx
 server {
