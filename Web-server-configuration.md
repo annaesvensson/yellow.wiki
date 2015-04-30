@@ -36,7 +36,7 @@ server {
     charset utf-8;
     index index.html yellow.php;
 
-    error_page 404 /error404.html;
+    error_page 404 /error.html;
 
     location /cache {
         rewrite ^(.*)$ /error break;
