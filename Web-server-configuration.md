@@ -67,7 +67,7 @@ server {
 ```
 
 ## Web server features
-* **Dynamic pages**: Web pages can be created when needed
+* **Dynamic pages**: Web pages are created when needed
 * **Static pages**: Web pages can be served without CMS
 * **No database**: Everything is just files and folders.
 
