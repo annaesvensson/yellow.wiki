@@ -44,7 +44,7 @@ The screenshot shows the folders `1-en`, `2-de` and `3-fr`.  It gives you the fo
 
 ![Screenshot](images/multi-language-default.png)
 
-The screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives you the following URLs  `http://website/en/` `http://website/de/` `http://website/fr/`, plus a landing page that detects the visitor's language. 
+The screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives you the following URLs  `http://website/en/` `http://website/de/` `http://website/fr/`, plus a landing page `http://website/` that detects the visitor's language. 
 
 After setting up the content, have a look at your website. You might want to show available languages with the [multilanguage snippet](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/multilanguage). There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download. 
 
