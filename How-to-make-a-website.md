@@ -73,8 +73,8 @@ You can add more [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API
 Check out the result in the [Yellow demo](http://demo.datenstrom.se/).
 
 ## Website features
-* **Multiple themes**: You can can create pages with different designs
 * **Multiple plugins**: You can create small web pages, blogs and wikis
+* **Multiple themes**: You can can create pages with different designs
 * **Markdown**: You can write pages in your favorite text editor
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
 * **Mobile friendly**: Your website works with mobile devices and desktop computers
