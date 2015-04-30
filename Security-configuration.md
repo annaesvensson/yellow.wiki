@@ -18,7 +18,7 @@ You can test the safe mode on the [demo server](http://demo.datenstrom.se/).
 
 ## Security features
 * **HTTPS only**: You can enable secure connection on your web server
-* **HTML filter**: You can disable HTML code and JavaScript in content files
+* **HTML filter**: You can disable HTML and JavaScript in content files
 * **Link filter**: You can restrict links to http/https/ftp/mailto protocol
 * **Secure login**: Passwords are stored with bcrypt per default 
 * **No default login**: For your own security there's no default user
