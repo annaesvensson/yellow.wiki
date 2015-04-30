@@ -92,10 +92,7 @@ Check out the result in the [demo wiki](http://demo.datenstrom.se/wiki/).
 
 ## Wiki features
 * **Recent changes**: You can show pages sorted by last modified date
-* **Sorting by tag**: You can show similar pages filtered by `Tag`
-* **Sorting by title**: You can show pages that start with specific letters
-* **Sorting by date**: You can show pages modified at a specific month or year
-* **Pagination**: Your wiki does automatically create multiple pages for long pages
+* **Sorting by tag or title**: You can show similar pages filtered by `Tag` or `Title`
 * **Online edit**: Update any page in a web browser, go to `http://website/edit/`
 * **Mobile friendly**: Your wiki works with mobile devices and desktop computers
 * **SEO friendly**: Your wiki is search engine friendly and uses clean-URLs
@@ -106,9 +103,7 @@ Check out the result in the [demo wiki](http://demo.datenstrom.se/wiki/).
 * [How to add a sitemap to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
 * [How to add a contact page to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
 * [How to add a table of contents to wiki pages](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/toc)
-* [How to add syntax highlighting for source code](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/syntaxhighlight)
-* [How to add breadcrumbs to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/breadcrumbs)
+* [How to add breadcrumbs to your wiki pages](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/breadcrumbs)
 * [How to restrict which users can edit your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/userpermissions)
-* [How to enable safe mode on your wiki](https://github.com/datenstrom/yellow/wiki/Security-configuration)
 
 [Next: How to add a user account →](How-to-add-a-user-account)
