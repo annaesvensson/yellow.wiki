@@ -1,4 +1,8 @@
-Yellow supports custom themes.
+Yellow can be extended.
+
+Plugins
+-------
+Plugins add more features to your website. You get the most important things to build your website and can add more features yourself. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/) you can download. 
 
 Themes
 ------
