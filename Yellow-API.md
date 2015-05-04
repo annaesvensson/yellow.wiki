@@ -54,7 +54,7 @@ Return absolute page location
 **$yellow->page->getUrl()**  
 Return page URL with server scheme and server name
 
-**$yellow->page->getExtra()**  
+**$yellow->page->getExtra($name = "")**  
 Return page extra HTML data
 
 **$yellow->page->getHeader($key)**  
