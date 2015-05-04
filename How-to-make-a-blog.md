@@ -86,7 +86,7 @@ Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 * **No database**: Everything is just files and folders.
 
 ## Advanced features
-* [How to add comments to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/disqus)
+* [How to add comments to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/disqus)
 * [How to add a feed to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/feed)
 * [How to add a search to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)
 * [How to add a contact page to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
