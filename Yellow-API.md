@@ -173,7 +173,6 @@ Return [page collection](#yellow-page-collection) with multiple languages
 **$yellow->pages->clean()**  
 Return [page collection](#yellow-page-collection) thats is empty
 
-
 Yellow files
 ------------
 The following gives access to files from file system:
@@ -274,7 +273,7 @@ The following page settings are available:
 `pageError` = description of page error  
 `pageFile` = file name of page  
 
-For media files the following settings are available:
+The following settings are available for media files:
 
 `type` = file extension  
 `modified` = file modification date, [YYYY-MM-DD](#dates) format  
