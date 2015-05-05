@@ -272,6 +272,13 @@ The following page settings are available:
 `pageRead` = URL for reading page  
 `pageEdit` = URL for editing page  
 `pageError` = description of page error  
+`pageFile` = file name of page  
+
+For media files the following settings are available:
+
+`type` = file extension  
+`modified` = file modification date, [YYYY-MM-DD](#dates) format  
+`pageFile` = file name of related page  
 
 Dates
 -----
