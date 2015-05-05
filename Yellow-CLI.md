@@ -13,10 +13,10 @@ Syntax: yellow.php build [DIRECTORY LOCATION]
 Show available commands
 
 **php yellow.php build [DIRECTORY LOCATION]**  
-Build static pages
+Build [static pages](Static-configuration)
 
 **php yellow.php clean [DIRECTORY LOCATION]**  
-Clean static pages
+Clean [static pages](Static-configuration)
 
 **php yellow.php stats [DAYS FILENAME]**  
 Create statistics with the [stats plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/stats)
