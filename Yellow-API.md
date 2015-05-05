@@ -248,7 +248,7 @@ Check if text string exists
 
 Meta data
 ---------
-The following page settings are available:
+The following settings are available:
 
 `title` = page title  
 `titleContent` = page title shown in content  
