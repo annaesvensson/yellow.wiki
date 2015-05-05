@@ -158,7 +158,7 @@ The following gives access to pages from file system:
 **$yellow->pages->find($location, $absoluteLocation = false)**  
 Return [page](#yellow-page) from file system, NULL if not found
 
-**$yellow->pages->index($showInvisible = false, $showMultiLanguage = false, $levelMax = 0)**  
+**$yellow->pages->index($showInvisible = false, $multiLanguage = false, $levelMax = 0)**  
 Return [page collection](#yellow-page-collection) with all pages
 
 **$yellow->pages->top($showInvisible = false)**  
@@ -180,7 +180,7 @@ The following gives access to files from file system:
 **$yellow->files->find($location, $absoluteLocation = false)**  
 Return [page](#yellow-page) with media file information, NULL if not found
 
-**$yellow->files->index($showInvisible = false, $showMultiPass = false, $levelMax = 0)**  
+**$yellow->files->index($showInvisible = false, $multiPass = false, $levelMax = 0)**  
 Return [page collection](#yellow-page-collection) with all media files
 
 **$yellow->files->clean()**  
