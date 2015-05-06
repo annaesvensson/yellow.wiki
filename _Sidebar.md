@@ -2,6 +2,7 @@
 
 * [Deutsch](https://github.com/datenstrom/yellow/wiki/Home-de)
 * [English](https://github.com/datenstrom/yellow/wiki)
+* [Français](https://github.com/datenstrom/yellow/wiki/Home-fr)
 
 #### Documentation
 
