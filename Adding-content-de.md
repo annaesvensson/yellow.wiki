@@ -4,9 +4,7 @@ Alle Inhalte befinden sich im **Content-Verzeichnis**. Hier aktualisierst du dei
 
 ![Screenshot](images/content-screenshot.png)
 
-Die Installation von Yellow kommt mit zwei Seiten. Es ist nur ein Beispiel um loszulegen, verändere es so wie du willst. Alle `content`-Verzeichnisse stehen auf deiner Webseite zur Verfügung. In jedem Verzeichnis gibt es eine Datei mit Namen `page.txt` oder dem Namen des Verzeichnisses. Man kann auch weitere Textdateien hinzufügen.
-
-Im Prinzip ist das was du im Dateimanager siehst die Webseite die du bekommst.
+Die Installation von Yellow kommt mit zwei Seiten. Es ist nur ein Beispiel um loszulegen, verändere es so wie du willst. Alle `content`-Verzeichnisse stehen auf deiner Webseite zur Verfügung. In jedem Verzeichnis gibt es eine Datei mit Namen `page.txt` oder dem Namen des Verzeichnisses. Man kann auch weitere Textdateien hinzufügen. Im Prinzip ist das was du im Dateimanager siehst die Webseite die du bekommst.
 
 Dateien und Verzeichnisse
 -------------------------
