@@ -6,13 +6,13 @@ Plugins add more features to your website. You get the most important things to 
 
 Themes
 ------
-The visual design of your website is defined with themes. There's a default theme for all pages of your website. A different theme can be defined in the settings of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Otherwise, Yellow checks if there's a theme with the name of the current folder.
+The visual design of your website is defined with themes. You can change themes to look the way you want or create your own. There's a default theme for all pages. A different theme can be defined in the settings of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Otherwise, Yellow checks if there's a theme with the name of the current folder.
 
 Start with a theme that you like. There are [themes](http://demo.datenstrom.se/themes/) you can download.
 
 Templates and snippets
 ----------------------
-The functionality of your website is defined with templates. Templates are created with smaller blocks called snippets. There's a default template for all pages. A different template can be defined in the settings of a page, for example `Template: blog` uses the file `system/themes/templates/blog.html`. Otherwise, Yellow checks if there's a template with the name of the current folder. Here's an example:
+The functionality of your website is defined with templates. Templates are created with smaller blocks called snippets. There's a default template for all pages. A different template can be defined in the settings of a page, for example `Template: default` uses the file `system/themes/templates/default.html`. Otherwise, Yellow checks if there's a template with the name of the current folder. Here's an example:
 
     <?php $yellow->snippet("header") ?>
     <?php $yellow->snippet("sitename") ?>
