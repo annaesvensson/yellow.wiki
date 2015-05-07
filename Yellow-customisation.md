@@ -2,13 +2,13 @@ Yellow offers flexibility for designers.
 
 Plugins
 -------
-Plugins add more features to your website. You get the most important things to build your website and can add more features yourself. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/) you can download. 
+Plugins add more features to your website. Yellow comes with the most important things to build your website and you can add more features yourself. For example a blog, a wiki or a search. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/) you can download. 
 
 Themes
 ------
-The visual design of your website is defined with themes. You can change themes to look the way you want or create your own. There's a default theme for all pages. A different theme can be defined in the settings of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Otherwise, Yellow checks if there's a theme with the name of the current folder.
+The visual design of your website is defined with themes. You can change themes or get one that you like. There's a default theme for all pages. A different theme can be defined in the settings of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Otherwise, Yellow checks if there's a theme with the name of the current folder.
 
-Get a theme that you like. There are [themes](http://demo.datenstrom.se/themes/) you can download.
+Start with a theme that you like. There are [themes](http://demo.datenstrom.se/themes/) you can download.
 
 Templates and snippets
 ----------------------
