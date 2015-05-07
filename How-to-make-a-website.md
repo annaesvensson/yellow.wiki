@@ -7,7 +7,7 @@ Your website is immediately available. The installation of Yellow comes with two
 
 The main configuration for your website is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
 
-The visual design of your website is defined with themes. You can change themes or take one that you like. There are [themes](http://demo.datenstrom.se/themes/) you can download. 
+The visual design of your website is defined with themes. You can change themes or get one that you like. There are [themes](http://demo.datenstrom.se/themes/) you can download. 
 
 ## Writing web pages
 Have a look inside your `content` folder, here are all your web pages. Open the file `content/1-home/page.txt`. You'll see settings and text of the page. You can change `Title` and other [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) at the top of a page. Here's an example:
