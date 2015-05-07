@@ -8,7 +8,7 @@ Die Installation von Yellow kommt mit zwei Seiten. Es ist nur ein Beispiel um lo
 
 Dateien und Verzeichnisse
 -------------------------
-Die Navigation wird automatisch aus deinen `content`-Verzeichnissen erstellt. Es werden nur Verzeichnisse mit einem Präfix in der Navigation angezeigt. Verzeichnisse mit Präfix sind für sichtbare Seiten, Verzeichnisse ohne Präfix sind für unsichtbare Seiten. Der Unterschied ist dass unsichtbare Seiten nicht in Navigation, Suche und so weiter auftauchen. Alle Dateien und Verzeichnisse können einen Präfix zum Sortieren benutzen:
+Die Navigation wird automatisch aus deinen `content`-Verzeichnissen erstellt. Es werden nur Verzeichnisse mit einem Präfix in der Navigation angezeigt. Verzeichnisse mit Präfix sind für sichtbare Seiten, Verzeichnisse ohne Präfix sind für unsichtbare Seiten. Der Unterschied ist dass nur sichtbare Seiten in Navigation, Suche und so weiter auftauchen. Alle Dateien und Verzeichnisse können einen Präfix zum Sortieren benutzen:
 
 1. Verzeichnisse können einen numerischen Präfix haben, z.B. `1-home` `2-about`
 2. Dateien können einen Datumspräfix haben, z.B. `2013-04-07-blog-example.txt`
