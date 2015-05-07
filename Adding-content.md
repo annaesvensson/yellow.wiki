@@ -6,7 +6,7 @@ The installation of Yellow comes with two pages. They are just an example to get
 
 Files and folders
 -----------------
-The navigation is automatically created from your `content` folders. Only folders with a prefix are shown in the navigation. Folders with prefix are for visible pages, folders without prefix are for invisible pages. The difference is that only visible pages show up in navigation, search and so on. All files and folders can have a prefix for sorting:
+The navigation is automatically created from your `content` folders. Only folders with a prefix are shown in the navigation. Folders with prefix are for visible pages, folders without prefix are for invisible pages. The difference is that only the visible pages show up in navigation, search and so on. All files and folders can have a prefix for sorting:
 
 1. Folders can have a numerical prefix, e.g. `1-home` `2-about`
 2. Files can have a date prefix for sorting, e.g. `2013-04-07-blog-example.txt`
