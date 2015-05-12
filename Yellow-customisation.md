@@ -19,7 +19,7 @@ The functionality of your website is defined with templates. Templates are creat
     <?php $yellow->snippet("content-main") ?>
     <?php $yellow->snippet("footer") ?>
 
-Snippets are the building blocks of your website and most customisation happens here. For example the  file `system/themes/snippets/content-main.php` shows the content of a page:
+Snippets are the building blocks of your website and most customisation happens here. For example the  file `system/themes/snippets/content-main.php` shows the title and content of a page:
 
     <div class="content main">
     <h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
