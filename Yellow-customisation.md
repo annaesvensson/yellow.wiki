@@ -15,9 +15,8 @@ Templates and snippets
 The functionality of your website is defined with templates. Templates are created with smaller blocks called snippets. There's a default template for all pages. A different template can be defined in the settings of a page, for example `Template: default` uses the file `system/themes/templates/default.html`. Otherwise, Yellow checks if there's a template with the name of the current folder. Here's an example:
 
     <?php $yellow->snippet("header") ?>
-    <?php $yellow->snippet("sitename") ?>
-    <?php $yellow->snippet("navigation") ?>
-    <?php $yellow->snippet("content") ?>
+    <?php $yellow->snippet("content-sidebar") ?>
+    <?php $yellow->snippet("content-main") ?>
     <?php $yellow->snippet("footer") ?>
 
 Snippets are the building blocks of your website and most of the customisation happens here. For example the content snippet is file `system/themes/snippets/content.php`:
