@@ -2,7 +2,7 @@ Learn how to add a user account to Yellow.
 
 ## Adding user online
 
-You can create an user account online:
+You can create a user account online:
 
 1. Go to https://demo.datenstrom.se/tests/new-user
 2. Follow instructions to create user account.
