@@ -6,7 +6,7 @@ Plugins add more features to your website. Yellow comes with the most important 
 
 Themes
 ------
-The visual design of your website is defined with themes. There's a default theme for all pages. A different theme can be defined in the settings of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Otherwise, Yellow checks if there's a theme with the name of the current folder.
+The visual design of your website is defined with themes. There's a default theme for all pages. A different theme can be defined in the settings at the top of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Otherwise, Yellow checks if there's a theme with the name of the current folder.
 
 Start with a theme that you like. There are [themes](http://demo.datenstrom.se/themes/) you can download.
 
