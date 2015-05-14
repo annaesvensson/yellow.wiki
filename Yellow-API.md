@@ -318,7 +318,7 @@ Handle page content parsing
 **function onParsePage()**  
 Handle page parsing
 
-**function onExtra()**  
+**function onExtra($name)**  
 Handle page extra HTML data
 
 **function onUserPermission($location, $fileName, $users)**  
