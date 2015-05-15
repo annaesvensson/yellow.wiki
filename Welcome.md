@@ -6,7 +6,7 @@ Edit your website in a web browser. Click the edit link on a page. You can brows
 
 Only files and folders
 ----------------------
-Another way to edit your website is the file manager. Edit files on your computer. You don't need to learn a new software, just take what you already have. Experienced users can also use the command line to create web pages. Yellow is a flat-file CMS. 
+Edit files on your computer. You don't need to learn a new software, just take what you already have. You can change everything in the file manager. Experienced users can also use the command line to create web pages. Yellow is a flat-file CMS.
 
 Not much to learn
 -----------------

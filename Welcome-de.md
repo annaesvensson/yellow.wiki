@@ -8,7 +8,7 @@ Bearbeite deine Webseite im Webbrowser. Klicke auf den Edit-Link einer Seite. Du
 
 Nur Dateien und Verzeichnisse
 -----------------------------
-Eine andere Möglichkeit deine Webseite zu bearbeiten ist der Dateimanager. Bearbeite Dateien auf deinem Computer. Du musst keine neue Software erlernen, nimm einfach was du bereits hast. Erfahrene Benutzer können auch die Befehlszeile verwenden. Yellow ist ein Flat-File-CMS.
+Bearbeite Dateien auf deinem Computer. Du musst keine neue Software erlernen, nimm einfach was du bereits hast. Du kannst alles im Dateimanager verändern. Erfahrene Benutzer können auch die Befehlszeile verwenden um Webseiten zu erstellen. Yellow ist ein sogenanntes Flat-File-CMS.
 
 Nicht viel zu lernen
 --------------------
