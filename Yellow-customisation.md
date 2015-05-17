@@ -2,7 +2,7 @@ Yellow offers flexibility for designers.
 
 Plugins
 -------
-Plugins add more features to your website. Yellow comes with the most important things to build your website and you can add more features yourself. For example a blog, a wiki or a search. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/) you can download. 
+Plugins add more features to your website. Yellow comes with the most important things to build a website and you can add more features yourself. For example a blog, a wiki or a search. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/) you can download. 
 
 Themes
 ------
@@ -26,6 +26,6 @@ Snippets are the building blocks of your website and most customisation happens 
     <?php echo $yellow->page->getContent() ?>
     </div>
 
-You can create your own snippets. There are [snippets](https://github.com/datenstrom/yellow-extensions/tree/master/snippets) you can download.
+Create your own snippets. There are [snippets](https://github.com/datenstrom/yellow-extensions/tree/master/snippets) you can download.
 
 [Next: Yellow API →](Yellow-API)
