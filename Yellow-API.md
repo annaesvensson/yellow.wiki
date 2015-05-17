@@ -353,7 +353,7 @@ YellowLookup::findLocationFromFile /blog/blog-example <- content/2-blog/2013-04-
 YellowLookup::findLocationFromFile /blog/blog-example-2 <- content/2-blog/2013-04-22-blog-example-2.txt
 YellowLookup::findLocationFromFile /blog/blog-example-3 <- content/2-blog/2013-05-01-blog-example-3.txt
 YellowLookup::findLocationFromFile /blog/blog-example-4 <- content/2-blog/2013-05-02-blog-example-4.txt
-YellowLookup::findLocationFromFile /blog/enjoy-writing <- content/2-blog/2013-05-03-enjoy-writing.txt
+YellowLookup::findLocationFromFile /blog/blog-example-5 <- content/2-blog/2013-05-03-blog-example-5.txt
 YellowLookup::findLocationFromFile /blog/made-for-people <- content/2-blog/2013-05-30-made-for-people.txt
 YellowLookup::findLocationFromFile /blog/fika-is-good-for-you <- content/2-blog/2013-06-01-fika-is-good-for-you.txt
 ```
