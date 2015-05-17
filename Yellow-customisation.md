@@ -1,4 +1,4 @@
-Yellow can look any way you want.
+Yellow can look like you want.
 
 Plugins
 -------
