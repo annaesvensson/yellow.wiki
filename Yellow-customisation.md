@@ -1,4 +1,4 @@
-Yellow offers flexibility for designers.
+Yellow can look any way you want.
 
 Plugins
 -------
