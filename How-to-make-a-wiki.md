@@ -1,10 +1,10 @@
-Learn how to make a [wiki](https://en.wikipedia.org/wiki/Wiki) with Yellow and work together with multiple people.
+Learn how to make a [wiki](https://en.wikipedia.org/wiki/Wiki) and work together with multiple people.
 
 ## Install wiki
 
 Download and install the [Yellow wiki plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/wiki).
 
-Your wiki is available as `http://website/wiki/` or `http://website/`, depending on how you configure your `content` folder. If you want the wiki on your home page, rename the wiki folder to '1-wiki' and delete '1-home'. If there's no home folder then the first folder will be used as home page.
+Your wiki is available as `http://website/wiki/` or `http://website/`, depending on how you configure your `content` folder. If you want the wiki on your home page, rename the wiki folder to '1-wiki' and delete '1-home'.
 
 The main configuration for your wiki is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
 
@@ -19,6 +19,8 @@ Have a look inside your `content` folder, there's the wiki folder with all your 
 Title: Wiki page
 Tag: Example
 ---
+An example wiki page. 
+
 Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod 
 tempor incididunt ut labore et dolore magna pizza. Ut enim ad minim veniam, 
 quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo. 
@@ -29,63 +31,48 @@ To create a new wiki page, add a new file to the wiki folder. Set `Title` and mo
 ```
 ---
 Title: How to make good coffee
-Tag: Example
+Tag: Example, Coffee
 ---
-Coffee is a beverage made from the roasted beans of the coffee plant. It's
-also the greatest addiction of the modern world. It's pure awesome.
+Coffee is a beverage made from the roasted beans of the coffee plant.
 
-1. Start with fresh coffee. Coffee beans start losing quality immediately
+1. Start with fresh coffee. Coffee beans start losing quality immediately 
 after roasting and grinding. The best coffee is made from beans ground 
-right after roasting. Buy your favorite coffee. Grind the beans if possible.
-2. Brew a cup of coffee. Coffe is prepared with different methods and 
+right after roasting. 
+2. Brew a cup of coffee. Coffee is prepared with different methods and 
 additional flavorings such as milk and sugar. There are Espresso, Filter 
 coffee, French press, Moka pot, Turkish coffee and many more. Find out 
 what's your favorite.
 3. Enjoy.
 ```
 
-Now let's add an image with the [image plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image):
+The wiki shows a sidebar on pages. Open the file `sidebar.txt` to edit it:
 
 ```
 ---
-Title: How to make good coffee
-Tag: Example
+Title: Sidebar
+Status: hidden
 ---
-[image coffee.jpg]
-
-Coffee is a beverage made from the roasted beans of the coffee plant. It's
-also the greatest addiction of the modern world. It's pure awesome.
-
-1. Start with fresh coffee. Coffee beans start losing quality immediately
-after roasting and grinding. The best coffee is made from beans ground 
-right after roasting. Buy your favorite coffee. Grind the beans if possible.
-2. Brew a cup of coffee. Coffe is prepared with different methods and 
-additional flavorings such as milk and sugar. There are Espresso, Filter 
-coffee, French press, Moka pot, Turkish coffee and many more. Find out 
-what's your favorite.
-3. Enjoy.
+* [Recent changes](/wiki/special:changes/)  
+* [Example](/wiki/tag:example/)  
 ```
 
-Let's add an image description and move the image to the right side:
+Let's add more links to the sidebar:
 
 ```
 ---
-Title: How to make good coffee
-Tag: Example
+Title: Sidebar
+Status: hidden
 ---
-[image coffee.jpg "Cup of coffee" right]
+Tools
 
-Coffee is a beverage made from the roasted beans of the coffee plant. It's
-also the greatest addiction of the modern world. It's pure awesome.
+* [Recent changes](/wiki/special:changes/)  
+* [Example](/wiki/tag:example/)  
+* [Coffee](/wiki/tag:coffee/)
 
-1. Start with fresh coffee. Coffee beans start losing quality immediately
-after roasting and grinding. The best coffee is made from beans ground 
-right after roasting. Buy your favorite coffee. Grind the beans if possible.
-2. Brew a cup of coffee. Coffe is prepared with different methods and 
-additional flavorings such as milk and sugar. There are Espresso, Filter 
-coffee, French press, Moka pot, Turkish coffee and many more. Find out 
-what's your favorite.
-3. Enjoy.
+Links
+
+* [Twitter](https://twitter.com/datenstromse)
+* [Github](https://github.com/datenstrom)
 ```
 
 Check out the result in the [demo wiki](http://demo.datenstrom.se/wiki/).

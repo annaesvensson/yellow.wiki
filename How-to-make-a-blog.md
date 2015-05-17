@@ -1,10 +1,10 @@
-Learn how to make a [blog](https://en.wikipedia.org/wiki/Blog) with Yellow and write about the things you like.
+Learn how to make a [blog](https://en.wikipedia.org/wiki/Blog) and write about the things you like.
 
 ## Install blog
 
 Download and install the [Yellow blog plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/blog).
 
-Your blog is available as `http://website/blog/` or `http://website/`, depending on how you configure your `content` folder. If you want the blog on your home page, rename the blog folder to '1-blog' and delete '1-home'. If there's no home folder then the first folder will be used as home page.
+Your blog is available as `http://website/blog/` or `http://website/`, depending on how you configure your `content` folder. If you want the blog on your home page, rename the blog folder to '1-blog' and delete '1-home'.
 
 The main configuration for your blog is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
 
@@ -33,11 +33,12 @@ To create a new blog page, add a new file to the blog folder. Set `Published` an
 Title: Fika is good for you
 Published: 2013-06-01
 Author: Yellow
-Tag: Fika
+Tag: Example, Coffee
 ---
 Fika is a Swedish custom. It's a social coffee break where people 
-gather to have a cup of coffee or tea together. Fika is such an 
-important part of life in Sweden that it is both a verb and a noun. 
+gather to have a cup of coffee or tea together. You can have fika with 
+colleagues at work. You can invite your friends to fika.Fika is such 
+an important part of life in Sweden that it is both a verb and a noun. 
 Do you fika?
 ```
 
@@ -48,28 +49,30 @@ Now let's add a video with the [Youtube plugin](https://github.com/datenstrom/ye
 Title: Fika is good for you
 Published: 2013-06-01
 Author: Yellow
-Tag: Fika
+Tag: Example, Coffee
 ---
 Fika is a Swedish custom. It's a social coffee break where people 
-gather to have a cup of coffee or tea together. Fika is such an 
-important part of life in Sweden that it is both a verb and a noun. 
+gather to have a cup of coffee or tea together. You can have fika with 
+colleagues at work. You can invite your friends to fika.Fika is such 
+an important part of life in Sweden that it is both a verb and a noun. 
 Do you fika?
 
 [youtube aS52d3hcHfs]
 ```
 
-Let's show the video only when a visitor clicks on the blog page. We add `[--more--]` where we want the break:
+Let's show the video when a visitor clicks on the blog page. We add `[--more--]` where we want the break:
 
 ```
 ---
 Title: Fika is good for you
 Published: 2013-06-01
 Author: Yellow
-Tag: Fika
+Tag: Example, Coffee
 ---
 Fika is a Swedish custom. It's a social coffee break where people 
-gather to have a cup of coffee or tea together. Fika is such an 
-important part of life in Sweden that it is both a verb and a noun. 
+gather to have a cup of coffee or tea together. You can have fika with 
+colleagues at work. You can invite your friends to fika.Fika is such 
+an important part of life in Sweden that it is both a verb and a noun. 
 Do you fika? [--more--]
 
 [youtube aS52d3hcHfs]
