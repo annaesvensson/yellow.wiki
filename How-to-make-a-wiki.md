@@ -45,7 +45,7 @@ what's your favorite.
 3. Enjoy.
 ```
 
-The wiki shows a sidebar on pages. Open the file `sidebar.txt` to edit it:
+The wiki shows a sidebar on all pages. Open the file `sidebar.txt` to edit it:
 
 ```
 ---
