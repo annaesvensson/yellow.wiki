@@ -59,7 +59,6 @@ about how to create small web pages, blogs and wikis.
 You can add more [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) at the top of a page. Here are typical settings:
 
 `Title` = page title  
-`TitleContent` = page title shown in content  
 `TitleNavigation` = page title shown in navigation  
 `Theme` = page theme  
 `Template` = page template  
