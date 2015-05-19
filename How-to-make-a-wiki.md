@@ -90,7 +90,6 @@ Check out the result in the [demo wiki](http://demo.datenstrom.se/wiki/).
 * [How to add a sitemap to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
 * [How to add a contact page to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
 * [How to add a table of contents to wiki pages](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/toc)
-* [How to add breadcrumbs to your wiki pages](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/breadcrumbs)
 * [How to restrict which users can edit your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/userpermissions)
 
 [Next: How to add a user account →](How-to-add-a-user-account)
