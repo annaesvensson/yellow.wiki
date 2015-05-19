@@ -93,7 +93,6 @@ Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 * [How to add a feed to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/feed)
 * [How to add a search to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)
 * [How to add a contact page to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
-* [How to add a tag cloud to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/snippets/blogtagcloud)
 * [How to make a draft page](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/draft)
 
 [Next: How to make a wiki →](How-to-make-a-wiki)
