@@ -66,6 +66,17 @@ server {
 }
 ```
 
+## Lighttpd
+
+An example configuration for the [Lighttpd](http://www.lighttpd.net) web server.
+
+```php
+url.rewrite-once = (
+  "^/(cache|content|system)/(.*)" => "$0",
+  "^/(.*)$" => "/yellow.php"
+)
+```
+
 ## Web server features
 * **Dynamic pages**: Web pages are created when needed
 * **Static pages**: Web pages can be served without CMS
