@@ -2,7 +2,7 @@ Yellow is made by a team.
 
 ## Thank you for contributing
 
-Yellow is free and open source, made by the people who use Yellow. Development and improvements depend on people like you. Please consider contributing to Yellow, it makes the product more useful. Here's a list of contributors:
+Yellow is free and open source, made by the people who use Yellow.
 
 * [Сергей Ворон](https://github.com/vorons), translation
 * [Daniel Schmid](https://github.com/dcschmid), documentation
@@ -20,7 +20,7 @@ Yellow is free and open source, made by the people who use Yellow. Development a
 
 ## How to contribute
 
-We are looking for people to make Yellow better.
+We are looking for people to make Yellow better. Development and improvements depend on people like you. Please consider contributing to Yellow, it makes the product more useful for everyone. Here are some suggestions:
 
 * Make websites with Yellow and tell others about it
 * Translate Yellow into your native language, see available [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
