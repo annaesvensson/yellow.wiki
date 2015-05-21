@@ -22,7 +22,7 @@ Yellow is free and open source, made by the people who use Yellow.
 
 We are looking for people to make Yellow better, let's do this together.
 
-* First of all make websites with Yellow
+* Make a website with Yellow, check out the [Yellow demo](http://demo.datenstrom.se)
 * Translate Yellow into your native language, see available [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
 * Find something that's missing and suggest [more plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * Create a beautiful web design and add [more themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
