@@ -24,6 +24,24 @@ ErrorDocument 404 /error.html
 </IfModule>
 ```
 
+## Lighttpd
+
+An example configuration for the [Lighttpd](http://www.lighttpd.net) web server.
+
+```ini
+index-file.names = ("index.html", "yellow.php")
+$HTTP["url"] =~ "^/cache/" {
+    url.access-deny = ("")
+}
+$HTTP["url"] =~ "^/content/" {
+    url.access-deny = ("")
+}
+$HTTP["url"] =~ "^/system/" {
+    url.access-deny = ("")
+}
+url.rewrite-if-not-file = ("^/(.*)$" => "/yellow.php")
+```
+
 ## Nginx
 
 A working configuration for the [Nginx](http://nginx.org/) web server.
@@ -64,24 +82,6 @@ server {
         include fastcgi_params;
     }
 }
-```
-
-## Lighttpd
-
-An example configuration for the [Lighttpd](http://www.lighttpd.net) web server.
-
-```ini
-index-file.names = ("index.html", "yellow.php")
-$HTTP["url"] =~ "^/cache/" {
-    url.access-deny = ("")
-}
-$HTTP["url"] =~ "^/content/" {
-    url.access-deny = ("")
-}
-$HTTP["url"] =~ "^/system/" {
-    url.access-deny = ("")
-}
-url.rewrite-if-not-file = ("^/(.*)$" => "/yellow.php")
 ```
 
 ## Web server features
