@@ -70,11 +70,9 @@ server {
 
 An example configuration for the [Lighttpd](http://www.lighttpd.net) web server.
 
-```php
-url.rewrite-once = (
-  "^/(cache|content|system)/(.*)" => "$0",
-  "^/(.*)$" => "/yellow.php"
-)
+```ini
+index-file.names = ("yellow.php")
+url.rewrite-if-not-file = ("^/(.*)$" => "/yellow.php")
 ```
 
 ## Web server features
