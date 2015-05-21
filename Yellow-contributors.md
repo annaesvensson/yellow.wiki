@@ -20,12 +20,12 @@ Yellow is free and open source, made by the people who use Yellow.
 
 ## How to contribute
 
-We are looking for people who make Yellow better.
+You can help making Yellow better.
 
 * Make a website with [Yellow](http://datenstrom.se/yellow)
-* Translate Yellow into your native language, see available [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
-* Find something that's missing and suggest [more plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
+* Translate [more languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages), here's the [English language](https://raw.githubusercontent.com/datenstrom/yellow-extensions/master/languages/english/language-en.ini)
 * Create a beautiful web design and add [more themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
+* Find something that's missing and suggest [more plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * Let us know what you think, we love to get [feedback](https://github.com/datenstrom/yellow/issues)
 * Tell others about it, write a review or blog about Yellow
 
