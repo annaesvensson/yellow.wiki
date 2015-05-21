@@ -80,9 +80,8 @@ Check out the result in the [demo wiki](http://demo.datenstrom.se/wiki/).
 ## Wiki features
 * **Recent changes**: You can show pages sorted by last modified date
 * **Tags and titles**: You can show similar pages filtered by `Tag` or `Title`
-* **Online edit**: Update any page in a web browser, go to `http://website/edit/`
 * **Mobile friendly**: Your wiki works with mobile devices and desktop computers
-* **SEO friendly**: Your wiki is search engine friendly and uses clean-URLs
+* **Online edit**: Update your website in a web browser, click the edit link on a page
 * **No database**: Everything is just files and folders.
 
 ## Advanced features

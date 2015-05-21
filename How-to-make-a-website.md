@@ -68,12 +68,11 @@ Check out the result in the [Yellow demo](http://demo.datenstrom.se/).
 ## Website features
 * **Multiple plugins**: You can create small web pages, blogs and wikis
 * **Multiple themes**: You can can create pages with different designs
-* **Online edit**: Update any page in a web browser, go to `http://website/edit/`
 * **Mobile friendly**: Your website works with mobile devices and desktop computers
-* **SEO friendly**: Your website is search engine friendly and uses clean-URLs
+* **Online edit**: Update your website in a web browser, click the edit link on a page
 * **No database**: Everything is just files and folders.
 
-## Advanced
+## Advanced features
 * [How to add a contact page to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
 * [How to add a sitemap to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
 * [How to add a search to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)

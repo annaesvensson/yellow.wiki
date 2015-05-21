@@ -83,9 +83,8 @@ Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 ## Blog features
 * **Latest pages**: The blog shows pages sorted by `Published` date
 * **Tags and authors**: You can show similar pages filtered by `Tag` or `Author`
-* **Online edit**: Update any page in a web browser, go to `http://website/edit/`
 * **Mobile friendly**: Your blog works with mobile devices and desktop computers
-* **SEO friendly**: Your blog is search engine friendly and uses clean-URLs
+* **Online edit**: Update your blog in a web browser, click the edit link on a page
 * **No database**: Everything is just files and folders.
 
 ## Advanced features
