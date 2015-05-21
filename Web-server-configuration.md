@@ -71,7 +71,16 @@ server {
 An example configuration for the [Lighttpd](http://www.lighttpd.net) web server.
 
 ```ini
-index-file.names = ("yellow.php")
+index-file.names = ("index.html", "yellow.php")
+$HTTP["url"] =~ "^/cache/" {
+    url.access-deny = ("")
+}
+$HTTP["url"] =~ "^/content/" {
+    url.access-deny = ("")
+}
+$HTTP["url"] =~ "^/system/" {
+    url.access-deny = ("")
+}
 url.rewrite-if-not-file = ("^/(.*)$" => "/yellow.php")
 ```
 
