@@ -20,9 +20,9 @@ Yellow is free and open source, made by the people who use Yellow. Development a
 
 ## How to contribute
 
-We are looking for people to help make Yellow better. Let's do this together:
+We are looking for people to help make Yellow better.
 
-* Make websites with Yellow
+* Make websites with Yellow and tell others about it
 * Translate Yellow into your native language and add a new [language](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
 * Find something that's missing and suggest a new [plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * Create a beautiful web design and add a new [theme](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
