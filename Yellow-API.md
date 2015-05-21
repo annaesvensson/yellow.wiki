@@ -30,9 +30,6 @@ Return page [meta data](#meta-data) as [language specific date](#dates)
 **$yellow->page->getContent($rawFormat = false)**  
 Return page content, HTML encoded or raw format
 
-**$yellow->page->getContentBlock($text)**  
-Return page custom block, HTML encoded
-
 **$yellow->page->getParent()**  
 Return parent page relative to current page, NULL if none
 
