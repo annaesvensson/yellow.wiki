@@ -28,4 +28,8 @@ Snippets are the building blocks of your website and most customisation happens 
 
 Create your own snippets. Have a look at the existing [snippets](https://github.com/datenstrom/yellow/tree/master/system/themes/snippets).
 
+Navigation
+----------
+TODO... coming soon
+
 [Next: Yellow API →](Yellow-API)
