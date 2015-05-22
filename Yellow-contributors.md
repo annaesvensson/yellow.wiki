@@ -20,13 +20,14 @@ Yellow is free and open source, made by the people who use Yellow.
 
 ## How to contribute
 
-You can help making Yellow better.
+You can make Yellow better.
 
-* Make a website with [Yellow](http://datenstrom.se/yellow)
-* Translate [more languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages), here's the [English language](https://raw.githubusercontent.com/datenstrom/yellow-extensions/master/languages/english/language-en.ini)
+* Download [Yellow](http://datenstrom.se/yellow) and make a website
+* Translate the [English language](https://raw.githubusercontent.com/datenstrom/yellow-extensions/master/languages/english/language-en.ini) into [more languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
 * Create a beautiful web design and add [more themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
 * Find something that's missing and suggest [more plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * Let us know what you think, we love to get [feedback](https://github.com/datenstrom/yellow/issues)
-* Tell others about it, write a review or blog about Yellow
+* Tell others about Yellow, write or tweet about it
+* Send us a postcard
 
-Bugs, ideas, improvements? Get in touch via [GitHub](https://github.com/datenstrom/yellow/issues), [Twitter](https://twitter.com/datenstromse) or [Email](http://datenstrom.se/contact/). 
+Do you have questions? Get in touch via [GitHub](https://github.com/datenstrom/yellow/issues), [Twitter](https://twitter.com/datenstromse) or [Email](http://datenstrom.se/contact/). 
