@@ -260,6 +260,7 @@ The following settings are available:
 `language` = page language  
 `theme` = page theme  
 `template` = page template  
+`navigation` = page navigation snippet  
 `modified` = page modification date, [YYYY-MM-DD](#dates) format  
 `published` = page publication date, [YYYY-MM-DD](#dates) format  
 `tag` = page tag(s) for categorisation, comma separated  
