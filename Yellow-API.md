@@ -323,7 +323,7 @@ Handle page parsing
 Handle page extra HTML data
 
 **function onUserPermission($location, $fileName, $users)**  
-Handle permission to modify page
+Handle permission to change page
 
 **function onCommand($args)**  
 Handle command
