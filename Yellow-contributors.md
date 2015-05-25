@@ -27,7 +27,6 @@ You can make Yellow better.
 * Create a beautiful web design and add [more themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
 * Find something that's missing and suggest [more plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * Let us know what you think, we love to get your [feedback](https://github.com/datenstrom/yellow/issues)
-* Tell others about Yellow, write or tweet about it
-* Send us a postcard
+* Tell others about Yellow, write or [tweet about Yellow](https://twitter.com/datenstromse)
 
 Do you have questions? Get in touch via [GitHub](https://github.com/datenstrom/yellow/issues), [Twitter](https://twitter.com/datenstromse) or [Email](http://datenstrom.se/contact/). 
