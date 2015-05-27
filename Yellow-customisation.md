@@ -2,7 +2,7 @@ Yellow adjusts to you.
 
 Plugins
 -------
-Plugins add more features to your website. The installation of Yellow doesn't come with a lot of features. You get the most important things and can add more yourself. For example a blog, a wiki or a search. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/) you can download. 
+Plugins add more features to your website. The installation of Yellow doesn't come with a lot of features. You get the most important things and can add more. For example a blog, a wiki or a search. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/) you can download. 
 
 Themes
 ------
