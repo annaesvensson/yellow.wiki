@@ -19,6 +19,6 @@ When something goes wrong your website will show an error page with a [status co
 
 Extensions
 ----------
-The installation of Yellow doesn't come with a lot of features. You get the most important things to build your website and can add more yourself. For example a blog, a wiki or a search. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins) and [themes](http://demo.datenstrom.se/themes/) you can download.
+The installation of Yellow doesn't come with a lot of features. You get the most important things to build your website and can add more. For example a blog, a wiki or a search. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins) and [themes](http://demo.datenstrom.se/themes/) you can download.
 
 [Next: Tutorials →](Home)
