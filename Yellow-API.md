@@ -276,7 +276,7 @@ The following settings are available for media files:
 `type` = file extension  
 `modified` = file modification date, [YYYY-MM-DD](#dates) format  
 
-The following settings are read-only:
+The following settings are available for pages and media files:
 
 `pageRead` = URL for reading page  
 `pageEdit` = URL for editing page  
