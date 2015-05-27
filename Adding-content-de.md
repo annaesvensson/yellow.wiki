@@ -25,7 +25,7 @@ Lass uns einen Blick auf Textdateien werfen. Öffne die Datei `content/1-home/pa
     ---
     Deine Webseite funktioniert!
     
-    Du kannst jetzt [edit - diese Seite bearbeiten] oder einen Texteditor benutzen.
+    Du kannst [edit - diese Seite bearbeiten] oder einen Texteditor benutzen.
 
 Du kannst Seiten mit [Markdown](http://de.wikipedia.org/wiki/Markdown) und  [HTML](http://de.wikipedia.org/wiki/HTML) schreiben. Markdown ist eine praktische Art um Webseiten zu bearbeiten. Zum größten Teil schreibt man Text wie eine E-Mail und es wird zur Webseite. Hier ist ein Beispiel wie man Text formatiert:
 
