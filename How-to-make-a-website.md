@@ -18,7 +18,7 @@ Title: Home
 ---
 Your website works! 
 
-You can now edit this page or use your text editor. 
+You can now [edit this page] or use your text editor. 
 ```
 
 To create a new page, add a new file to the home folder. Set the `Title` at the top of a page. To add something to the navigation, create a new `content` folder with a numerical prefix. The prefix will be used to sort the navigation. You can create pages in any folder. Here's another example:
@@ -27,7 +27,7 @@ To create a new page, add a new file to the home folder. Set the `Title` at the 
 ---
 Title: Welcome to the Yellow demo
 ---
-You can edit this page. The documentation gives you more information 
+You can [edit this page]. The documentation gives you more information 
 about how to create small web pages, blogs and wikis.
 ```
 
@@ -39,7 +39,7 @@ Title: Welcome to the Yellow demo
 ---
 [image yellow.jpg]
 
-You can edit this page. The documentation gives you more information 
+You can [edit this page]. The documentation gives you more information 
 about how to create small web pages, blogs and wikis.
 ```
 
@@ -52,7 +52,7 @@ TitleNavigation: Demo
 ---
 [image yellow.jpg]
 
-You can edit this page. The documentation gives you more information 
+You can [edit this page]. The documentation gives you more information 
 about how to create small web pages, blogs and wikis.
 ```
 
