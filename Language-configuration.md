@@ -52,7 +52,7 @@ After setting up the content, have a look at your website. You might want to sho
 * **Multiple languages**: You can can create pages in different languages
 * **Multiple users**: You can have user accounts in different languages
 * **Landing page**: You can automatically detect a visitor's language
-* **SEO friendly**: Your website is search engine friendly and uses clean-URLs
+* **Search friendly**: Your website supports search engines and clean-URLs
 * **No database**: Everything is just files and folders.
 
 [Next: Security configuration →](Security-configuration)

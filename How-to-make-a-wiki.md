@@ -1,4 +1,4 @@
-Learn how to make a [wiki](https://en.wikipedia.org/wiki/Wiki) and work together with multiple people.
+Learn how to make a [wiki](https://en.wikipedia.org/wiki/Wiki) with Yellow.
 
 ## Install wiki
 
@@ -8,7 +8,7 @@ Your wiki is available as `http://website/wiki/` or `http://website/`, depending
 
 The main configuration for your wiki is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
 
-The visual design of your wiki is defined with themes. You can change themes or get one that you like.  There are [themes](http://demo.datenstrom.se/themes/) you can download.
+The visual design of your wiki is defined with themes. Start with a theme that you like or create your own. There are [themes](http://demo.datenstrom.se/themes/) you can download.
 
 ## Writing wiki pages
 
@@ -30,7 +30,7 @@ To create a new wiki page, add a new file to the wiki folder. Set `Title` and mo
 
 ```
 ---
-Title: How to make good coffee
+Title: How to make coffee
 Tag: Example, Coffee
 ---
 Coffee is a beverage made from the roasted beans of the coffee plant.
@@ -45,7 +45,9 @@ what's your favorite.
 3. Enjoy.
 ```
 
-The wiki shows a sidebar on all pages. Open the file `sidebar.txt` to edit it:
+## Creating a sidebar
+
+Your wiki comes with a sidebar. The sidebar is automatically shown on all wiki pages. Open the file `sidebar.txt` in your wiki folder. Here's an example sidebar:
 
 ```
 ---
@@ -56,7 +58,7 @@ Status: hidden
 * [Example](/wiki/tag:example/)  
 ```
 
-Let's add more links to the sidebar:
+Let's add more to the sidebar. You can use [wiki shortcuts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/wiki#how-to-use-a-wiki) to show information about the wiki. For example `[wikirecent]` for recent pages and `[wikitags]` for a list of tags. Here's another example:
 
 ```
 ---
@@ -71,20 +73,21 @@ Tools
 
 Links
 
-* [Twitter](https://twitter.com/datenstromse)
-* [Github](https://github.com/datenstrom)
+[wikirecent /wiki/ 3]
 ```
 
 Check out the result in the [demo wiki](http://demo.datenstrom.se/wiki/).
 
 ## Wiki features
+
 * **Recent changes**: You can show pages sorted by last modified date
 * **Tags and titles**: You can show similar pages filtered by `Tag` or `Title`
 * **Mobile friendly**: Your wiki works with mobile devices and desktop computers
-* **Online edit**: Update your website in a web browser, click the edit link on a page
+* **Search friendly**: Your wiki supports search engines and clean-URLs
 * **No database**: Everything is just files and folders.
 
 ## Advanced features
+
 * [How to add a search to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)
 * [How to add a sitemap to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
 * [How to add a contact page to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)

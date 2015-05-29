@@ -1,4 +1,4 @@
-Learn how to make a [blog](https://en.wikipedia.org/wiki/Blog) and write about the things you like.
+Learn how to make a [blog](https://en.wikipedia.org/wiki/Blog) with Yellow.
 
 ## Install blog
 
@@ -8,7 +8,7 @@ Your blog is available as `http://website/blog/` or `http://website/`, depending
 
 The main configuration for your blog is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
 
-The visual design of your blog is defined with themes. You can change themes or get one that you like.  There are [themes](http://demo.datenstrom.se/themes/) you can download.
+The visual design of your blog is defined with themes. Start with a theme that you like or create your own. There are [themes](http://demo.datenstrom.se/themes/) you can download.
  
 ## Writing blog pages
 
@@ -26,7 +26,7 @@ tempor incididunt ut labore et dolore magna pizza. Ut enim ad minim veniam,
 quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo. 
 ```
 
-To create a new blog page, add a new file to the blog folder. Set `Published` and more settings at the top of a page. Dates should be written in the format [YYYY-MM-DD](Yellow-API#dates). The publishing date will be used to sort blog pages. You can also use `Tag` to group similar pages together. Here's another example:
+To create a new blog page, add a new file to the blog folder. Set `Published` and more settings at the top of a page. Dates should be written in the format [YYYY-MM-DD](Yellow-API#dates). The publishing date will be used to sort blog pages. You can use `Tag` to group similar pages together. Here's another example:
 
 ```
 ---
@@ -60,7 +60,7 @@ Do you fika?
 [youtube aS52d3hcHfs]
 ```
 
-Let's show the video when a visitor clicks on the blog page. We add `[--more--]` where we want the break:
+Let's show the video when a visitor clicks on the blog page. You can add `[--more--]` where your want the break:
 
 ```
 ---
@@ -78,20 +78,52 @@ Do you fika? [--more--]
 [youtube aS52d3hcHfs]
 ```
 
+## Creating a sidebar
+
+Your blog comes with sidebar. Set `Sidebar` at the top of a page, if you want to show it. Here's an example:
+
+```
+---
+Title: Blog
+Template: blogpages
+Description: Blog
+Sidebar: sidebar
+---
+This page is automatically generated.
+```
+
+Open the file `sidebar.txt` in your blog folder. You can use [blog shortcuts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/blog#how-to-use-a-blog) to show information about the blog. For example `[blogrecent]` for recent pages and `[blogarchive]` for a list of months. Here's an example sidebar:
+
+```
+---
+Title: Sidebar
+Status: hidden
+---
+Recent
+
+[blogrecent /blog/ 9]
+
+Archive
+
+[blogarchive /blog/]
+```
+
 Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 
 ## Blog features
-* **Latest pages**: The blog shows pages sorted by `Published` date
+
+* **Latest pages**: You can shows pages sorted by `Published` date
 * **Tags and authors**: You can show similar pages filtered by `Tag` or `Author`
 * **Mobile friendly**: Your blog works with mobile devices and desktop computers
-* **Online edit**: Update your blog in a web browser, click the edit link on a page
+* **Search friendly**: Your blog supports search engines and clean-URLs
 * **No database**: Everything is just files and folders.
 
 ## Advanced features
+
 * [How to add comments to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/disqus)
-* [How to add a feed to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/feed)
 * [How to add a search to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)
 * [How to add a contact page to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
+* [How to add a feed to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/feed)
 * [How to make a draft page](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/draft)
 
 [Next: How to make a wiki →](How-to-make-a-wiki)
