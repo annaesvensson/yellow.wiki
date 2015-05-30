@@ -48,6 +48,9 @@ Return [page collection](#yellow-page-collection) with media files for current p
 **$yellow->page->getPages()**  
 Return [page collection](#yellow-page-collection) with additional pages for current page
 
+**$yellow->page->getPage($type)**  
+Return related page
+
 **$yellow->page->getLocation()**  
 Return absolute page location
 
