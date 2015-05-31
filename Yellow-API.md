@@ -110,7 +110,7 @@ Filter page collection by [meta data](#meta-data)
 Sort page collection by [meta data](#meta-data)  
 
 **$pages->similar($page, $ascendingOrder = false)**  
-Sort page collection by meta data similarity
+Sort page collection by [meta data](#meta-data) similarity
 
 **$pages->merge($input)**  
 Merge page collection
