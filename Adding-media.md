@@ -39,12 +39,12 @@ You can use the [Youtube plugin](https://github.com/datenstrom/yellow-extensions
 `[youtube fhs55HEl-Gc]` shows `http://www.youtube.com/watch?v=fhs55HEl-Gc`  
 `[vimeo 13387502]` shows `http://vimeo.com/13387502`  
 
-Embed a Youtube video:
+Embedding a Youtube video:
 
     [youtube fhs55HEl-Gc]
     [youtube fhs55HEl-Gc right 200 112]
 
-Embed a Vimeo video:
+Embedding a Vimeo video:
 
     [vimeo 13387502]
     [vimeo 13387502 right 200 112]
