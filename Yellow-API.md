@@ -109,6 +109,9 @@ Filter page collection by [meta data](#meta-data)
 **$pages->sort($key, $ascendingOrder = true)**  
 Sort page collection by [meta data](#meta-data)  
 
+**$pages->similar($page, $ascendingOrder = false)**  
+Sort page collection by meta data similarity
+
 **$pages->merge($input)**  
 Merge page collection
 
