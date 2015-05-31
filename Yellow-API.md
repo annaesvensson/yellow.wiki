@@ -286,7 +286,7 @@ The following settings are available for all:
 
 `pageRead` = URL for reading page  
 `pageEdit` = URL for editing page  
-`pageError` = description of page error  
+`pageError` = description for error page  
 `pageFile` = file name of related page  
 
 Dates
