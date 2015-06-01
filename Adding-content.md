@@ -29,13 +29,13 @@ You can write pages in [Markdown](http://en.wikipedia.org/wiki/Markdown) and [HT
 
     Normal *italic* **bold** `code`
 
-Make a list:
+Making a list:
 
     * item one
     * item two
     * item three
 
-Make a link:
+Making a link:
 
     [Home](/)
     [About](/about/)
