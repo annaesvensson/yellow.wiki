@@ -99,7 +99,7 @@ Do you fika? [--more--]
 [youtube aS52d3hcHfs]
 ```
 
-Open the file `sidebar.txt` in your blog folder. You can use [blog shortcuts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/blog#how-to-use-a-blog) to show information about the blog. For example `[blogrecent]` for recent pages and `[blogarchive]` for a list of months. Here's an example sidebar:
+Open the file `sidebar.txt` in your blog folder.  Here's an example sidebar:
 
 ```
 ---
@@ -114,6 +114,8 @@ Archive
 
 [blogarchive /blog/]
 ```
+
+You can use [blog shortcuts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/blog#how-to-use-a-blog) to show information about the blog. For example `[blogrecent]` for recent pages and `[blogarchive]` for a list of months.
 
 Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 
