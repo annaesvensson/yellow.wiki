@@ -7,7 +7,7 @@ You can build static pages from the [command line](https://github.com/datenstrom
 2. Go to your Yellow installation, where the yellow.php is.
 3. Type the following line: `php yellow.php build cache /`
 
-This will add a static page to the cache. You can add more files to the cache. Here's another example: `php yellow.php build cache /blog/blog-page`. To clean the cache type the following line: `php yellow.php clean`.
+This will add a static page to the cache. You can add more files to the cache. Here's another example: `php yellow.php build cache /blog/blog-example`. To clean the cache type the following line: `php yellow.php clean`.
 
 ## Static website
 You can turn Yellow into a static site generator:
