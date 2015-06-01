@@ -21,6 +21,6 @@ Falls Probleme auftreten wird eine Fehlerseite mit einem [Statuscode](http://de.
 
 Erweiterungen
 -------------
-Die Installation von Yellow kommt nicht mit einer Menge Funktionen. Es ist nur das Wichtigste dabei das man braucht und man kann mehr hinzufügen. Zum Beispiel ein Blog, ein Wiki oder eine Suche. Es gibt [Plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins) und [Themes](http://demo.datenstrom.se/themes/) zum Herunterladen.
+Die Installation von Yellow kommt nicht mit einer Menge an Funktionen. Man bekommt die wichtigsten Sachen und kann mehr hinzufügen. Zum Beispiel ein Blog, ein Wiki oder eine Suche. Es gibt [Plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins) und [Themes](http://demo.datenstrom.se/themes/) zum Herunterladen.
 
 [Weiter: Anleitungen →](Home-de)
