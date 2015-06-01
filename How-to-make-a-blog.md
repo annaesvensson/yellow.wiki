@@ -115,7 +115,7 @@ Archive
 [blogarchive /blog/]
 ```
 
-You can use [blog shortcuts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/blog#how-to-use-a-blog) to show information about the blog. For example `[blogrecent]` for recent pages and `[blogarchive]` for a list of months.
+You can use [blog shortcuts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/blog#how-to-use-a-blog) to show information about the blog.
 
 Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
 
