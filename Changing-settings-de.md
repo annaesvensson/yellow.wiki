@@ -17,7 +17,7 @@ Die zentrale Konfigurationsdatei ist `system/config/config.ini`. Hier ist ein Be
 
 Dort kann man Standardeinstellungen festlegen. Bei einer neuen Installation sollte man `sitename`, `author` und `language` anpassen. Es gibt [Sprachen](https://github.com/datenstrom/yellow-extensions/tree/master/languages) zum Herunterladen.
 
-Falls Probleme auftreten wird eine Fehlerseite mit einem [Statuscode](http://de.wikipedia.org/wiki/HTTP-Statuscode) angezeigt. Die Datei `system/config/error-page-404.txt` legt fest wie eine fehlende Datei aussieht.
+Falls Probleme auftreten wird eine Fehlerseite mit einem [Statuscode](http://de.wikipedia.org/wiki/HTTP-Statuscode) angezeigt. Die Datei `system/config/page-error-404.txt` legt fest wie eine fehlende Datei aussieht.
 
 Erweiterungen
 -------------
