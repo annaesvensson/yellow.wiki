@@ -58,7 +58,7 @@ Status: hidden
 * [Example](/wiki/tag:example/)  
 ```
 
-Let's add more to the sidebar. You can use [wiki shortcuts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/wiki#how-to-use-a-wiki) to show information about the wiki. For example `[wikirecent]` for recent pages and `[wikitags]` for a list of tags. Here's another example:
+Let's add more to the sidebar. You can use [wiki shortcuts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/wiki#how-to-use-a-wiki) to show information about the wiki. Here's another example:
 
 ```
 ---
