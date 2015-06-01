@@ -99,7 +99,7 @@ Do you fika? [--more--]
 [youtube aS52d3hcHfs]
 ```
 
-Open the file `sidebar.txt` in your blog folder.  Here's an example sidebar:
+Create the file `sidebar.txt` in your blog folder.  Here's an example sidebar:
 
 ```
 ---
