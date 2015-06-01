@@ -4,7 +4,7 @@ Learn how to make a [blog](https://en.wikipedia.org/wiki/Blog) with Yellow.
 
 Download and install the [Yellow blog plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/blog).
 
-Your blog is available as `http://website/blog/` or `http://website/`, depending on how you configure your `content` folder. If you want the blog on your home page, rename the blog folder to '1-blog' and delete '1-home'.
+Your blog is immediately available as `http://website/blog/` or `http://website/`, depending on how you configure your `content` folder. If you want the blog on your home page, rename the blog folder to '1-blog' and delete '1-home'.
 
 The main configuration for your blog is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
 
