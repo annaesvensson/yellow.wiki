@@ -89,7 +89,7 @@ Status: hidden
 Links
 
 * [Twitter](https://twitter.com/datenstromse)
-* [Github](https://github.com/datenstrom)
+* [GitHub](https://github.com/datenstrom)
 ```
 
 Check out the result in the [Yellow demo](http://demo.datenstrom.se/).
