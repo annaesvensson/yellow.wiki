@@ -30,4 +30,6 @@ Create your own templates with the [Yellow API](Yellow-API). Have a look at exis
 
 Navigation
 ----------
-The navigation is one of the first things that people want to customise. TODO... coming soon
+The navigation is one of the first things that people want to customise. TODO... 
+
+[Next: Yellow API →](Yellow-API)
