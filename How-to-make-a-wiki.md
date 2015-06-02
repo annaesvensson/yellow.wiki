@@ -58,7 +58,7 @@ Status: hidden
 * [Example](/wiki/tag:example/)  
 ```
 
-You can use [wiki shortcuts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/wiki#how-to-use-a-wiki) to show information about the wiki. Here's another example:
+You can use [shortcuts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/wiki#how-to-use-a-wiki) to show information about the wiki. Here's another example:
 
 ```
 ---
