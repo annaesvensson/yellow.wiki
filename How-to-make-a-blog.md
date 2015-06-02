@@ -128,7 +128,7 @@ Archive
 [blogarchive /blog/]
 ```
 
-Check out the result in the [demo blog](https://demo.datenstrom.se/blog/).
+Check out the result in the [Yellow demo](https://demo.datenstrom.se/blog/).
 
 ## Blog features
 
