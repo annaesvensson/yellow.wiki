@@ -76,7 +76,7 @@ Links
 [wikirecent /wiki/ 3]
 ```
 
-Check out the result in the [demo wiki](http://demo.datenstrom.se/wiki/).
+Check out the result in the [Yellow demo](http://demo.datenstrom.se/wiki/).
 
 ## Wiki features
 
