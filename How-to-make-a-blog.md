@@ -109,10 +109,10 @@ Status: hidden
 Links
 
 * [Twitter](https://twitter.com/datenstromse)
-* [Github](https://github.com/datenstrom)
+* [GitHub](https://github.com/datenstrom)
 ```
 
-You can use [blog shortcuts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/blog#how-to-use-a-blog) to show information about the blog. Here's another example:
+You can use [shortcuts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/blog#how-to-use-a-blog) to show information about the blog. Here's another example:
 
 ```
 ---
