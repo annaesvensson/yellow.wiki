@@ -35,7 +35,7 @@ The navigation is one of the first things that people want to adjust. There's a 
 `navigation` = navigation with top level pages  
 `navigation-tree` = navigation with dropdown menu   
 `navigation-search` = search bar from the [search plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)  
-`navigation-sidebar` = navigation in the [sidebar](How-to-make-a-website#creating-a-sidebar)  
+`navigation-sidebar` = navigation in the sidebar 
  
 You can also change the navigation snippet. Here's a navigation with external links:
 
