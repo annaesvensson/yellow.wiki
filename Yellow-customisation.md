@@ -28,9 +28,9 @@ Snippets are the building blocks of your website. They are small pieces of code.
 
 Create your own code with the [Yellow API](Yellow-API). Have a look at existing [snippets](https://github.com/datenstrom/yellow/tree/master/system/themes/snippets).
 
-Navigation
-----------
-The navigation is one of the first things that people want to customise. There's a default navigation which is created from top level pages. A different navigation can be defined in the settings at the top of a page, for example `Navigation: navigation` uses the file `system/themes/snippets/navigation.php`. The following settings are available:
+Custom navigation
+-----------------
+The navigation is one of the first things that people want to adjust. There's a default navigation which is created from top level pages. A different navigation can be defined in the settings at the top of a page, for example `Navigation: navigation` uses the file `system/themes/snippets/navigation.php`. The following settings are available:
 
 `navigation` = navigation with top level pages  
 `navigation-tree` = navigation with dropdown menu   
