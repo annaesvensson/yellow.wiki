@@ -112,7 +112,7 @@ Links
 * [GitHub](https://github.com/datenstrom)
 ```
 
-You can use [shortcuts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/blog#how-to-use-a-blog) to show information about the blog. Here's another example:
+You can use [shortcuts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/blog#how-to-configure-a-blog) to show information about the blog. Here's another example:
 
 ```
 ---
