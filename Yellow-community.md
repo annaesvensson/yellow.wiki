@@ -18,7 +18,7 @@ Yellow is free and open source, made by the people who use Yellow.
 * [Robin Vannieuwenhuijse](https://github.com/RobskiV), translation
 * Ufo Vyhuleny, translation
 
-Yellow uses open source libraries from other people, thank you.
+Yellow uses open source libraries from other people. Thank you.
 
 * [Dave Gandy](https://github.com/davegandy), Font Awesome
 * [Michel Fortin](https://github.com/michelf), Markdown parser
