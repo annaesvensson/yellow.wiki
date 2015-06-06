@@ -2,7 +2,7 @@ We’re here to help.
 
 ## Yellow is for people who make websites
 
-Yellow is free and open source, made by the people who use Yellow. Thank you.
+Yellow is free and open source, made by the people who use Yellow.
 
 * [Сергей Ворон](https://github.com/vorons), translation
 * [Daniel Schmid](https://github.com/dcschmid), documentation
