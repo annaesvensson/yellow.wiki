@@ -1,4 +1,4 @@
-Yellow comes with a command line interface. 
+Yellow has a command line interface. 
 
 ## Commands
 ```
