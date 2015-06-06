@@ -18,6 +18,12 @@ Yellow is free and open source, made by the people who use Yellow.
 * [Robin Vannieuwenhuijse](https://github.com/RobskiV), translation
 * Ufo Vyhuleny, translation
 
+Thank you! Additional thanks for providing these libraries to Yellow:
+
+* [Dave Gandy](https://github.com/davegandy), Font Awesome
+* [Michel Fortin](https://github.com/michelf), Markdown library
+* [Benny Baumann](https://github.com/BenBE), Geshi highlighter
+
 ## How to get help
 
 Learn more about Yellow.
