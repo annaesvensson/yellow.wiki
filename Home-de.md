@@ -30,6 +30,6 @@ Yellow ist für Menschen die Webseiten machen. [Besuche die Yellow-Webseite](htt
 * [Yellow-Anpassung](Yellow-customisation)
 * [Yellow-API](Yellow-API)
 * [Yellow-CLI](Yellow-CLI)
-* [Yellow-Mitarbeiter](Yellow-community) 
+* [Yellow-Community](Yellow-community) 
 
 Hast du Fragen? Nimm Kontakt auf über [GitHub](https://github.com/datenstrom/yellow/issues), [Twitter](https://twitter.com/datenstromse) oder [Email](http://datenstrom.se/contact/).
