@@ -5,13 +5,13 @@ We’re here to help.
 Yellow is free and open source, made by the people who use Yellow.
 
 * [Сергей Ворон](https://github.com/vorons), translation
-* [Daniel Schmid](https://github.com/dcschmid), documentation
+* [Daniel Schmid](https://github.com/dcschmid), feedback
 * [David Garcia](https://github.com/daviga), translation
 * [David Fehrmann](https://github.com/wunderfeyd), core
 * [Diogo Costa](https://github.com/diogocostaw), translation
 * [Dominik Wilkowski](https://github.com/dominikwilkowski), feedback
 * [Hyson Lee](https://github.com/hysonlee), translation
-* [Jimmy Ofisia](https://github.com/merdekaataoemati), translation
+* Jimmy Ofisia, translation
 * [Juh Nibreh](https://github.com/nibreh), translation
 * [Luca Lischetti](https://github.com/sirLisko), translation
 * [Mark Seuffert](https://github.com/markseu), core
