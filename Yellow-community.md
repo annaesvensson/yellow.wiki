@@ -22,9 +22,9 @@ Yellow is free and open source, made by the people who use Yellow.
 
 Learn more about Yellow.
 
-* [Read the documentation](https://github.com/datenstrom/yellow/wiki)
-* [Ask questions and share solutions](https://github.com/datenstrom/yellow/issues)
-* [Contact a human person](http://datenstrom.se/contact/)
+* [Read the Yellow documentation](https://github.com/datenstrom/yellow/wiki)
+* [Report problems and solutions](https://github.com/datenstrom/yellow/issues)
+* [Contact a human](http://datenstrom.se/contact/)
 
 ## How to contribute
 
