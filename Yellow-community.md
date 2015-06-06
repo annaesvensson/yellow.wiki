@@ -1,4 +1,4 @@
-You've come to the right place.
+We’re here to help.
 
 ## Yellow is for people who make websites
 
@@ -20,13 +20,13 @@ Yellow is free and open source, made by the people who use Yellow.
 
 Yellow uses open source libraries from other people. Thank you.
 
+* [Benny Baumann](https://github.com/BenBE), GeSHi highlighter
 * [Dave Gandy](https://github.com/davegandy), Font Awesome
 * [Michel Fortin](https://github.com/michelf), Markdown parser
-* [Benny Baumann](https://github.com/BenBE), GeSHi highlighter
 
 ## How to get help
 
-Learn more about Yellow.
+You can find help and support.
 
 * [Read the Yellow documentation](https://github.com/datenstrom/yellow/wiki)
 * [Report problems and solutions](https://github.com/datenstrom/yellow/issues)
