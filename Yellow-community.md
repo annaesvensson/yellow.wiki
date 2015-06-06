@@ -1,6 +1,6 @@
-Yellow is made by a team.  
+Welcome to the Yellow community.
 
-## Thank you 
+## For people who make websites
 
 Yellow is free and open source, made by the people who use Yellow.
 
