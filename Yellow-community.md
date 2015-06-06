@@ -23,7 +23,7 @@ Yellow is free and open source, made by the people who use Yellow.
 Learn more about Yellow.
 
 * [Read the documentation](https://github.com/datenstrom/yellow/wiki)
-* [Ask questions and share solutions]((https://github.com/datenstrom/yellow/issues))
+* [Ask questions and share solutions](https://github.com/datenstrom/yellow/issues)
 * [Contact a human person](http://datenstrom.se/contact/)
 
 ## How to contribute
