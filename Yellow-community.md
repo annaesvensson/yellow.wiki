@@ -2,7 +2,7 @@ We’re here to help.
 
 ## Yellow is for people who make websites
 
-Yellow is free and open source, made by the people who use Yellow.
+Yellow is free and open source, made by the people who use Yellow. Thank you.
 
 * [Сергей Ворон](https://github.com/vorons), translation
 * [Daniel Schmid](https://github.com/dcschmid), documentation
@@ -17,12 +17,6 @@ Yellow is free and open source, made by the people who use Yellow.
 * [Mark Seuffert](https://github.com/markseu), core
 * [Robin Vannieuwenhuijse](https://github.com/RobskiV), translation
 * Ufo Vyhuleny, translation
-
-Yellow uses open source libraries from other people. Thank you.
-
-* [Benny Baumann](https://github.com/BenBE), GeSHi highlighter
-* [Dave Gandy](https://github.com/davegandy), Font Awesome
-* [Michel Fortin](https://github.com/michelf), Markdown parser
 
 ## How to get help
 
