@@ -1,4 +1,4 @@
-Yellow is fun to use.
+You've come to the right place.
 
 ## Yellow is for people who make websites
 
