@@ -1,4 +1,4 @@
-Join the Yellow community.
+Yellow is made by a community.
 
 ## For people who make websites
 
@@ -37,9 +37,9 @@ Learn more about Yellow.
 You can make Yellow better.
 
 * [Download Yellow](https://github.com/datenstrom/yellow/archive/master.zip) and make a website
-* Translate the [English language](https://raw.githubusercontent.com/datenstrom/yellow-extensions/master/languages/english/language-en.ini) into [more languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
-* Create a beautiful web design and add [more themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
-* Find something that's missing and suggest [more plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
+* Translate the [English language](https://raw.githubusercontent.com/datenstrom/yellow-extensions/master/languages/english/language-en.ini) into more [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
+* Create a beautiful web design and add more [themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
+* Find something that's missing and suggest more [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * Let us know what you think, we love to get your [feedback](https://github.com/datenstrom/yellow/issues)
 * Tell others about Yellow, write or [tweet about Yellow](https://twitter.com/datenstromse)
 
