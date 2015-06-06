@@ -2,7 +2,7 @@
 
 [![Yellow](/datenstrom/yellow/wiki/images/yellow.jpg)](http://datenstrom.se/yellow/yellow-français)
 
-Yellow est pour les gens qui font des sites web. [Visitez le site officiel de Yellow](http://datenstrom.se/yellow/yellow-français).
+Yellow est fait pour les gens qui font des sites web. [Visitez le site officiel de Yellow](http://datenstrom.se/yellow/yellow-français).
 
 ## Débuter
 
