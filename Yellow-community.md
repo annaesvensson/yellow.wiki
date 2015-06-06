@@ -1,6 +1,6 @@
 Yellow is made by a team.  
 
-## Thank you for contributing
+## Thank you 
 
 Yellow is free and open source, made by the people who use Yellow.
 
@@ -17,6 +17,14 @@ Yellow is free and open source, made by the people who use Yellow.
 * [Mark Seuffert](https://github.com/markseu), core
 * [Robin Vannieuwenhuijse](https://github.com/RobskiV), translation
 * Ufo Vyhuleny, translation
+
+## How to get help
+
+Learn more about Yellow.
+
+* [Read the documentation](https://github.com/datenstrom/yellow/wiki)
+* [Ask questions and share solutions]((https://github.com/datenstrom/yellow/issues))
+* [Contact a human person](http://datenstrom.se/contact/)
 
 ## How to contribute
 
