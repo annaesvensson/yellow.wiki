@@ -30,4 +30,4 @@
 * [Yellow customisation](Yellow-customisation)
 * [Yellow API](Yellow-API)
 * [Yellow CLI](Yellow-CLI)
-* [Yellow contributors](Yellow-contributors)
+* [Yellow community](Yellow-community)

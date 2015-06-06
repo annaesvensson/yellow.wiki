@@ -30,6 +30,6 @@ Yellow is for people who make websites. [Visit the Yellow website](http://datens
 * [Yellow customisation](Yellow-customisation)
 * [Yellow API](Yellow-API)
 * [Yellow CLI](Yellow-CLI)
-* [Yellow contributors](Yellow-contributors)
+* [Yellow community](Yellow-community)
 
 Do you have questions? Get in touch via [GitHub](https://github.com/datenstrom/yellow/issues), [Twitter](https://twitter.com/datenstromse) or [Email](http://datenstrom.se/contact/).
