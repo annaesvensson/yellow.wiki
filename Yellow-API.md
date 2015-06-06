@@ -1,4 +1,4 @@
-Yellow offers an API for developers.
+Yellow has an API for developers.
 
 Overview
 --------
