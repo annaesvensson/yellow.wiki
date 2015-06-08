@@ -6,10 +6,10 @@ Yellow est fait pour les gens qui font des sites web. [Visitez le site officiel 
 
 ## Débuter
 
-* [Bienvenue](Welcome)
-* [Ajouter du contenu](Adding-content)
-* [Ajouter des fichiers](Adding-media)
-* [Modifier les paramètres](Changing-settings)
+* [Bienvenue](Welcome-fr)
+* [Ajouter du contenu](Adding-content-fr)
+* [Ajouter des fichiers](Adding-media-fr)
+* [Modifier les paramètres](Changing-settings-fr)
 
 ## Tutoriels
 
