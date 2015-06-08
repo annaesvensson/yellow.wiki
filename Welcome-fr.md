@@ -1,0 +1,17 @@
+Bienvenue
+=========
+Yellow est fait pour les gens qui font des sites web. Créez de simples pages web, un blog ou un wiki. L’attention est mise sur les utilisateurs et sur ce qui est utile pour vous.
+
+Pas de base de données, pas d'interface d'administration, pas de gestion d'envoi des fichiers, pas de structure logicielle compliquée. La plupart des gens n'ont pas besoin de tout cela. 
+
+Simple et amusant à utiliser
+----------------------------
+Éditez votre site web depuis le navigateur. Cliquez sur le lien d'édition d'une page. Vous pouvez naviguer sur votre site, utiliser le menu, effectuer quelques changements et voir le résultat. C'est un excellent moyen de mettre à jour un site web. Yellow ne se met pas en travers de votre chemin.
+
+Uniquement des fichiers et des dossiers
+---------------------------------------
+Éditez vos fichiers sur votre ordinateur. Vous n'avez pas besoin d'apprendre à utiliser un nouveau logiciel, prenez celui que vous avez déjà. Vous pouvez tout changer dans le gestionnaire de fichiers. Les utilisateurs expérimentés peuvent également utiliser l'interface en ligne de commande.
+
+Pas grand chose à apprendre
+---------------------------
+L'installation consiste à dézipper un fichier et vous êtes prêt à commencer. Faites un essai. Si vous devez lire la documentation d'abord, c'est que nous nous sommes trompés. La documentation vous donne plus d'informations sur comment créer des pages web, des blog et des wikis
