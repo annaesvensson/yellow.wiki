@@ -1,29 +1,11 @@
-We’re here to help.
-
-## Yellow is for people who make websites
-
-Yellow is free and open source, made by the people who use Yellow.
-
-* [Сергей Ворон](https://github.com/vorons), translation
-* [Daniel Schmid](https://github.com/dcschmid), feedback
-* [David Garcia](https://github.com/daviga), translation
-* [David Fehrmann](https://github.com/wunderfeyd), core
-* [Diogo Costa](https://github.com/diogocostaw), translation
-* [Dominik Wilkowski](https://github.com/dominikwilkowski), feedback
-* [Hyson Lee](https://github.com/hysonlee), translation
-* Jimmy Ofisia, translation
-* [Juh Nibreh](https://github.com/nibreh), translation
-* [Luca Lischetti](https://github.com/sirLisko), translation
-* [Mark Seuffert](https://github.com/markseu), core
-* [Robin Vannieuwenhuijse](https://github.com/RobskiV), translation
-* Ufo Vyhuleny, translation
+We're here to help.  
 
 ## How to get help
 
 You can find help and support.
 
-* [Read the Yellow documentation](https://github.com/datenstrom/yellow/wiki)
-* [Report problems and solutions](https://github.com/datenstrom/yellow/issues)
+* [Read the documentation](https://github.com/datenstrom/yellow/wiki)
+* [Discus problems and solutions](https://github.com/datenstrom/yellow/issues)
 * [Contact a human](http://datenstrom.se/contact/)
 
 ## How to contribute
@@ -34,7 +16,25 @@ You can make Yellow better.
 * Translate the [English language](https://raw.githubusercontent.com/datenstrom/yellow-extensions/master/languages/english/language-en.ini) into more [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
 * Create a beautiful web design and add more [themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
 * Find something that's missing and suggest more [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
-* Let us know what you think, we love to get your [feedback](https://github.com/datenstrom/yellow/issues)
+* Let us know what you think, we love to get [feedback](https://github.com/datenstrom/yellow/issues)
 * Tell others about Yellow, write or [tweet about Yellow](https://twitter.com/datenstromse)
 
-Do you have questions? Get in touch via [GitHub](https://github.com/datenstrom/yellow/issues), [Twitter](https://twitter.com/datenstromse) or [Email](http://datenstrom.se/contact/). 
+## Thank you
+
+Yellow is free and open source, made by the people who use Yellow.
+
+* Сергей Ворон, translation
+* Daniel Schmid, feedback
+* David Garcia, translation
+* David Fehrmann, core
+* Diogo Costa, translation
+* Dominik Wilkowski, feedback
+* Hyson Lee, translation
+* Jimmy Ofisia, translation
+* Juh Nibreh, translation
+* Luca Lischetti, translation
+* Mark Seuffert, core
+* Robin Vannieuwenhuijse, translation
+* Ufo Vyhuleny, translation
+
+Do you have questions? Get in touch via [GitHub](https://github.com/datenstrom/yellow/issues), [Twitter](https://twitter.com/datenstromse) or [Email](http://datenstrom.se/contact/).
