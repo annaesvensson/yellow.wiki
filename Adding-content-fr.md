@@ -42,3 +42,5 @@ Créer un lien:
     [Home](/)
     [About](/about/)
     [Yellow](http://datenstrom.se/yellow)
+
+[Suivant: Ajouter des fichiers →](Adding-media-fr)
