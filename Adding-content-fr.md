@@ -11,7 +11,7 @@ Fichiers et dossiers
 La navigation est automatiquement créée à partir de vos dossiers présents dans le dossier `content`. Seuls les dossiers avec un préfixe sont présentés dans la navigation. Les dossiers avec un préfixe sont pour les pages visibles, les dossiers sans préfixes sont pour les pages invisibles. La différence est que les pages visibles apparaissent dans la navigation, dans la recherche et ainsi de suite. Tous les fichiers et les dossiers peuvent avoir un préfixe pour le tri:
 
 1. Les dossiers peuvent avoir un préfixe numérique, p. ex. `1-home` `2-about`
-2. Les fichiers peuvent avoir un préfixe avec une date pour le tri, p. ex. `2013-04-07-blog-exemple.txt`
+2. Les fichiers peuvent avoir un préfixe avec une date, p. ex. `2013-04-07-blog-exemple.txt`
 3. L'absence de préfixe pour ne pas trier, p. ex. `wiki-page.txt`
 
 Préfixe et suffixe sont retirés de l'url afin de rendre la navigation meilleure. Par exemple le dossier `content/2-about/` est accessible à l'adresse `http://website/about/`. Le fichier `content/2-about/contact.txt` devient quand à lui `http://website/about/contact`. 
