@@ -1,0 +1,52 @@
+Ajouter des fichiers
+====================
+Les fichiers sont localisés dans le dossier `media`. Vous pouvez y placer des images et d'autres types de fichiers.
+
+![Screenshot](https://raw.githubusercontent.com/wiki/datenstrom/yellow/images/media-screenshot.png)
+
+Le répertoire `downloads` contient des fichiers à télécharger. Le répertoire `images` est l'endroit où stocker vos images. Pour un petit site web, mettez-y toutes vos images, autrement créez plusieurs dossiers. Tout les types de fichiers présents dans le répertoire `media` sont accessibles sur votre site web. Vous pouvez créer des dossiers additionnels et organiser vos fichiers comme il vous convient.
+
+Images
+------
+Voici comment afficher des images sur une page avec [Markdown](http://fr.wikipedia.org/wiki/Markdown). Ouvrez le fichier  `content/1-home/page.txt` dans votre éditeur de texte favori. Ajoutez `![image](icon.png)` en tant que texte sur la page. La page d'accueil affiche à présent l’icône du site web. 
+
+`![image](icon.png)` affiche l'image `http://website/images/icon.png`  
+`![image](picture.jpg)` affiche l'image `http://website/images/picture.jpg`  
+
+Pour utiliser d'avantage d'images, ajoutez-en dans votre dossier images
+
+Redimensionner des images
+-------------------------
+Le [plugin image](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image) permet de simplifier l'intégration des images, mais aussi de redimensionner automatiquement ses images et de créer des miniatures dans le dossier `/media/thumbnails/`.
+
+`[image icon.png]` affiche l'image `http://website/images/icon.png`  
+`[image picture.jpg]` affiche l'image `http://website/images/picture.jpg`  
+
+Ajouter du style:
+
+    [image picture.jpg Picture left]
+    [image picture.jpg Picture right]
+
+Tailles différentes:
+
+    [image picture.jpg Picture - 320 200]
+    [image picture.jpg Picture - 50%]
+
+Vous pouvez définir la taille que vous voulez
+
+Vidéos
+------
+Vous pouvez utiliser le [plugin Youtube](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/youtube) et le [plugin Vimeo](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/vimeo) pour intégrer facilement des vidéos. Il suffit de noter le numéro à la fin de l'url de la vidéo.
+
+`[youtube fhs55HEl-Gc]` affiche la vidéo `http://www.youtube.com/watch?v=fhs55HEl-Gc`  
+`[vimeo 13387502]` affiche la vidéo `http://vimeo.com/13387502`  
+
+Insérer une vidéo Youtube:
+
+    [youtube fhs55HEl-Gc]
+    [youtube fhs55HEl-Gc right 200 112]
+
+Insérer une vidéo Vimeo:
+
+    [vimeo 13387502]
+    [vimeo 13387502 right 200 112]
