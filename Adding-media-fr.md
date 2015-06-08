@@ -38,8 +38,8 @@ Vidéos
 ------
 Vous pouvez utiliser le [plugin Youtube](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/youtube) et le [plugin Vimeo](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/vimeo) pour intégrer facilement des vidéos. Il suffit de noter le numéro à la fin de l'url de la vidéo.
 
-`[youtube fhs55HEl-Gc]` affiche la vidéo `http://www.youtube.com/watch?v=fhs55HEl-Gc`  
-`[vimeo 13387502]` affiche la vidéo `http://vimeo.com/13387502`  
+`[youtube fhs55HEl-Gc]` affiche `http://www.youtube.com/watch?v=fhs55HEl-Gc`  
+`[vimeo 13387502]` affiche `http://vimeo.com/13387502`  
 
 Insérer une vidéo Youtube:
 
