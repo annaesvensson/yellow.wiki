@@ -50,3 +50,5 @@ Insérer une vidéo Vimeo:
 
     [vimeo 13387502]
     [vimeo 13387502 right 200 112]
+
+[Suivant: Modifier les paramètres →](Changing-settings-fr)
