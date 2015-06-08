@@ -1,8 +1,6 @@
 Bienvenue
 =========
-Yellow est fait pour les gens qui font des sites web. Créez de simples pages web, un blog ou un wiki. L’attention est mise sur les utilisateurs et sur ce qui est utile pour vous.
-
-Pas de base de données, pas d'interface d'administration, pas de gestion d'envoi des fichiers, pas de structure logicielle compliquée. La plupart des gens n'ont pas besoin de tout cela. 
+Yellow est fait pour les gens qui font des sites web. Créez de simples pages web, un blog ou un wiki. L’attention est mise sur les utilisateurs et sur ce qui est utile pour vous. Pas de base de données, pas d'interface d'administration, pas de gestion d'envoi des fichiers, pas de structure logicielle compliquée. La plupart des gens n'ont pas besoin de tout cela. 
 
 Simple et amusant à utiliser
 ----------------------------
@@ -15,3 +13,5 @@ Uniquement des fichiers et des dossiers
 Pas grand chose à apprendre
 ---------------------------
 L'installation consiste à dézipper un fichier et vous êtes prêt à commencer. Faites un essai. Si vous devez lire la documentation d'abord, c'est que nous nous sommes trompés. La documentation vous donne plus d'informations sur comment créer des pages web, des blog et des wikis
+
+[Suivant: Ajouter des pages →](Adding-content-fr)
