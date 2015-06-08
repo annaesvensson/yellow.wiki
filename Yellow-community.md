@@ -2,7 +2,7 @@ We're here to help.
 
 ## How to get help
 
-You can find help and support.
+You've come to the right place.
 
 * [Read the documentation](https://github.com/datenstrom/yellow/wiki)
 * [Discus problems and solutions](https://github.com/datenstrom/yellow/issues)
