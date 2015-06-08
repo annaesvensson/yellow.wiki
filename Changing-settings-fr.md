@@ -22,3 +22,5 @@ Quand quelque chose ne marche pas, votre site web vous indiquera l'erreur sous l
 Extensions
 ----------
 Yellow s'installe avec un minimum de fonctionnalité. Vous avez de quoi créer un site web et quelques pages, mais vous souhaitez peut-être intégrer un formulaire de contact ou un moteur de recherche ? Il existe une liste de [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins) et de [thèmes](http://demo.datenstrom.se/themes/) spécifiques à télécharger.
+
+[Suivant: Tutoriels →](Home-fr)
