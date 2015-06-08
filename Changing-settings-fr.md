@@ -12,7 +12,7 @@ Le fichier de configuration principal est `system/config/config.ini`. Voici un e
 
     sitename = Anna Svensson Design
     author = Anna Svensson
-    language = en
+    language = fr
     theme = flatsite
 
 Vous pouvez y définir les paramètres par défaut pour votre site web. Lors d'une nouvelle installation, il est conseillé de changer le titre de votre site`sitename`, l'auteur `author`, et la langue `language`. Sur ce point, vous devrez [télécharger la langue](https://github.com/datenstrom/yellow-extensions/tree/master/languages) correspondante.
