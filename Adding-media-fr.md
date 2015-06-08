@@ -1,6 +1,6 @@
 Ajouter des fichiers
 ====================
-Les fichiers sont localisés dans le dossier `media`. Vous pouvez y placer des images et d'autres types de fichiers.
+Les fichiers sont localisés dans le **dossier media**. Vous pouvez y placer des images et d'autres types de fichiers.
 
 ![Screenshot](https://raw.githubusercontent.com/wiki/datenstrom/yellow/images/media-screenshot.png)
 
