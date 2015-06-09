@@ -1,6 +1,6 @@
 Ajouter des pages
 =================
-Les pages de votre site se trouve dans le **dossier content**. Vous pouvez mettre à jour votre site web à partir de ce dossier.
+Les pages de votre site se trouvent dans le **dossier content**. Vous pouvez mettre à jour votre site web à partir de ce dossier.
 
 ![Screenshot](https://raw.githubusercontent.com/wiki/datenstrom/yellow/images/content-screenshot.png)
 
@@ -18,7 +18,7 @@ Préfixe et suffixe sont retirés de l'url afin de rendre la navigation meilleur
 
 Fichiers texte
 --------------
-Regardons de plus près les fichiers texte. Ouvrez le fichier  `content/1-home/page.txt` dans votre éditeur de texte préféré. Vous y verrez la configuration et le texte pour la page. Vous pouvez modifier le titre `Title` et ajouter d'autres [paramètres](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) en haut de la page. Voici un exemple:
+Regardons de plus près les fichiers texte. Ouvrez le fichier `content/1-home/page.txt` dans votre éditeur de texte préféré. Vous y verrez la configuration et le texte pour la page. Vous pouvez modifier le titre `Title` et ajouter d'autres [paramètres](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) en haut de la page. Voici un exemple:
 
     ---
     Title: Home
