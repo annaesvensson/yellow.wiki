@@ -1,4 +1,4 @@
-Yellow is flexible.
+Yellow can be adjusted in many ways.
 
 Plugins
 -------
