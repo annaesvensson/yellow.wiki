@@ -1,4 +1,4 @@
-Yellow can be adjusted in many ways.
+Yellow can be customised by developers.
 
 Plugins
 -------
