@@ -318,7 +318,7 @@ Handle page [meta data](#meta-data) parsing
 **function onParseContentRaw($page, $text)**  
 Handle page content parsing of raw format
 
-**function onParseContentBlock($page, $name, $text, $typeShortcut)**  
+**function onParseContentBlock($page, $name, $text, $shortcut)**  
 Handle page content parsing of custom block
 
 **function onParseContentText($page, $text)**  
