@@ -12,6 +12,6 @@ Bearbeite Dateien auf deinem Computer. Du musst keine neue Software erlernen, ni
 
 Nicht viel zu lernen
 --------------------
-Zum Installieren entpackt man eine Datei und los geht's. Probier es einfach mal aus. Wenn du dir zuerst die Dokumentation durchlesen musst, dann haben wir etwas falsch gemacht. Tausche dich mit anderen Yellow-Benutzern aus und finde professionelle Hilfe bei der Community. [Finde Support](Yellow-community).
+Zum Installieren entpackt man eine Datei und los geht's. Probier es einfach mal aus. Wenn du dir zuerst die Dokumentation durchlesen musst, dann haben wir etwas falsch gemacht. Tausche dich mit anderen Yellow-Benutzern aus und finde professionelle Hilfe bei der Community. [Finde Support](Yellow-community-de).
 
 [Weiter: Inhalt hinzufügen →](Adding-content-de)
