@@ -8,7 +8,7 @@ Hier bist du an der richtigen Stelle, wir helfen dir weiter.
 
 * [Diskutiere Probleme und Lösungen](https://github.com/datenstrom/yellow/issues)
 * [Lies die Dokumentation](https://github.com/datenstrom/yellow/wiki/Home-de)
-* [Frage jemanden](http://datenstrom.se/contact/)
+* [Frage eine Kontaktperson](http://datenstrom.se/contact/)
 
 ## Wie man mitmacht
 
