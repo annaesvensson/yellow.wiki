@@ -1,6 +1,6 @@
-We're here to help.  
+Connect with other Yellow users.  
 
-## How to get help
+## How to get support
 
 You've come to the right place.
 
