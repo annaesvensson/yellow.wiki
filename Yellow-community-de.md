@@ -12,14 +12,14 @@ Hier bist du an der richtigen Stelle, wir helfen dir weiter.
 
 ## Wie man mitmacht
 
-Du kann mithelfen Yellow besser zu machen.
+Du kannst mithelfen Yellow besser zu machen.
 
 * [Lade Yellow herunter](https://github.com/datenstrom/yellow/archive/master.zip) und erstelle eine Webseite
 * Übersetze die [Englische Sprache](https://raw.githubusercontent.com/datenstrom/yellow-extensions/master/languages/english/language-en.ini) in weitere [Sprachen](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
 * Erstelle ein schönes Webdesign und mache weitere [Themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
 * Suche etwas das fehlt und mache weitere [Plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * Sag uns was du denkst, wir freuen uns über [Feedback](https://github.com/datenstrom/yellow/issues)
-* Erzähle anderen von Yellow, schreibe or [tweete über Yellow](https://twitter.com/datenstromse)
+* Erzähle anderen von Yellow, schreibe oder [tweete über Yellow](https://twitter.com/datenstromse)
 
 ## Vielen Dank
 
