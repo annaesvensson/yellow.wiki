@@ -2,20 +2,20 @@ Connect with other Yellow users.
 
 ## How to get support
 
-You've come to the right place.
+You've come to the right place, we're here to help.
 
-* [Read the documentation](https://github.com/datenstrom/yellow/wiki)
 * [Discus problems and solutions](https://github.com/datenstrom/yellow/issues)
+* [Read the documentation](https://github.com/datenstrom/yellow/wiki)
 * [Contact a human](http://datenstrom.se/contact/)
 
 ## How to contribute
 
-You can make Yellow better.
+You can help to make Yellow better.
 
 * [Download Yellow](https://github.com/datenstrom/yellow/archive/master.zip) and make a website
 * Translate the [English language](https://raw.githubusercontent.com/datenstrom/yellow-extensions/master/languages/english/language-en.ini) into more [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
 * Create a beautiful web design and add more [themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
-* Find something that's missing and suggest more [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
+* Find something that's missing and add more [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * Let us know what you think, we love to get [feedback](https://github.com/datenstrom/yellow/issues)
 * Tell others about Yellow, write or [tweet about Yellow](https://twitter.com/datenstromse)
 
