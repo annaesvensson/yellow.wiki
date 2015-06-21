@@ -2,7 +2,7 @@ Yellow-Community
 ================
 Tausche dich mit anderen Yellow-Benutzern aus.  
 
-## Wie man Unterstützung findet
+## Wie man Support findet
 
 Hier bist du an der richtigen Stelle, wir helfen dir weiter.
 
