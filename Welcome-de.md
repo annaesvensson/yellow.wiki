@@ -4,7 +4,7 @@ Yellow ist für Menschen die Webseiten machen. Erstelle kleine Webseiten, Blogs 
 
 Macht einfach Spass zu benutzen
 -------------------------------
-Bearbeite deine Webseite im Webbrowser. Klicke auf den [Edit-Link](http://demo.datenstrom.se) einer Seite. Du kannst deine Webseite anschauen, die normale Navigation benutzten, Änderungen machen und das Ergebnis sehen. Es ist eine grossartige Art Webseiten zu aktualisieren. Yellow steht dir nicht im Weg. 
+Bearbeite deine Webseite im Webbrowser. Klicke auf den [Edit-Link](http://demo.datenstrom.se/edit/) einer Seite. Du kannst deine Webseite anschauen, die normale Navigation benutzten, Änderungen machen und das Ergebnis sehen. Es ist eine grossartige Art Webseiten zu aktualisieren. Yellow steht dir nicht im Weg. 
 
 Nur Dateien und Verzeichnisse
 -----------------------------
