@@ -15,7 +15,7 @@ You can help to make Yellow better.
 * [Download Yellow](https://github.com/datenstrom/yellow/archive/master.zip) and make a website
 * Translate the software into more [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
 * Find something that's missing and add more [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
-* Create a beautiful web design and add more [themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
+* Design a beautiful website and add more [themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
 * Let us know what you think, we love to get [feedback](https://github.com/datenstrom/yellow/issues)
 * Tell others about Yellow, write or [tweet about Yellow](https://twitter.com/datenstromse)
 
