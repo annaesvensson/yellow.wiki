@@ -15,9 +15,9 @@ Hier bist du an der richtigen Stelle, wir helfen dir weiter.
 Du kannst mithelfen Yellow besser zu machen.
 
 * [Lade Yellow herunter](https://github.com/datenstrom/yellow/archive/master.zip) und erstelle eine Webseite
-* Übersetze die [Englische Sprache](https://raw.githubusercontent.com/datenstrom/yellow-extensions/master/languages/english/language-en.ini) in weitere [Sprachen](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
-* Erstelle ein schönes Webdesign und mache weitere [Themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
-* Suche etwas das fehlt und mache weitere [Plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
+* Übersetze die Software in weitere [Sprachen](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
+* Finde etwas das fehlt und erstelle weitere [Plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
+* Designe ein schöne Webseite und erstelle weitere [Themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
 * Schreibe auf was du denkst, wir freuen uns über [Feedback](https://github.com/datenstrom/yellow/issues)
 * Erzähle anderen von Yellow, schreibe oder [tweete über Yellow](https://twitter.com/datenstromse)
 
