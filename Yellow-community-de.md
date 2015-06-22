@@ -2,7 +2,7 @@ Yellow-Community
 ================
 Tausche dich mit anderen Yellow-Benutzern aus.  
 
-## Wo man Support findet
+## Support finden
 
 Hier bist du an der richtigen Stelle, wir helfen dir weiter.
 
@@ -10,7 +10,7 @@ Hier bist du an der richtigen Stelle, wir helfen dir weiter.
 * [Mailingliste abonnieren](http://datenstrom.se/subscribe/)
 * [Kontaktperson fragen](http://datenstrom.se/contact/)
 
-## Wie man mitmacht
+## Mithelfen
 
 Du kannst mithelfen Yellow besser zu machen.
 
