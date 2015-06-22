@@ -30,6 +30,6 @@ Yellow est fait pour les gens qui font des sites web. [Visitez le site officiel 
 * [Personnalisation de Yellow](Yellow-customisation)
 * [Interface de programmation (API)](Yellow-API)
 * [Interface en ligne de commande (CLI)](Yellow-CLI)
-* [Contributeurs de Yellow](Yellow-community)
+* [Yellow communauté](Yellow-community)
 
 Vous avez des questions? Entrez en contact via [GitHub](https://github.com/datenstrom/yellow/issues), [Twitter](https://twitter.com/datenstromse) ou [Email](http://datenstrom.se/contact/).
