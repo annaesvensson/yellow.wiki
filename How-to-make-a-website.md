@@ -65,7 +65,7 @@ You can add more [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API
 
 ## Creating a sidebar
 
-Your website comes with a sidebar. Set `Sidebar` at the top of a page, if you want to show it. Here's an example:
+Your website comes with a sidebar. The sidebar is not automatically shown on web pages. Set `Sidebar` at the top of a page, if you want to show it. Here's an example:
 
 ```
 ---
