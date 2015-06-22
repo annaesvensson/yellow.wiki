@@ -4,7 +4,7 @@ Yellow est fait pour les gens qui font des sites web. Créez de simples pages we
 
 Amusant à utiliser
 ------------------
-Éditez votre site web depuis le navigateur. Cliquez sur le lien d'édition d'une page. Vous pouvez naviguer sur votre site, utiliser le menu, effectuer quelques changements et voir le résultat. C'est un excellent moyen de mettre à jour un site web. Yellow ne se met pas en travers de votre chemin.
+Éditez votre site web depuis le navigateur. Cliquez sur [le lien d'édition](http://demo.datenstrom.se/edit/) d'une page. Vous pouvez naviguer sur votre site, utiliser le menu, effectuer quelques changements et voir le résultat. C'est un excellent moyen de mettre à jour un site web. Yellow ne se met pas en travers de votre chemin.
 
 Uniquement des fichiers et des dossiers
 ---------------------------------------
