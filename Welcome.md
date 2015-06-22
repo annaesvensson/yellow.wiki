@@ -10,6 +10,6 @@ Edit files on your computer. You don't need to learn a new software, just take w
 
 Not much to learn
 -----------------
-Installing is unzipping one file and you are ready to go. Just give it a try. If you have to read the documentation first, then we have done something wrong. Connect with other Yellow users and find professional help from the community. [Get support](Yellow-community).
+Installing is unzipping one file and you are ready to go. Just give it a try. If you have to read the documentation first, then we have done something wrong. Connect with other Yellow users and find professional help from the [community](Yellow-community).
 
 [Next: Adding content →](Adding-content)
