@@ -8,10 +8,11 @@ Amusant à utiliser
 
 Uniquement des fichiers et des dossiers
 ---------------------------------------
-Éditez vos fichiers sur votre ordinateur. Vous n'avez pas besoin d'apprendre à utiliser un nouveau logiciel, prenez celui que vous avez déjà. Vous pouvez tout changer dans le gestionnaire de fichiers. Les utilisateurs expérimentés peuvent également utiliser l'interface en ligne de commande.
+Éditez vos fichiers sur votre ordinateur. Vous n'avez pas besoin d'apprendre à utiliser un nouveau logiciel, prenez celui que vous avez déjà. Vous pouvez tout changer dans le gestionnaire de fichiers.
+La documentation vous donne plus d'informations sur comment créer des pages web, des blog et des wikis. Yellow est ce qu'on appelle un flat-file CMS.
 
 Pas grand chose à apprendre
 ---------------------------
-L'installation consiste à dézipper un fichier et vous êtes prêt à commencer. Faites un essai. Si vous devez lire la documentation d'abord, c'est que nous nous sommes trompés. La documentation vous donne plus d'informations sur comment créer des pages web, des blog et des wikis
+L'installation consiste à dézipper un fichier et vous êtes prêt à commencer. Faites un essai. Si vous devez lire la documentation d'abord, c'est que nous nous sommes trompés. Connectez-vous avec d'autres utilisateurs de Yellow et de trouver de l'aide professionnelle de la communauté.
 
 [Suivant: Ajouter des pages →](Adding-content-fr)
