@@ -6,7 +6,7 @@ Edit your website in a web browser. Click the edit link on a page. You can brows
 
 Just files and folders
 ----------------------
-Edit files on your computer. You don't need to learn a new software, just take what you already have. You can change everything in the file manager. The documentation gives you more information about how to create small web pages, blogs and wikis. Yellow is a flat-file CMS. 
+Edit files on your computer. You don't need to learn a new software, just take what you already have. You can change everything in the file manager. The documentation gives you more information about how to create small [web pages](How-to-make-a-website), [blogs](How-to-make-a-blog) and [wikis](How-to-make-a-wiki). Yellow is a flat-file CMS. 
 
 Not much to learn
 -----------------
