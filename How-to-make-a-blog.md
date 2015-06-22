@@ -80,7 +80,7 @@ Do you fika? [--more--]
 
 ## Creating a sidebar
 
-Your blog comes with sidebar. The sidebar is not automatically shown on blog pages. Set `Sidebar` at the top of a page, if you want to show it. Here's an example:
+Your blog comes with sidebar. The sidebar is not automatically shown. Set `Sidebar` at the top of a page, if you want to show it. Here's an example:
 
 ```
 ---
