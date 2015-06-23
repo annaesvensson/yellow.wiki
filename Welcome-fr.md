@@ -13,6 +13,6 @@ La documentation vous donne plus d'informations sur comment créer des [pages we
 
 Pas grand chose à apprendre
 ---------------------------
-L'installation consiste à dézipper un fichier et vous êtes prêt à commencer. Faites un essai. Si vous devez lire la documentation d'abord, c'est que nous nous sommes trompés. Connectez-vous avec d'autres utilisateurs de Yellow et de trouver de l'aide professionnelle de la [communauté](Yellow-community).
+L'installation consiste à dézipper un fichier et vous êtes prêt à commencer. Faites un essai. Si vous devez lire la documentation d'abord, c'est que nous nous sommes trompés. Entrez en contact avec d'autres utilisateurs de Yellow et trouvez de l'aide professionnelle en provenance de la [communauté](Yellow-community).
 
 [Suivant: Ajouter des pages →](Adding-content-fr)
