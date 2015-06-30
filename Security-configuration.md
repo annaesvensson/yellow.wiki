@@ -6,7 +6,7 @@ Open `system/config/config.ini` and change `webinterfaceServerScheme = https`.
 
 If you are editing your website in a web browser, enable secure connection and your browser communicates over a secure channel ([HTTPS](https://en.wikipedia.org/wiki/HTTP_Secure)). This will protect your login information, for example when using a wireless Internet ([WIFI](https://en.wikipedia.org/wiki/Wi-Fi)).
 
-You need a web server with SSL support and valid certificate.
+You need a web server with TLS support and valid certificate.
 
 ## Safe mode
 
