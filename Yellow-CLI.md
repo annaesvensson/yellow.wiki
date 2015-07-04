@@ -35,4 +35,4 @@ Show software version
 `php yellow.php user email@example.com horsebattery`  
 `php yellow.php version`  
 
-[Next: Yellow community →](Yellow-community)
+[Next: Documentation →](Home)

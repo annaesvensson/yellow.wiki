@@ -38,4 +38,4 @@ Yellow ist kostenlos und Open-Source, erstellt von Menschen die Yellow benutzen.
 * Robin Vannieuwenhuijse, Übersetzung
 * Ufo Vyhuleny, Übersetzung
 
-Hast du Fragen? Nimm Kontakt auf über [GitHub](https://github.com/datenstrom/yellow/issues), [Twitter](https://twitter.com/datenstromse) oder [Email](http://datenstrom.se/contact/).
+[Weiter: Yellow-Anpassung →](Yellow-customisation)

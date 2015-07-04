@@ -36,4 +36,4 @@ Yellow is free and open source, made by the people who use Yellow.
 * Robin Vannieuwenhuijse, translation
 * Ufo Vyhuleny, translation
 
-Do you have questions? Get in touch via [GitHub](https://github.com/datenstrom/yellow/issues), [Twitter](https://twitter.com/datenstromse) or [Email](http://datenstrom.se/contact/).
+[Next: Yellow customisation →](Yellow-customisation)
