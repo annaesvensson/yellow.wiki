@@ -11,7 +11,7 @@ Hier bist du an der richtigen Stelle, wir helfen dir weiter.
 
 ## Mithelfen
 
-Du kannst mithelfen Yellow besser zu machen.
+Du kannst uns mithelfen.
 
 * [Lade Yellow herunter](https://github.com/datenstrom/yellow/archive/master.zip) und erstelle eine Webseite
 * Übersetze die Software in weitere [Sprachen](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
