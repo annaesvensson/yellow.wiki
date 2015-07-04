@@ -23,4 +23,4 @@ Erweiterungen
 -------------
 Die Installation von Yellow kommt nicht mit einer Menge an Funktionen. Man bekommt die wichtigsten Sachen um eine Webseite zu erstellen und kann mehr hinzufügen. Zum Beispiel eine Kontaktseite oder Suche. Es gibt [Plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins) und [Themes](http://demo.datenstrom.se/themes/) zum Herunterladen.
 
-[Weiter: Anleitungen →](Home-de)
+[Weiter: Webseiten erstellen →](How-to-make-a-website)

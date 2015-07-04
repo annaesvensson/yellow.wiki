@@ -21,4 +21,4 @@ Extensions
 ----------
 The installation of Yellow doesn't come with a lot of features. You get the most important things to build a website and can add more. For example a contact page or search. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins) and [themes](http://demo.datenstrom.se/themes/) you can download.
 
-[Next: Tutorials →](Home)
+[Next: How to make a website →](How-to-make-a-website)

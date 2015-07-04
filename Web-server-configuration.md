@@ -89,4 +89,4 @@ server {
 * **Static pages**: Web pages can be served without CMS
 * **No database**: Everything is just files and folders.
 
-[Next: Developers →](Home)
+[Next: Yellow community →](Yellow-community)
