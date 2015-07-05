@@ -28,6 +28,7 @@ Yellow ist kostenlos und Open-Source, erstellt von Menschen die Yellow benutzen.
 * David Fehrmann, Core
 * Diogo Costa, Übersetzung
 * Dominik Wilkowski, Feedback
+* Gwan-Sik Eom, Übersetzung
 * Hyson Lee, Übersetzung
 * Jimmy Ofisia, Übersetzung
 * Juh Nibreh, Übersetzung
