@@ -9,9 +9,8 @@ You've come to the right place, we're here to help.
 
 ## How to contribute
 
-You can help us, if you like.
+You can help us, contributions are more than welcome.
 
-* [Download Yellow](https://github.com/datenstrom/yellow/archive/master.zip) and make a website
 * Translate the software into more [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
 * Find something that's missing and add more [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * Design a beautiful website and add more [themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
