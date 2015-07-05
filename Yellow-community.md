@@ -26,6 +26,7 @@ Yellow is free and open source, made by the people who use Yellow.
 * David Fehrmann, core
 * Diogo Costa, translation
 * Dominik Wilkowski, feedback
+* Gwan-Sik Eom, translation
 * Hyson Lee, translation
 * Jimmy Ofisia, translation
 * Juh Nibreh, translation
