@@ -5,7 +5,7 @@ Connect with other Yellow users.
 You've come to the right place, we're here to help.
 
 * [Discus problems and solutions](https://github.com/datenstrom/yellow/issues)
-* [Contact on Twitter](https://twitter.com/datenstromse) 
+* [Contact via Twitter](https://twitter.com/datenstromse) 
 * [Contact a human](http://datenstrom.se/contact/)
 
 ## How to contribute
