@@ -7,6 +7,7 @@ Tausche dich mit anderen Yellow-Benutzern aus.
 Hier bist du an der richtigen Stelle, wir helfen dir weiter.
 
 * [Diskutiere Probleme und Lösungen](https://github.com/datenstrom/yellow/issues)
+* [Frage auf Twitter](https://twitter.com/datenstromse)
 * [Frage eine Kontaktperson](http://datenstrom.se/contact/)
 
 ## Mithelfen
@@ -16,7 +17,7 @@ Du kannst uns helfen, Unterstützung ist immer willkommen.
 * Übersetze die Software in weitere [Sprachen](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
 * Finde etwas das fehlt und erstelle weitere [Plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * Designe ein schöne Webseite und erstelle weitere [Themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
-* Erzähle anderen von Yellow, schreibe oder [tweete über Yellow](https://twitter.com/datenstromse)
+* Erzähle anderen von Yellow, [schreibe über Yellow](https://twitter.com/datenstromse)
 
 ## Vielen Dank
 
