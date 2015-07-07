@@ -6,7 +6,7 @@ Tausche dich mit anderen Yellow-Benutzern aus.
 
 Hier bist du an der richtigen Stelle, wir helfen dir weiter.
 
-* [Diskutiere Probleme und Lösungen](https://github.com/datenstrom/yellow/issues)
+* [Diskutiere Fehler und Lösungen](https://github.com/datenstrom/yellow/issues)
 * [Frage auf Twitter](https://twitter.com/datenstromse)
 * [Frage eine Kontaktperson](http://datenstrom.se/contact/)
 
