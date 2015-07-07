@@ -20,6 +20,7 @@ You can help us, contributions are always welcome.
 
 Yellow is free and open source, made by the people who use Yellow.
 
+* Alexander Schäferdiek, extensions
 * Сергей Ворон, translation
 * Daniel Schmid, feedback
 * David Garcia, translation
