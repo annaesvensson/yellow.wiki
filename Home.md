@@ -32,4 +32,4 @@ Yellow is for people who make websites. [Visit the Yellow website](http://datens
 * [Yellow API](Yellow-API)
 * [Yellow CLI](Yellow-CLI)
 
-Do you have questions? Get in touch via [GitHub](https://github.com/datenstrom/yellow/issues), [Twitter](https://twitter.com/datenstromse) or [Email](http://datenstrom.se/contact/).
+Do you have questions? We're here to help. [Get support](Yellow-community).
