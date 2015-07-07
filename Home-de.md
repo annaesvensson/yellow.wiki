@@ -32,4 +32,4 @@ Yellow ist für Menschen die Webseiten machen. [Besuche die Yellow-Webseite](htt
 * [Yellow-API](Yellow-API)
 * [Yellow-CLI](Yellow-CLI)
 
-Hast du Fragen? wir helfen dir weiter. [Support finden](Yellow-community-de).
+Hast du Fragen? Wir helfen dir weiter. [Support finden](Yellow-community-de).
