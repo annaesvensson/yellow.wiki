@@ -32,4 +32,4 @@ Yellow est fait pour les gens qui font des sites web. [Visitez le site officiel 
 * [Interface de programmation (API)](Yellow-API)
 * [Interface en ligne de commande (CLI)](Yellow-CLI)
 
-Vous avez des questions? Entrez en contact via [GitHub](https://github.com/datenstrom/yellow/issues), [Twitter](https://twitter.com/datenstromse) ou [Email](http://datenstrom.se/contact/).
+Vous avez des questions? Nous sommes là pour vous aider. [Obtenir de l'aide](Yellow-community).
