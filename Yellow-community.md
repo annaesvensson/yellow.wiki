@@ -5,6 +5,7 @@ Connect with other Yellow users.
 You've come to the right place, we're here to help.
 
 * [Discus problems and solutions](https://github.com/datenstrom/yellow/issues)
+* [Contact on Twitter](https://twitter.com/datenstromse) 
 * [Contact a human](http://datenstrom.se/contact/)
 
 ## How to contribute
@@ -14,7 +15,7 @@ You can help us, contributions are always welcome.
 * Translate the software into more [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
 * Find something that's missing and add more [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * Design a beautiful website and add more [themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
-* Tell others about Yellow, write or [tweet about Yellow](https://twitter.com/datenstromse)
+* Tell others about Yellow, [write about Yellow](https://twitter.com/datenstromse)
 
 ## Thank you
 
