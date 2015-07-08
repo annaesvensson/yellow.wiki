@@ -8,7 +8,7 @@ Hier bist du an der richtigen Stelle, wir helfen dir weiter.
 
 * [Diskutiere Fehler und Lösungen](https://github.com/datenstrom/yellow/issues)
 * [Frage auf Twitter](https://twitter.com/datenstromse)
-* [Frage eine Kontaktperson](http://datenstrom.se/contact/)
+* [Frage einen Menschen](http://datenstrom.se/contact/)
 
 ## Mithelfen
 
@@ -38,5 +38,9 @@ Yellow ist kostenlos und Open-Source, erstellt von Menschen die Yellow benutzen.
 * Mark Seuffert, Core
 * Robin Vannieuwenhuijse, Übersetzung
 * Ufo Vyhuleny, Übersetzung
+
+## Status 
+
+[![Build Status](https://travis-ci.org/datenstrom/yellow.svg?branch=master)](https://travis-ci.org/datenstrom/yellow)
 
 [Weiter: Yellow-Anpassung →](Yellow-customisation)
