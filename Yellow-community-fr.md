@@ -17,7 +17,7 @@ Vous pouvez nous aider, toute contribution est la bienvenue
 
 * Traduire le logiciel dans d'autres [langues](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
 * Trouver quelque chose qui manque et créer plus de [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
-* Concevoir un beau site et de créer plus de [thèmes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
+* Concevoir un beau site et créer plus de [thèmes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
 * Parler de Yellow [autour de vous](https://twitter.com/datenstromse)
 
 ## Remerciements
