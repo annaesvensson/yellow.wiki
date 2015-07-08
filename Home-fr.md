@@ -27,9 +27,9 @@ Yellow est fait pour les gens qui font des sites web. [Visitez le site officiel 
 
 ## Développeurs
 
-* [Yellow communauté](Yellow-community)
+* [Yellow communauté](Yellow-community-fr)
 * [Personnalisation de Yellow](Yellow-customisation)
 * [Interface de programmation (API)](Yellow-API)
 * [Interface en ligne de commande (CLI)](Yellow-CLI)
 
-Vous avez des questions? Nous sommes là pour vous aider. [Obtenir de l'aide](Yellow-community).
+Vous avez des questions? Nous sommes là pour vous aider. [Obtenir de l'aide](Yellow-community-fr).
