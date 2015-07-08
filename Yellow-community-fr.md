@@ -40,4 +40,8 @@ Yellow est libre et open source, créé par les gens qui utilisent Yellow
 * Robin Vannieuwenhuijse, traduction
 * Ufo Vyhuleny, translation
 
-[Next: Yellow customisation →](Yellow-customisation)
+## Statut
+
+[![Build Status](https://travis-ci.org/datenstrom/yellow.svg?branch=master)](https://travis-ci.org/datenstrom/yellow)
+
+[Suivant: Personnalisation de Yellow →](Yellow-customisation)
