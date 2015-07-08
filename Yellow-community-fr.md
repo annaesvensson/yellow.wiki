@@ -1,0 +1,43 @@
+Communauté Yellow
+================
+
+Entrez en contact avec d'autres utilisateurs de Yellow
+
+## Comment obtenir de l'aide
+
+Vous êtes au bon endroit, nous sommes là pour vous aider
+
+* [Discuter des bugs et trouver des solutions](https://github.com/datenstrom/yellow/issues)
+* [Suivre sur Twitter](https://twitter.com/datenstromse)
+* [Interroger un humain](http://datenstrom.se/contact/)
+
+## Comment contribuer
+
+Vous pouvez nous aider, toute contribution est la bienvenue
+
+* Traduire le logiciel dans d'autres [langues](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
+* Trouver quelque chose qui manque et créer plus de [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
+* Concevoir un beau site et de créer plus de [thèmes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
+* Parler de Yellow [autour de vous](https://twitter.com/datenstromse)
+
+## Remerciements
+
+Yellow est libre et open source, créé par les gens qui utilisent Yellow
+
+* Alexander Schäferdiek, extensions
+* Сергей Ворон, traduction
+* Daniel Schmid, feedback
+* David Garcia, traduction
+* David Fehrmann, core
+* Diogo Costa, traduction
+* Dominik Wilkowski, feedback
+* Gwan-Sik Eom, traduction
+* Hyson Lee, traduction
+* Jimmy Ofisia, traduction
+* Juh Nibreh, traduction
+* Luca Lischetti, traduction
+* Mark Seuffert, core
+* Robin Vannieuwenhuijse, traduction
+* Ufo Vyhuleny, translation
+
+[Next: Yellow customisation →](Yellow-customisation)
