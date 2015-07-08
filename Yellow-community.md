@@ -37,4 +37,8 @@ Yellow is free and open source, made by the people who use Yellow.
 * Robin Vannieuwenhuijse, translation
 * Ufo Vyhuleny, translation
 
+## Status 
+
+[![Build Status](https://travis-ci.org/datenstrom/yellow.svg?branch=master)](https://travis-ci.org/datenstrom/yellow)
+
 [Next: Yellow customisation →](Yellow-customisation)
