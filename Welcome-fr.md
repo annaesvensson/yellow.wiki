@@ -8,7 +8,7 @@ Amusant à utiliser
 
 Uniquement des fichiers et des dossiers
 ---------------------------------------
-Éditez vos fichiers sur votre ordinateur. Vous n'avez pas besoin d'apprendre à utiliser un nouveau logiciel, prenez celui que vous avez déjà. Vous pouvez tout changer dans le gestionnaire de fichiers.
+Éditez votre site web sur votre ordinateur. Vous n'avez pas besoin d'apprendre à utiliser un nouveau logiciel, prenez celui que vous avez déjà. Vous pouvez tout changer dans le gestionnaire de fichiers.
 La documentation vous donne plus d'informations sur comment créer des [pages web](How-to-make-a-website), des [blog](How-to-make-a-blog) et des [wikis](How-to-make-a-wiki). Yellow est ce qu'on appelle un flat-file CMS.
 
 Pas grand chose à apprendre

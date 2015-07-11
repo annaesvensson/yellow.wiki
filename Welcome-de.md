@@ -8,7 +8,7 @@ Bearbeite deine Webseite im Webbrowser. Klicke auf den [Edit-Link](http://demo.d
 
 Nur Dateien und Verzeichnisse
 -----------------------------
-Bearbeite Dateien auf deinem Computer. Du musst keine neue Software erlernen, nimm einfach was du bereits hast. Du kannst alles im Dateimanager verändern. Die Dokumentation gibt dir weitere Informationen wie man kleine [Webseiten](How-to-make-a-website), [Blogs](How-to-make-a-blog) und [Wikis](How-to-make-a-wiki) erstellt. Yellow ist ein sogenanntes Flat-File-CMS.
+Bearbeite deine Webseite auf deinem Computer. Du musst keine neue Software erlernen, nimm einfach was du bereits hast. Du kannst alles im Dateimanager verändern. Die Dokumentation gibt dir weitere Informationen wie man kleine [Webseiten](How-to-make-a-website), [Blogs](How-to-make-a-blog) und [Wikis](How-to-make-a-wiki) erstellt. Yellow ist ein sogenanntes Flat-File-CMS.
 
 Nicht viel zu lernen
 --------------------
