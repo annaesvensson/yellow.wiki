@@ -16,6 +16,7 @@ You can help us, contributions are always welcome.
 * Find something that's missing and add more [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * Design a beautiful website and add more [themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
 * Tell others about Yellow, [write about Yellow](https://twitter.com/datenstromse)
+* Support our work and [donate Bitcoin](http://datenstrom.se/contact/donation)
 
 ## Thank you
 
