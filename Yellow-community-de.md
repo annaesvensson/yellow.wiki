@@ -18,6 +18,7 @@ Du kannst uns helfen, Unterstützung ist immer willkommen.
 * Finde etwas das fehlt und erstelle weitere [Plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * Designe ein schöne Webseite und erstelle weitere [Themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
 * Erzähle anderen von Yellow, [schreibe über Yellow](https://twitter.com/datenstromse)
+* Unterstütze unsere Arbeit und [spende Bitcoin](http://datenstrom.se/contact/donation)
 
 ## Vielen Dank
 
