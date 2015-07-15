@@ -15,10 +15,11 @@ Vous êtes au bon endroit, nous sommes là pour vous aider
 
 Vous pouvez nous aider, toute contribution est la bienvenue
 
+* [Parler de Yellow autour de vous](https://twitter.com/datenstromse)
 * Traduire le logiciel dans d'autres [langues](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
 * Trouver quelque chose qui manque et créer plus de [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * Concevoir un beau site et créer plus de [thèmes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
-* Parler de Yellow [autour de vous](https://twitter.com/datenstromse)
+* Soutenez notre travail et [faire un don Bitcoin](http://datenstrom.se/contact/donation)
 
 ## Remerciements
 
