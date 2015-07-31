@@ -40,6 +40,7 @@ Yellow is free and open source, made by the people who use Yellow.
 
 ## Status 
 
-[![Build Status](https://travis-ci.org/datenstrom/yellow.svg?branch=master)](https://travis-ci.org/datenstrom/yellow)
+[![Build Status](https://travis-ci.org/datenstrom/yellow.svg?branch=master)](https://travis-ci.org/datenstrom/yellow) 
+[![Issues](https://img.shields.io/github/issues/datenstrom/yellow.svg)](https://github.com/datenstrom/yellow/issues)
 
 [Next: Yellow customisation →](Yellow-customisation)
