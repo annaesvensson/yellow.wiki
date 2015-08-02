@@ -341,6 +341,14 @@ Handle command help
 
 Debugging
 ---------
+Add the debug shortcut to a page to see information about Yellow:
+
+`[debug]` = software version  
+`[debug content]` = content configuration  
+`[debug server]` = server configuration  
+
+If you want to see more information enable the debug mode.
+
 Open `system/core/core.php` and change first line to `<?php define("DEBUG", 1);`
 ```
 Yellow::sendPage Content-Type: text/html; charset=UTF-8
