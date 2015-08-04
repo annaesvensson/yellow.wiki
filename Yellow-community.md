@@ -14,7 +14,7 @@ You can help us, contributions are always welcome.
 
 * [Tell others about Yellow](https://voat.co/v/yellow)
 * [Translate the software into more languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
-* [Find something that's missing and add more plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
+* [Develop a useful feature and add more plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * [Design a beautiful website and add more themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
 * [Support our work with Bitcoin](http://datenstrom.se/contact/donation)
 
