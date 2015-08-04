@@ -1,7 +1,7 @@
 Here's how to set up a website with static pages.
 
 ## Individual pages
-You can build static pages from [command line](https://github.com/datenstrom/yellow/wiki/Yellow-CLI). Open file `system/config/config.ini` and configure `serverScheme`, `serverName` and `serverBase`. You can see the current setting by adding a `[debug server]` shortcut to a page.
+You can build static pages from [command line](https://github.com/datenstrom/yellow/wiki/Yellow-CLI). Open file `system/config/config.ini` and configure `serverScheme`, `serverName` and `serverBase`. You can see the current settings by adding a `[debug server]` shortcut to a page.
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.
@@ -10,7 +10,7 @@ You can build static pages from [command line](https://github.com/datenstrom/yel
 This will add a static page to the cache. You can add more files to the cache. Here's another example: `php yellow.php build cache /blog/blog-example`. To clean the cache type the following line: `php yellow.php clean`.
 
 ## Static website
-You can turn Yellow into a static site generator. Open file `system/config/config.ini` and configure `serverScheme`, `serverName` and `serverBase`. You can see the current setting by adding a `[debug server]` shortcut to a page.
+You can turn Yellow into a static site generator. Open file `system/config/config.ini` and configure `serverScheme`, `serverName` and `serverBase`. You can see the current settings by adding a `[debug server]` shortcut to a page.
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.
