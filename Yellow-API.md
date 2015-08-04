@@ -341,14 +341,6 @@ Handle command help
 
 Debugging
 ---------
-Add the debug shortcut to a page to see information about Yellow:
-
-`[debug]` = software version  
-`[debug content]` = content configuration  
-`[debug server]` = server configuration  
-
-If you want to see more information enable the debug mode.
-
 Open `system/core/core.php` and change first line to `<?php define("DEBUG", 1);`
 ```
 Yellow::sendPage Content-Type: text/html; charset=UTF-8
@@ -360,7 +352,7 @@ Yellow::request status:200 location:/blog/
 Yellow::request time:19 ms
 ```
 
-Get even more information by increasing debug level to `<?php define("DEBUG", 2);`
+Get file system information by increasing debug level to `<?php define("DEBUG", 2);`
 ```
 YellowConfig::load file:system/config/config.ini
 YellowText::load file:system/config/language-en.ini
@@ -375,11 +367,23 @@ YellowLookup::findLocationFromFile /blog/made-for-people <- content/2-blog/2013-
 YellowLookup::findLocationFromFile /blog/fika-is-good-for-you <- content/2-blog/2013-06-01-fika-is-good-for-you.txt
 ```
 
-The following debug levels are available:
+Get maximum information by increasing debug level to `<?php define("DEBUG", 3);`
+```
+Yellow 0.5.1, PHP 5.5.24, Apache/2.4.10 Darwin
+YellowConfig::load file:system/config/config.ini
+YellowConfig::load key:sitename Yellow
+YellowConfig::load key:author Yellow
+YellowConfig::load key:language en
+...
+```
 
-1 = request information  
-2 = file and location information  
-3 = content and configuration  
-4 = everything  
+You can also show debug information by adding a `[debug]` shortcut to a page:
+
+`[debug]` for software version  
+`[debug CONFIG]` for configuration settings 
+
+The following argument is available:
+
+`CONFIG` = configuration from file `system/config/config.ini`  
 
 [Next: Yellow CLI →](Yellow-CLI)
