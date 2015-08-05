@@ -35,10 +35,4 @@ Making a list:
     * item two
     * item three
 
-Making a link:
-
-    [Home](/)
-    [About](/about/)
-    [Yellow](http://datenstrom.se/yellow)
-
 [Next: Adding media →](Adding-media)
