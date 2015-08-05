@@ -29,7 +29,7 @@ Show software version
 
 The following arguments are available:
 
-`DIRECTORY` = directory to save pages  
+`DIRECTORY` = directory name  
 `LOCATION` = location of page  
 `DAYS ` = number of days  
 `FILENAME` = logfile name  
