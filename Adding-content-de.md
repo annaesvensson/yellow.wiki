@@ -37,10 +37,4 @@ Eine Liste erstellen:
     * Punkt zwei
     * Punkt drei
 
-Einen Link erstellen:
-
-    [Home](/)
-    [About](/about/)
-    [Yellow](http://datenstrom.se/yellow)
-
 [Weiter: Medien hinzufügen →](Adding-media-de)
