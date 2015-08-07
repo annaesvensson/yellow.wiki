@@ -6,7 +6,6 @@
 
 #### Documentation
 
-* [Welcome](Welcome)
 * [Adding content](Adding-content)
 * [Adding media](Adding-media)
 * [Changing settings](Changing-settings)
