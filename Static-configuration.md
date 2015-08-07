@@ -22,7 +22,7 @@ This will build a complete, static website in folder `/var/www/website`. A stati
 * **High performance**: Fast, especially under high load
 * **Hosting friendly:** You can host your website anywhere
 * **Publishing friendly:** You can create snapshots of your website
-* **No software updates**: You can run your website without a CMS
+* **No software updates**: You can run your website without CMS
 * **No database**: Everything is just files and folders.
 
 [Next: Web server configuration →](Web-server-configuration)
