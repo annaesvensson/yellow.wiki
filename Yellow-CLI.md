@@ -41,7 +41,7 @@ The following arguments are available:
 
 ## Example
 
-Using the command line interface, different commands:
+Using the command line interface:
 
 `php yellow.php`  
 `php yellow.php build`  
