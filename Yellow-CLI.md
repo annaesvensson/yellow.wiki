@@ -27,7 +27,7 @@ Create or update [user account](How-to-add-a-user-account)
 **php yellow.php version**  
 Show software version
 
-The following arguments are available:
+The following arguments are available, all arguments in brackets are optional:
 
 `DIRECTORY` = directory name  
 `LOCATION` = location of page  
