@@ -6,7 +6,6 @@ Yellow is for people who make websites. [Visit the Yellow website](http://datens
 
 ## Getting started
 
-* [Welcome](Welcome)
 * [Adding content](Adding-content)
 * [Adding media](Adding-media)
 * [Changing settings](Changing-settings)
