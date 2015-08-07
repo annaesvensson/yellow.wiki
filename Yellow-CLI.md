@@ -40,6 +40,9 @@ The following arguments are available:
 `HOME` = user's home page  
 
 ## Example
+
+Using the command line interface, different commands:
+
 `php yellow.php`  
 `php yellow.php build`  
 `php yellow.php clean`  
