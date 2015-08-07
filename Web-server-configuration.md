@@ -87,7 +87,7 @@ server {
 ## Web server features
 * **Dynamic pages**: Web pages are created when needed
 * **Static pages**: Web pages can be served without CMS
-* **Search friendly**: Web pages supports search engines and clean-URLs
+* **Search friendly**: Web pages support search engines and clean-URLs
 * **No database**: Everything is just files and folders.
 
 [Next: Yellow community →](Yellow-community)
