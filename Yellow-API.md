@@ -380,9 +380,7 @@ YellowConfig::load key:language en
 You can also show debug information by adding a `[debug]` shortcut to a page:
 
 `[debug]` for software version  
-`[debug CONFIG]` for configuration settings 
-
-The following argument is available:
+`[debug CONFIG]` for configuration settings  
 
 `CONFIG` = configuration from file `system/config/config.ini`  
 
