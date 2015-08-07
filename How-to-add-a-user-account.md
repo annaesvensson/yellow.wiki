@@ -16,7 +16,7 @@ You can add a user account from the [command line](https://github.com/datenstrom
 3. Type the following line: `php yellow.php user email@example.com horsebattery`  
 4. Now you can login with `email@example.com` and password `horsebattery`.
 
-All users are stored in file `system/config/user.ini`. The configuration file uses the format `Email, password hash, name, language, home`. Most entries should be self-explaining, the password is stored as bcrypt hash, at the end is the user's home page.
+All users are stored in file `system/config/user.ini`. The configuration file uses the format `email, password hash, name, language, home`. Most entries should be self-explaining, the password is stored as bcrypt hash, at the end is the user's home page.
 
 Check out an [example configuration](https://github.com/datenstrom/yellow-demo/blob/master/system/config/user.ini) from the Yellow demo.
 
