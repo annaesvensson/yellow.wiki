@@ -28,6 +28,5 @@ Yellow ist für Menschen die Webseiten machen. [Besuche die Yellow-Webseite](htt
 * [Yellow-Community](Yellow-community-de) 
 * [Yellow-Anpassung](Yellow-customisation)
 * [Yellow-API](Yellow-API)
-* [Yellow-CLI](Yellow-CLI)
 
 Hast du Fragen? Wir helfen dir weiter. [Support finden](Yellow-community-de).
