@@ -101,7 +101,7 @@ You can create a cache from the [command line](https://github.com/datenstrom/yel
 2. Go to your Yellow installation, where the yellow.php is.
 3. Type the following line: `php yellow.php build cache`
 
-This will build a cache with all static pages. You can add individual files to the cache. Here's another example: `php yellow.php build cache /blog/blog-example`. To clean the cache type the following line: `php yellow.php clean`.
+This will build a cache with all static pages. You can also add individual files to the cache. Here's another example: `php yellow.php build cache /blog/blog-example`. To clean the cache type the following line: `php yellow.php clean`.
 
 ## Web server features
 * **Dynamic pages**: Web pages are created when needed
