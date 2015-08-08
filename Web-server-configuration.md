@@ -95,7 +95,7 @@ You can turn Yellow into a static site generator. Open file `system/config/confi
 This will build a complete, static website in folder `/var/www/website`. A static website doesn't need a Yellow installation anymore. Most websites, blogs and wikis can be made this way. Upload the folder to your web hosting and build a new version when needed.
 
 ## Caching pages
-You can tell Yellow to cache pages. Open file `system/config/config.ini` and configure `serverScheme`, `serverName` and `serverBase`. You can see the current settings by adding a `[debug server]` shortcut to a page.
+You can tell Yellow to cache individual pages. Open file `system/config/config.ini` and configure `serverScheme`, `serverName` and `serverBase`. You can see the current settings by adding a `[debug server]` shortcut to a page.
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.
