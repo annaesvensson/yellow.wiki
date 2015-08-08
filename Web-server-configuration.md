@@ -83,7 +83,6 @@ server {
     }
 }
 ```
-Here's how to set up a website with static pages.
 
 ## Static pages
 You can create pages from the [command line](https://github.com/datenstrom/yellow/wiki/Yellow-CLI). Open file `system/config/config.ini` and configure `serverScheme`, `serverName` and `serverBase`. You can see the current settings by adding a `[debug server]` shortcut to a page.
