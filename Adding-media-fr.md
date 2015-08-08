@@ -22,13 +22,9 @@ Le [plugin image](https://github.com/datenstrom/yellow-extensions/tree/master/pl
 `[image icon.png]` affiche l'image `http://website/images/icon.png`  
 `[image picture.jpg]` affiche l'image `http://website/images/picture.jpg`  
 
-Ajouter du style:
+Images de différentes tailles:
 
-    [image picture.jpg Picture left]
-    [image picture.jpg Picture right]
-
-Tailles différentes:
-
+    [image picture.jpg Picture - 64 64]
     [image picture.jpg Picture - 320 200]
     [image picture.jpg Picture - 50%]
 
@@ -44,11 +40,13 @@ Vous pouvez utiliser le [plugin Youtube](https://github.com/datenstrom/yellow-ex
 Insérer une vidéo Youtube:
 
     [youtube fhs55HEl-Gc]
+    [youtube fhs55HEl-Gc left 200 112]
     [youtube fhs55HEl-Gc right 200 112]
 
 Insérer une vidéo Vimeo:
 
     [vimeo 13387502]
+    [vimeo 13387502 left 200 112]
     [vimeo 13387502 right 200 112]
 
 [Suivant: Modifier les paramètres →](Changing-settings-fr)
