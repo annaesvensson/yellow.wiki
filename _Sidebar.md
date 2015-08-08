@@ -28,4 +28,3 @@
 * [Yellow community](Yellow-community)
 * [Yellow customisation](Yellow-customisation)
 * [Yellow API](Yellow-API)
-* [Yellow CLI](Yellow-CLI)
