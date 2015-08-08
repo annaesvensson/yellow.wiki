@@ -425,4 +425,4 @@ The following arguments are available, all arguments in brackets are optional:
 `LANGUAGE` = user's language  
 `HOME` = user's home page  
 
-[Next: Yellow CLI →](Yellow-CLI)
+[Next: Yellow documentation →](Home)
