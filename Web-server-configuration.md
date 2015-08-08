@@ -106,8 +106,8 @@ This will add a static page to the cache. You can add more files to the cache. H
 ## Web server features
 * **Dynamic pages**: Web pages are created when needed
 * **Static pages**: Web pages can be served without CMS
+* **High performance**: Web pages can be served from a cache
 * **Hosting friendly:** You can host your website anywhere
-* **Publishing friendly:** You can create snapshots of your website
 * **No database**: Everything is just files and folders.
 
 [Next: Yellow community →](Yellow-community)
