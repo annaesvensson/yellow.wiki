@@ -21,7 +21,6 @@
 
 * [Language configuration](Language-configuration)
 * [Security configuration](Security-configuration)
-* [Static configuration](Static-configuration)
 * [Web server configuration](Web-server-configuration)
 
 #### Developers
