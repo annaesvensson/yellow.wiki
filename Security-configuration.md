@@ -23,4 +23,4 @@ You can test the safe mode in the [Yellow demo](http://demo.datenstrom.se/).
 * **Secure login**: Passwords are stored with bcrypt per default 
 * **No default login**: For your own security there's no default user account
 
-[Next: Static configuration →](Static-configuration)
+[Next: Web server configuration →](Web-server-configuration)
