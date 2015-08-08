@@ -399,10 +399,10 @@ php yellow.php version
 Show available commands
 
 **php yellow.php build [DIRECTORY LOCATION]**  
-Build [static pages](Static-configuration)
+Build [static pages](Web-server-configuration#static-pages)
 
 **php yellow.php clean [DIRECTORY LOCATION]**  
-Clean [static pages](Static-configuration)
+Clean [static pages](Web-server-configuration#static-pages)
 
 **php yellow.php stats [DAYS FILENAME]**  
 Create statistics with the [stats plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/stats)
@@ -413,7 +413,7 @@ Create user account
 **php yellow.php version**  
 Show software version
 
-The following arguments are available, all arguments in brackets are optional:
+The following arguments are available:
 
 `DIRECTORY` = directory name  
 `LOCATION` = location of page  
