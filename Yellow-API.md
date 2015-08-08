@@ -11,8 +11,8 @@ The following objects are available:
 [$yellow->config](#yellow-config) gives access to configuration  
 [$yellow->text](#yellow-text) gives access to text strings  
 
-Read more about [meta data](#meta-data), [dates](#dates), 
-[events](#events), [debugging](#debugging), [command line](#command-line).
+Read more about [events](#events), [debugging](#debugging), [meta data](#meta-data), [date formats](#data-formats), 
+[command line](#command-line).
 
 Yellow page
 -----------
@@ -25,7 +25,7 @@ Return page [meta data](#meta-data)
 Return page [meta data](#meta-data), HTML encoded  
 
 **$yellow->page->getDate($key, $dateFormat = "")**  
-Return page [meta data](#meta-data) as [language specific date](#dates)  
+Return page [meta data](#meta-data) as [language specific date](#date-formats)  
 
 **$yellow->page->getContent($rawFormat = false)**  
 Return page content, HTML encoded or raw format
@@ -252,55 +252,6 @@ Check if language exists
 **$yellow->text->isExisting($key, $language = "")**  
 Check if text string exists
 
-Meta data
----------
-The following settings are available:
-
-`title` = page title  
-`titleContent` = page title shown in content  
-`titleNavigation` = page title shown in navigation  
-`titleHeader` = page title used in header  
-`description` = page description  
-`keywords` = page keyword(s), comma separated  
-`author` = page author(s), comma separated  
-`language` = page language  
-`theme` = page theme  
-`template` = page template  
-`modified` = page modification date, [YYYY-MM-DD](#dates) format  
-`published` = page publication date, [YYYY-MM-DD](#dates) format  
-`tag` = page tag(s) for categorisation, comma separated  
-`status` = page status for workflow  
-`sidebar` = page sidebar  
-`navigation` = page navigation  
-`redirect` = new location or URL  
-`robots` = robots meta data used in header  
-`sitename` = sitename used in header and footer  
-`parser` = parser for text files  
-
-The following settings are available for media files:
-
-`type` = file extension  
-`modified` = file modification date, [YYYY-MM-DD](#dates) format  
-
-The following settings are available for all:
-
-`pageRead` = URL for reading page  
-`pageEdit` = URL for editing page  
-`pageError` = description for error page  
-`pageFile` = file name of related page  
-
-Dates
------
-The following date formats are available: 
-
-`YYYY-MM-DD` = date starting with the year, e.g. `2013-04-07`  
-`YYYY-MM-DD HH:MM:SS` = date and time, e.g. `2013-04-07 11:30:00`  
-
-When dates are displayed they are converted to a language specific date:
-
-`dateFormatShort` = short date, e.g. `April 2013`  
-`dateFormatMedium` = medium date, e.g. `2013-04-07` or `07.04.2013`  
-`dateFormatLong` = long date, e.g. `2013-04-07 11:30`   
 
 Events
 ------
@@ -382,6 +333,56 @@ You can also add a `[debug]` shortcut to a page. Here's an example:
 `[debug]` for software version  
 `[debug content]` for content configuration settings  
 `[debug server]` for server configuration settings  
+
+Meta data
+---------
+The following settings are available:
+
+`title` = page title  
+`titleContent` = page title shown in content  
+`titleNavigation` = page title shown in navigation  
+`titleHeader` = page title used in header  
+`description` = page description  
+`keywords` = page keyword(s), comma separated  
+`author` = page author(s), comma separated  
+`language` = page language  
+`theme` = page theme  
+`template` = page template  
+`modified` = page modification date, [YYYY-MM-DD](#date-formats) format  
+`published` = page publication date, [YYYY-MM-DD](#date-formats) format  
+`tag` = page tag(s) for categorisation, comma separated  
+`status` = page status for workflow  
+`sidebar` = page sidebar  
+`navigation` = page navigation  
+`redirect` = new location or URL  
+`robots` = robots meta data used in header  
+`sitename` = sitename used in header and footer  
+`parser` = parser for text files  
+
+The following settings are available for media files:
+
+`type` = file extension  
+`modified` = file modification date, [YYYY-MM-DD](#date-formats) format  
+
+The following settings are available for all:
+
+`pageRead` = URL for reading page  
+`pageEdit` = URL for editing page  
+`pageError` = description for error page  
+`pageFile` = file name of related page  
+
+Date formats
+------------
+The following date formats are available: 
+
+`YYYY-MM-DD` = date starting with the year, e.g. `2013-04-07`  
+`YYYY-MM-DD HH:MM:SS` = date and time, e.g. `2013-04-07 11:30:00`  
+
+When dates are displayed they are converted to a language specific date:
+
+`dateFormatShort` = short date, e.g. `April 2013`  
+`dateFormatMedium` = medium date, e.g. `2013-04-07` or `07.04.2013`  
+`dateFormatLong` = long date, e.g. `2013-04-07 11:30`   
 
 Command line
 ------------
