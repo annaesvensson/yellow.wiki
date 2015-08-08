@@ -28,6 +28,5 @@ Yellow is for people who make websites. [Visit the Yellow website](http://datens
 * [Yellow community](Yellow-community)
 * [Yellow customisation](Yellow-customisation)
 * [Yellow API](Yellow-API)
-* [Yellow CLI](Yellow-CLI)
 
 Do you have questions? We're here to help. [Get support](Yellow-community).
