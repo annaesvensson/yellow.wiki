@@ -12,7 +12,7 @@ You need a web server with TLS/SSL support and valid certificate.
 
 Open `system/config/config.ini` and change `parserSafeMode = 1`.
 
-If you have more than one person editing a website, enable safe mode and only Markdown is possible for text formatting. It helps to protect your website from cross site scripting ([XSS](https://en.wikipedia.org/wiki/Cross-site_scripting)), but it also disables  [HTML](http://en.wikipedia.org/wiki/HTML) and [JavaScript](http://en.wikipedia.org/wiki/JavaScript) in content files. For example to prevent `<script>alert('hello')</script>` in content files. 
+If you have more than one person editing a website, enable safe mode and only Markdown is possible for text formatting. It helps to protect your website from cross site scripting ([XSS](https://en.wikipedia.org/wiki/Cross-site_scripting)), but it also disables  [HTML](http://en.wikipedia.org/wiki/HTML) and [JavaScript](http://en.wikipedia.org/wiki/JavaScript) in content files.
 
 You can test the safe mode in the [Yellow demo](http://demo.datenstrom.se/).
 
