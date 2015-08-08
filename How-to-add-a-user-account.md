@@ -9,7 +9,7 @@ You can create a user account online:
 
 ## Adding user via command line
 
-You can add a user account from the [command line](https://github.com/datenstrom/yellow/wiki/Yellow-CLI):
+You can add a user account from the [command line](Yellow-API#command-line):
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.
