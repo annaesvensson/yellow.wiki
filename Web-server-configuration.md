@@ -99,14 +99,14 @@ You can cache pages from the [command line](https://github.com/datenstrom/yellow
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.
-3. Type the following line: `php yellow.php build cache /`
+3. Type the following line: `php yellow.php build cache`
 
-This will add a static page to the cache. You can add more files to the cache. Here's another example: `php yellow.php build cache /blog/blog-example`. To clean the cache type the following line: `php yellow.php clean`.
+This will add all static pages to the cache. You can add individual files to the cache. Here's another example: `php yellow.php build cache /blog/blog-example`. To clean the cache type the following line: `php yellow.php clean`.
 
 ## Web server features
 * **Dynamic pages**: Web pages are created when needed
 * **Static pages**: Web pages can be served without CMS
-* **High performance**: Web pages can be served from a cache
+* **High performance**: Web pages can be served from cache
 * **Hosting friendly:** You can host your website anywhere
 * **No database**: Everything is just files and folders.
 
