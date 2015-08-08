@@ -20,17 +20,11 @@ Yellow has no built-in image resize, but there's the [image plugin](https://gith
 `[image icon.png]` shows the image `http://website/images/icon.png`  
 `[image picture.jpg]` shows the image `http://website/images/picture.jpg`  
 
-Different styles:
-
-    [image picture.jpg Picture left]
-    [image picture.jpg Picture right]
-
 Different sizes:
 
+    [image picture.jpg Picture - 64 64]
     [image picture.jpg Picture - 320 200]
     [image picture.jpg Picture - 50%]
-
-You can use images in any size.
 
 Videos
 ------
@@ -42,11 +36,13 @@ You can use the [Youtube plugin](https://github.com/datenstrom/yellow-extensions
 Embedding a Youtube video:
 
     [youtube fhs55HEl-Gc]
+    [youtube fhs55HEl-Gc left 200 112]
     [youtube fhs55HEl-Gc right 200 112]
 
 Embedding a Vimeo video:
 
     [vimeo 13387502]
+    [vimeo 13387502 left 200 112]
     [vimeo 13387502 right 200 112]
 
 [Next: Changing settings →](Changing-settings)
