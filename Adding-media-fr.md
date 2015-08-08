@@ -28,8 +28,6 @@ Images de différentes tailles:
     [image picture.jpg Picture - 320 200]
     [image picture.jpg Picture - 50%]
 
-Vous pouvez définir la taille que vous voulez
-
 Vidéos
 ------
 Vous pouvez utiliser le [plugin Youtube](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/youtube) et le [plugin Vimeo](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/vimeo) pour intégrer facilement des vidéos. Il suffit de noter le numéro à la fin de l'url de la vidéo.
