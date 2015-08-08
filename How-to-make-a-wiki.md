@@ -1,4 +1,4 @@
-Learn how to make a [wiki](https://en.wikipedia.org/wiki/Wiki) with Yellow.
+Learn how to make a wiki with Yellow.
 
 ## Install wiki
 
