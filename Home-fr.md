@@ -21,7 +21,6 @@ Yellow est fait pour les gens qui font des sites web. [Visitez le site officiel 
 
 * [Configuration de la langue](Language-configuration)
 * [Configuration de la sécurité](Security-configuration)
-* [Configuration pour un site statique](Static-configuration)
 * [Configuration d'un serveur web](Web-server-configuration)
 
 ## Développeurs
