@@ -12,7 +12,7 @@ The following objects are available:
 [$yellow->text](#yellow-text) gives access to text strings  
 
 Read more about [meta data](#meta-data), [dates](#dates), 
-[events](#events), [debugging](#debugging).
+[events](#events), [debugging](#debugging), [command line](#command-line).
 
 Yellow page
 -----------
@@ -382,5 +382,47 @@ You can also add a `[debug]` shortcut to a page. Here's an example:
 `[debug]` for software version  
 `[debug content]` for content configuration settings  
 `[debug server]` for server configuration settings  
+
+Command line
+------------
+The following commands are available:
+
+```
+php yellow.php build [DIRECTORY LOCATION]
+php yellow.php clean [DIRECTORY LOCATION]
+php yellow.php stats [DAYS FILENAME]
+php yellow.php user EMAIL PASSWORD [NAME LANGUAGE HOME]
+php yellow.php version
+```
+
+**php yellow.php**  
+Show available commands
+
+**php yellow.php build [DIRECTORY LOCATION]**  
+Build [static pages](Static-configuration)
+
+**php yellow.php clean [DIRECTORY LOCATION]**  
+Clean [static pages](Static-configuration)
+
+**php yellow.php stats [DAYS FILENAME]**  
+Create statistics with the [stats plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/stats)
+
+**php yellow.php user EMAIL PASSWORD [NAME LANGUAGE HOME]**  
+Create or update [user account](How-to-add-a-user-account)
+
+**php yellow.php version**  
+Show software version
+
+The following arguments are available, all arguments in brackets are optional:
+
+`DIRECTORY` = directory name  
+`LOCATION` = location of page  
+`DAYS ` = number of days  
+`FILENAME` = logfile name  
+`EMAIL` = user email  
+`PASSWORD` = user password  
+`NAME` = user name  
+`LANGUAGE` = user's language  
+`HOME` = user's home page  
 
 [Next: Yellow CLI →](Yellow-CLI)
