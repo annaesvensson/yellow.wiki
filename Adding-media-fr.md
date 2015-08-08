@@ -8,7 +8,7 @@ Le répertoire `downloads` contient des fichiers à télécharger. Le répertoir
 
 Images
 ------
-Voici comment afficher des images sur une page avec [Markdown](http://fr.wikipedia.org/wiki/Markdown). Ouvrez le fichier  `content/1-home/page.txt` dans votre éditeur de texte favori. Ajoutez `![image](icon.png)` en tant que texte sur la page. La page d'accueil affiche à présent l’icône du site web. 
+Voici comment afficher des images sur une page. Ouvrez le fichier  `content/1-home/page.txt` dans votre éditeur de texte. Ajoutez `![image](icon.png)` en tant que texte sur la page. La page d'accueil affiche à présent l’icône du site web. 
 
 `![image](icon.png)` affiche l'image `http://website/images/icon.png`  
 `![image](picture.jpg)` affiche l'image `http://website/images/picture.jpg`  
