@@ -20,7 +20,7 @@ Yellow has no built-in image resize, but there's the [image plugin](https://gith
 `[image icon.png]` shows the image `http://website/images/icon.png`  
 `[image picture.jpg]` shows the image `http://website/images/picture.jpg`  
 
-Different sizes:
+Images in different sizes:
 
     [image picture.jpg Picture - 64 64]
     [image picture.jpg Picture - 320 200]
