@@ -44,7 +44,7 @@ url.rewrite-if-not-file = ("^/(.*)$" => "/yellow.php")
 
 ## Nginx
 
-A working configuration for the [Nginx](http://nginx.org/) web server.
+An example configuration for the [Nginx](http://nginx.org/) web server.
 
 ```nginx
 server {
