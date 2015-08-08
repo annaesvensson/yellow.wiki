@@ -11,8 +11,7 @@ The following objects are available:
 [$yellow->config](#yellow-config) gives access to configuration  
 [$yellow->text](#yellow-text) gives access to text strings  
 
-Read more about [events](#events), [debugging](#debugging), [meta data](#meta-data), [date formats](#data-formats), 
-[command line](#command-line).
+Read more about [events](#events), [debugging](#debugging), [meta data](#meta-data), [date format](#date-format), [command line](#command-line).
 
 Yellow page
 -----------
@@ -25,7 +24,7 @@ Return page [meta data](#meta-data)
 Return page [meta data](#meta-data), HTML encoded  
 
 **$yellow->page->getDate($key, $dateFormat = "")**  
-Return page [meta data](#meta-data) as [language specific date](#date-formats)  
+Return page [meta data](#meta-data) as [language specific date](#date-format)  
 
 **$yellow->page->getContent($rawFormat = false)**  
 Return page content, HTML encoded or raw format
@@ -348,8 +347,8 @@ The following settings are available:
 `language` = page language  
 `theme` = page theme  
 `template` = page template  
-`modified` = page modification date, [YYYY-MM-DD](#date-formats) format  
-`published` = page publication date, [YYYY-MM-DD](#date-formats) format  
+`modified` = page modification date, [YYYY-MM-DD](#date-format) format  
+`published` = page publication date, [YYYY-MM-DD](#date-format) format  
 `tag` = page tag(s) for categorisation, comma separated  
 `status` = page status for workflow  
 `sidebar` = page sidebar  
@@ -362,7 +361,7 @@ The following settings are available:
 The following settings are available for media files:
 
 `type` = file extension  
-`modified` = file modification date, [YYYY-MM-DD](#date-formats) format  
+`modified` = file modification date, [YYYY-MM-DD](#date-format) format  
 
 The following settings are available for all:
 
@@ -371,8 +370,8 @@ The following settings are available for all:
 `pageError` = description for error page  
 `pageFile` = file name of related page  
 
-Date formats
-------------
+Date format
+-----------
 The following date formats are available: 
 
 `YYYY-MM-DD` = date starting with the year, e.g. `2013-04-07`  
