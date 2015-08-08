@@ -21,7 +21,6 @@ Yellow ist für Menschen die Webseiten machen. [Besuche die Yellow-Webseite](htt
 
 * [Sprach-Einstellungen](Language-configuration)
 * [Sicherheits-Einstellungen](Security-configuration)
-* [Statische-Einstellungen](Static-configuration)
 * [Webserver-Einstellungen](Web-server-configuration)
 
 ## Entwickler
