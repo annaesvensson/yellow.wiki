@@ -22,17 +22,11 @@ Yellow hat keine eingebaute Bildbearbeitung, aber es gibt das [Image Plugin](htt
 `[image icon.png]` zeigt das Bild `http://website/images/icon.png`  
 `[image picture.jpg]` zeigt das Bild `http://website/images/picture.jpg`  
 
-Unterschiedliche Stille:
+Bilder in unterschiedliche Größen:
 
-    [image picture.jpg Picture left]
-    [image picture.jpg Picture right]
-
-Unterschiedliche Größen:
-
+    [image picture.jpg Picture - 64 64]
     [image picture.jpg Picture - 320 200]
     [image picture.jpg Picture - 50%]
-
-Du kannst Bilder in beliebiger Größe verwenden.
 
 Videos
 ------
@@ -44,11 +38,13 @@ Du kannst das [Youtube Plugin](https://github.com/datenstrom/yellow-extensions/t
 Ein Youtube-Video einbinden:
 
     [youtube fhs55HEl-Gc]
+    [youtube fhs55HEl-Gc left 200 112]
     [youtube fhs55HEl-Gc right 200 112]
 
 Ein Vimeo-Video einbinden:
 
     [vimeo 13387502]
+    [vimeo 13387502 left 200 112]
     [vimeo 13387502 right 200 112]
 
 [Weiter: Einstellungen ändern →](Changing-settings-de)
