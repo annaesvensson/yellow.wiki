@@ -403,7 +403,7 @@ Build [static pages](Web-server-configuration#static-pages)
 Clean [static pages](Web-server-configuration#static-pages)
 
 **php yellow.php stats [DAYS FILENAME]**  
-Create statistics with the [stats plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/stats)
+Create [statistics with the stats plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/stats)
 
 **php yellow.php user EMAIL PASSWORD [NAME LANGUAGE HOME]**  
 Create user account
