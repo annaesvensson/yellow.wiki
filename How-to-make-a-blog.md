@@ -1,4 +1,4 @@
-Learn how to make a [blog](https://en.wikipedia.org/wiki/Blog) with Yellow.
+Learn how to make a blog with Yellow.
 
 ## Install blog
 
