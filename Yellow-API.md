@@ -357,17 +357,15 @@ The following settings are available:
 `robots` = robots meta data used in header  
 `sitename` = sitename used in header and footer  
 `parser` = parser for text files  
+`pageRead` = URL for reading page  
+`pageEdit` = URL for editing page  
+`pageError` = description for error page  
+`pageFile` = file name of page  
 
 The following settings are available for media files:
 
 `type` = file extension  
 `modified` = file modification date, [YYYY-MM-DD](#date-format) format  
-
-The following settings are available for all:
-
-`pageRead` = URL for reading page  
-`pageEdit` = URL for editing page  
-`pageError` = description for error page  
 `pageFile` = file name of related page  
 
 Date format
