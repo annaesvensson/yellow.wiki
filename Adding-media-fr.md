@@ -17,7 +17,7 @@ Pour utiliser d'avantage d'images, ajoutez-en dans votre dossier images
 
 Redimensionner des images
 -------------------------
-Le [plugin image](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image) permet de simplifier l'intégration des images, mais aussi de redimensionner automatiquement ses images et de créer des miniatures dans le dossier `/media/thumbnails/`.
+Le [plugin image](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image) permet de simplifier l'intégration des images, mais aussi de redimensionner automatiquement ses images et de créer des miniatures.
 
 `[image icon.png]` affiche l'image `http://website/images/icon.png`  
 `[image picture.jpg]` affiche l'image `http://website/images/picture.jpg`  
