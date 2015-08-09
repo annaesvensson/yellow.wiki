@@ -98,7 +98,7 @@ You can create a cache from the [command line](Yellow-API#command-line). Open fi
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.
-3. Type the following line: `php yellow.php build cache`
+3. Type the following line: `php yellow.php build`
 
 This will build a cache with all static pages. You can also add individual files to the cache. Here's an example: `php yellow.php build cache /blog/blog-example`. To clean the cache type the following line: `php yellow.php clean`.
 
