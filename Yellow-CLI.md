@@ -1,1 +1,0 @@
-[Moved to Yellow-API](Yellow-API#command-line)
