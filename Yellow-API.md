@@ -406,7 +406,7 @@ Clean [static pages](Web-server-configuration#static-pages)
 Create [statistics with the stats plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/stats)
 
 **php yellow.php user EMAIL PASSWORD [NAME LANGUAGE HOME]**  
-Create user account
+Create [user account](How-to-add-a-user-account#adding-user-via-command-line)
 
 **php yellow.php version**  
 Show software version
