@@ -1,6 +1,6 @@
 Medien hinzufügen
 =================
-Alle Medien befinden sich im **Media-Verzeichnis**. Hier speicherst du Bilder und Dateien.
+Alle Medien befinden sich im `media`-Verzeichnis. Hier speicherst du Bilder und Dateien.
 
 ![Screenshot](images/media-screenshot.png)
 

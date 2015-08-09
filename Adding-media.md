@@ -1,4 +1,4 @@
-All media is located in the **media folder**. You can store your images and other files here.
+All media is located in the `media` folder. You can store your images and other files here.
 
 ![Screenshot](images/media-screenshot.png)
 

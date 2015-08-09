@@ -1,4 +1,4 @@
-All settings are located in the **system folder**. You can adjust your website here.
+All settings are located in the `system` folder. You can adjust your website here.
 
 ![Screenshot](images/system-screenshot.png)
 

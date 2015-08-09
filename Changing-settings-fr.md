@@ -1,6 +1,6 @@
 Modifier les paramètres
 =======================
-Tout les paramètres de votre site web se trouvent dans le **dossier system**. Vous pouvez ajuster différents paramètres selon votre besoin.
+Tout les paramètres de votre site web se trouvent dans le dossier `system`. Vous pouvez ajuster différents paramètres selon votre besoin.
 
 ![Screenshot](https://raw.githubusercontent.com/wiki/datenstrom/yellow/images/system-screenshot.png)
 

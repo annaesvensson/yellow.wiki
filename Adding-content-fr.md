@@ -1,6 +1,6 @@
 Ajouter des pages
 =================
-Les pages de votre site se trouvent dans le **dossier content**. Vous pouvez mettre à jour votre site web à partir de ce dossier.
+Les pages de votre site se trouvent dans le dossier `content`. Vous pouvez mettre à jour votre site web à partir de ce dossier.
 
 ![Screenshot](https://raw.githubusercontent.com/wiki/datenstrom/yellow/images/content-screenshot.png)
 
