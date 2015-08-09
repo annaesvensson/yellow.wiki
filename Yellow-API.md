@@ -411,16 +411,4 @@ Create user account
 **php yellow.php version**  
 Show software version
 
-The following arguments are available:
-
-`DIRECTORY` = directory name  
-`LOCATION` = location of page  
-`DAYS ` = number of days  
-`FILENAME` = logfile name  
-`EMAIL` = user email  
-`PASSWORD` = user password  
-`NAME` = user name  
-`LANGUAGE` = user's language  
-`HOME` = user's home page  
-
 [Next: Yellow documentation →](Home)
