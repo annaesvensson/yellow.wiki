@@ -30,6 +30,7 @@ Yellow is free and open source, made by the people who use Yellow.
 * Dominik Wilkowski, feedback
 * Gwan-Sik Eom, translation
 * Hyson Lee, translation
+* Jef Lippiatt, extensions
 * Jimmy Ofisia, translation
 * Juh Nibreh, translation
 * Luca Lischetti, translation

@@ -33,6 +33,7 @@ Yellow est libre et open source, créé par les gens qui utilisent Yellow
 * Dominik Wilkowski, feedback
 * Gwan-Sik Eom, traduction
 * Hyson Lee, traduction
+* Jef Lippiatt, extensions
 * Jimmy Ofisia, traduction
 * Juh Nibreh, traduction
 * Luca Lischetti, traduction

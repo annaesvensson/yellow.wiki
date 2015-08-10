@@ -32,6 +32,7 @@ Yellow ist kostenlos und Open-Source, erstellt von Menschen die Yellow benutzen.
 * Dominik Wilkowski, Feedback
 * Gwan-Sik Eom, Übersetzung
 * Hyson Lee, Übersetzung
+* Jef Lippiatt, Erweiterungen
 * Jimmy Ofisia, Übersetzung
 * Juh Nibreh, Übersetzung
 * Luca Lischetti, Übersetzung
