@@ -2,7 +2,7 @@ All content is located in the `content` folder. You can update your website here
 
 ![Screenshot](images/content-screenshot.png)
 
-The [installation of Yellow](https://github.com/datenstrom/yellow/) comes with two pages. They are just an example to get you started, change them as you like. All `content` folders are available on your website. Every folder has a text file called `page.txt` or with the name of the folder. You can also add more text files. Basically, what you see in the file manager is the website you'll get.
+The [installation of Yellow](https://github.com/datenstrom/yellow/) comes with two pages. This is just an example to get you started, change it as you like. All `content` folders are available on your website. Every folder has a text file called `page.txt` or with the name of the folder. You can also add more text files. Basically, what you see in the file manager is the website you'll get.
 
 Files and folders
 -----------------
