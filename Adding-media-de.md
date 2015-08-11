@@ -10,13 +10,13 @@ Bilder
 ------
 Hier ist beschreiben wie man Bilder auf einer Seite verwendet. Öffne die Datei `content/1-home/page.txt` in deinem Lieblingseditor. Füge `![image](icon.png)` zum Text der Seite hinzu. Die Startseite zeigt jetzt das Icon deiner Webseite an. 
 
-`![image](icon.png)` zeigt das Bild `http://website/images/icon.png`  
-`![image](picture.jpg)` zeigt das Bild `http://website/images/picture.jpg`  
+`![image](icon.png)` zeigt `http://website/media/images/icon.png`  
+`![image](picture.jpg)` zeigt `http://website/media/images/picture.jpg`  
 
 Es gibt auch das [Image Plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image) um Bildgrößen zu ändern und Thumbnails zu erzeugen.
 
-`[image icon.png]` zeigt das Bild `http://website/images/icon.png`  
-`[image picture.jpg]` zeigt das Bild `http://website/images/picture.jpg`  
+`[image icon.png]` zeigt `http://website/media/images/icon.png`  
+`[image picture.jpg]` zeigt `http://website/media/images/picture.jpg`  
 
 Bilder in unterschiedliche Größen:
 
