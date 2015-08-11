@@ -2,7 +2,7 @@ Learn how to make a blog with Yellow.
 
 ## Install blog
 
-Download and install the [Yellow blog plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/blog).
+[Download and install the Yellow blog plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/blog).
 
 Your blog is immediately available as `http://website/blog/` or `http://website/`, depending on how you configure your `content` folder. If you want the blog on your home page, rename the blog folder to '1-blog' and delete '1-home'.
 
