@@ -13,11 +13,7 @@ Hier ist beschreiben wie man Bilder auf einer Seite verwendet. Öffne die Datei 
 `![image](icon.png)` zeigt das Bild `http://website/images/icon.png`  
 `![image](picture.jpg)` zeigt das Bild `http://website/images/picture.jpg`  
 
-Um weitere Bilder zu verwenden, lege weiter Dateien in dein Bilder-Verzeichnis.
-
-Bildgrößen ändern
------------------
-Yellow hat keine eingebaute Bildbearbeitung, aber es gibt das [Image Plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image) um Bildgrößen zu ändern und Thumbnails zu erzeugen.
+Es gibt auch das [Image Plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image) um Bildgrößen zu ändern und Thumbnails zu erzeugen.
 
 `[image icon.png]` zeigt das Bild `http://website/images/icon.png`  
 `[image picture.jpg]` zeigt das Bild `http://website/images/picture.jpg`  
