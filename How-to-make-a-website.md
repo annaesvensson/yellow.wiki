@@ -1,7 +1,7 @@
 Learn how to make a website with Yellow. 
 
 ## Install website
-Download and install [Yellow](https://github.com/datenstrom/yellow/).  
+[Download and install Yellow](https://github.com/datenstrom/yellow/).  
 
 Your website is immediately available. The installation of Yellow comes with two pages, 'Home' and 'About'. They are just an example to get you started, change them as you like. You can create your website by adding more files and folders.
 
