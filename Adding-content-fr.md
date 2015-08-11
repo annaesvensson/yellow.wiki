@@ -4,7 +4,7 @@ Les pages de votre site se trouvent dans le dossier `content`. Vous pouvez mettr
 
 ![Screenshot](https://raw.githubusercontent.com/wiki/datenstrom/yellow/images/content-screenshot.png)
 
-L'installation de Yellow propose deux pages par défaut. Elles sont juste un exemple pour commencer, modifiez-les comme vous le souhaitez. Le contenu de tout les dossiers présents dans `content` est accessible sur votre site. Chaque dossier dispose d'un fichier appelé `page.txt` ou 'nom-du-fichier.txt`. Vous pouvez y ajouter d'autres fichiers texte. Par principe, ce que vous voyez dans votre gestionnaire de fichiers représente le site web que vous aurez.
+L'[installation de Yellow](https://github.com/datenstrom/yellow/) propose deux pages par défaut. Elles sont juste un exemple pour commencer, modifiez-les comme vous le souhaitez. Le contenu de tout les dossiers présents dans `content` est accessible sur votre site. Chaque dossier dispose d'un fichier appelé `page.txt` ou 'nom-du-fichier.txt`. Vous pouvez y ajouter d'autres fichiers texte. Par principe, ce que vous voyez dans votre gestionnaire de fichiers représente le site web que vous aurez.
 
 Fichiers et dossiers
 --------------------
