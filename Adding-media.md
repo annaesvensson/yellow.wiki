@@ -8,13 +8,13 @@ Images
 ------
 Here's how to use images on a page. Open the file `content/1-home/page.txt` in your favorite text editor. Add `![image](icon.png)` to the text of the page. The home page shows now the website icon. 
 
-`![image](icon.png)` shows the image `http://website/images/icon.png`  
-`![image](picture.jpg)` shows the image `http://website/images/picture.jpg`  
+`![image](icon.png)` shows `http://website/media/images/icon.png`  
+`![image](picture.jpg)` shows  `http://website/media/images/picture.jpg`  
 
 You can also use the [image plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image) to resize images and create thumbnails.
 
-`[image icon.png]` shows the image `http://website/images/icon.png`  
-`[image picture.jpg]` shows the image `http://website/images/picture.jpg`  
+`[image icon.png]` shows `http://website/media/images/icon.png`  
+`[image picture.jpg]` shows `http://website/media/images/picture.jpg`  
 
 Images in different sizes:
 
