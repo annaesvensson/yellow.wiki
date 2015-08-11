@@ -10,13 +10,13 @@ Images
 ------
 Voici comment afficher des images. Ouvrez le fichier  `content/1-home/page.txt` dans votre éditeur de texte favori. Ajoutez `![image](icon.png)` en tant que texte sur la page. La page d'accueil affiche à présent l’icône du site web. 
 
-`![image](icon.png)` affiche l'image `http://website/images/icon.png`  
-`![image](picture.jpg)` affiche l'image `http://website/images/picture.jpg`  
+`![image](icon.png)` affiche `http://website/media/images/icon.png`  
+`![image](picture.jpg)` affiche `http://website/media/images/picture.jpg`  
 
 Le [plugin image](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/image) permet de simplifier l'intégration des images, mais aussi de redimensionner automatiquement ses images et de créer des miniatures.
 
-`[image icon.png]` affiche l'image `http://website/images/icon.png`  
-`[image picture.jpg]` affiche l'image `http://website/images/picture.jpg`  
+`[image icon.png]` affiche `http://website/media/images/icon.png`  
+`[image picture.jpg]` affiche `http://website/media/images/picture.jpg`  
 
 Images de différentes tailles:
 
