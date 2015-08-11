@@ -2,7 +2,7 @@ Learn how to make a wiki with Yellow.
 
 ## Install wiki
 
-Download and install the [Yellow wiki plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/wiki).
+[Download and install the Yellow wiki plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/wiki).
 
 Your wiki is immediately available as `http://website/wiki/` or `http://website/`, depending on how you configure your `content` folder. If you want the wiki on your home page, rename the wiki folder to '1-wiki' and delete '1-home'.
 
