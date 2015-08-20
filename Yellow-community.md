@@ -4,7 +4,7 @@ Connect with other Yellow users.
 
 You've come to the right place, we're here to help.
 
-* [Discus bugs and solutions](https://github.com/datenstrom/yellow/issues)
+* [Discus bugs and suggestions](https://github.com/datenstrom/yellow/issues)
 * [Contact via Twitter](https://twitter.com/datenstromse) 
 * [Contact a human](http://datenstrom.se/contact/)
 
