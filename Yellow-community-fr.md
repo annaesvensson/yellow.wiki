@@ -7,7 +7,7 @@ Entrez en contact avec d'autres utilisateurs de Yellow
 
 Vous êtes au bon endroit, nous sommes là pour vous aider
 
-* [Discuter des bugs et trouver des solutions](https://github.com/datenstrom/yellow/issues)
+* [Discuter des bugs et suggestions](https://github.com/datenstrom/yellow/issues)
 * [Suivre sur Twitter](https://twitter.com/datenstromse)
 * [Interroger un humain](http://datenstrom.se/contact/)
 
