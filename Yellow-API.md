@@ -354,8 +354,8 @@ The following settings are available:
 `published` = page publication date, [YYYY-MM-DD](#date-format) format  
 `tag` = page tag(s) for categorisation, comma separated  
 `status` = page status for workflow  
-`sidebar` = page sidebar  
 `navigation` = page navigation  
+`sidebar` = page sidebar  
 `redirect` = new location or URL  
 `robots` = robots meta data used in header  
 `sitename` = sitename used in header and footer  
