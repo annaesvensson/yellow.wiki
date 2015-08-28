@@ -65,20 +65,7 @@ You can add more [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API
 
 ## Creating a sidebar
 
-Your website comes with a sidebar. The sidebar is not automatically shown. Set `Sidebar` at the top of a page, if you want to show it. Here's an example:
-
-```
----
-Title: Welcome to the Yellow demo
-TitleNavigation: Demo
-Sidebar: sidebar
----
-[image yellow.jpg]
-
-You can [edit this page]. The documentation gives you more information 
-about how to create small web pages, blogs and wikis.
-```
-
+Your website can show a sidebar. The sidebar is shown on all pages in the same folder. 
 Create the file `sidebar.txt` in the same folder. Here's an example sidebar:
 
 ```
