@@ -79,7 +79,7 @@ Do you fika? [--more--]
 ```
 
 ## Creating a sidebar
-Your blog can show a sidebar. A sidebar is automatically shown on all blog pages. 
+Your blog can show a sidebar. The sidebar is automatically shown on all blog pages. 
 Create the file `sidebar.txt` in your blog folder.  Here's an example sidebar:
 
 ```
