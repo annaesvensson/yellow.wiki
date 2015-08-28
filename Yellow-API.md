@@ -369,7 +369,7 @@ The following settings are available for media files:
 
 `type` = file extension  
 `modified` = file modification date, [YYYY-MM-DD](#date-format) format  
-`pageFile` = file name of related page  
+`pageFile` = file name of corresponding page  
 
 Date format
 -----------
