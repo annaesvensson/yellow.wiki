@@ -80,26 +80,7 @@ Do you fika? [--more--]
 
 ## Creating a sidebar
 
-Your blog comes with sidebar. The sidebar is not automatically shown. Set `Sidebar` at the top of a page, if you want to show it. Here's an example:
-
-```
----
-Title: Fika is good for you
-Published: 2013-06-01
-Author: Yellow
-Tag: Example, Coffee
-Sidebar: sidebar
----
-Fika is a Swedish custom. It's a social coffee break where people 
-gather to have a cup of coffee or tea together. You can have fika with 
-colleagues at work. You can invite your friends to fika. Fika is such 
-an important part of life in Sweden that it is both a verb and a noun. 
-Do you fika? [--more--]
-
-[youtube aS52d3hcHfs]
-```
-
-Create the file `sidebar.txt` in your blog folder.  Here's an example sidebar:
+Your blog comes without a sidebar. Create the file `sidebar.txt` in your blog folder.  Here's an example sidebar:
 
 ```
 ---
