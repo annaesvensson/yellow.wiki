@@ -79,8 +79,8 @@ Do you fika? [--more--]
 ```
 
 ## Creating a sidebar
-
-Your blog comes without a sidebar. Create the file `sidebar.txt` in your blog folder.  Here's an example sidebar:
+Your blog can show a sidebar. A sidebar is automatically shown on all blog pages. 
+Create the file `sidebar.txt` in your blog folder.  Here's an example sidebar:
 
 ```
 ---
