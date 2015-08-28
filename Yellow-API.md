@@ -98,6 +98,9 @@ Check if response header exists
 **$yellow->page->isExisting($key)**  
 Check if page [meta data](#meta-data) exists  
 
+**$yellow->page->isPage($key)**  
+Check if related page exists  
+
 Yellow page collection
 ----------------------
 The following is possible with a collection of pages:
