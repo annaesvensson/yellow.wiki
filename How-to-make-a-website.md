@@ -66,7 +66,7 @@ You can add more [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API
 ## Creating a sidebar
 
 Your website can show a sidebar. The sidebar is shown on all pages in the same folder. 
-Create the file `sidebar.txt` in the same folder. Here's an example sidebar:
+Create the file `sidebar.txt` in your home folder. Here's an example sidebar:
 
 ```
 ---
