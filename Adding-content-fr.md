@@ -8,7 +8,7 @@ L'[installation de Yellow](https://github.com/datenstrom/yellow/) propose deux p
 
 Fichiers et dossiers
 --------------------
-La navigation est automatiquement créée à partir de vos dossiers présents dans le dossier `content`. Seuls les dossiers avec un préfixe sont présentés dans la navigation. Les dossiers avec un préfixe sont pour les pages visibles, les dossiers sans préfixes sont pour les pages invisibles. La différence est que les pages visibles apparaissent dans la navigation, dans la recherche et ainsi de suite. Tous les fichiers et les dossiers peuvent avoir un préfixe pour le tri:
+La navigation est automatiquement créée à partir de vos dossiers présents dans le dossier `content`. Seuls les dossiers avec un préfixe sont présentés dans la navigation. Les dossiers avec un préfixe sont pour les pages visibles, les dossiers sans préfixes sont pour les pages invisibles. La différence est que seules les pages visibles apparaissent dans la navigation, dans la recherche et ainsi de suite. Tous les fichiers et les dossiers peuvent avoir un préfixe:
 
 1. Avec un préfixe numérique, p. ex. `1-home` `2-about`
 2. Avec un préfixe de la date, p. ex. `2013-04-07-blog-example.txt`
