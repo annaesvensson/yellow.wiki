@@ -16,7 +16,7 @@ You can add a user account from the [command line](Yellow-API#command-line):
 3. Type the following line: `php yellow.php user email@example.com horsebattery`  
 4. Now you can login with `email@example.com` and password `horsebattery`.
 
-All users are stored in file `system/config/user.ini`. The configuration file uses the format `email, password hash, name, language, home`. Most entries should be self-explaining, the password is stored as bcrypt hash, at the end is the user's home page. Users are not able to change pages outside their home page.
+All users are stored in file `system/config/user.ini`. The configuration file uses the format `email, password hash, name, language, home`. Most entries should be self-explaining, the password is stored as bcrypt hash, at the end is the user's home page. A user is not able to change pages outside his/her home page.
 
 Check out an [example configuration](https://github.com/datenstrom/yellow-demo/blob/master/system/config/user.ini) from the Yellow demo.
 
