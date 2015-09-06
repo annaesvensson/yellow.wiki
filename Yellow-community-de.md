@@ -42,6 +42,7 @@ Yellow ist kostenlos und Open-Source, erstellt von Menschen die Yellow benutzen.
 
 ## Status 
 
-[![Build Status](https://travis-ci.org/datenstrom/yellow.svg?branch=master)](https://travis-ci.org/datenstrom/yellow)
+[![Build Status](https://travis-ci.org/datenstrom/yellow.svg?branch=master)](https://travis-ci.org/datenstrom/yellow) 
+[![Build Status](https://travis-ci.org/datenstrom/yellow-demo.svg?branch=master)](https://travis-ci.org/datenstrom/yellow-demo) 
 
 [Weiter: Yellow-Anpassung →](Yellow-customisation)
