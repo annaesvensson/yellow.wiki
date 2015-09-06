@@ -23,7 +23,7 @@ Check out an [example configuration](https://github.com/datenstrom/yellow-demo/b
 ## User account features
 * **Multiple users**: You can create user accounts with email and password
 * **Multiple languages**: You can create user accounts in different languages
-* **Home pages**: You can restrict which pages user accounts can edit
+* **Home pages**: You can restrict what user accounts can edit
 * **No database**: Everything is just files and folders.
 
 [Next: Language configuration →](Language-configuration)
