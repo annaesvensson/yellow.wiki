@@ -43,6 +43,7 @@ Yellow est libre et open source, créé par les gens qui utilisent Yellow
 
 ## Statut
 
-[![Build Status](https://travis-ci.org/datenstrom/yellow.svg?branch=master)](https://travis-ci.org/datenstrom/yellow)
+[![Build Status](https://travis-ci.org/datenstrom/yellow.svg?branch=master)](https://travis-ci.org/datenstrom/yellow) 
+[![Build Status](https://travis-ci.org/datenstrom/yellow-demo.svg?branch=master)](https://travis-ci.org/datenstrom/yellow-demo) 
 
 [Suivant: Personnalisation de Yellow →](Yellow-customisation)
