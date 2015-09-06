@@ -92,6 +92,6 @@ Check out the result in the [Yellow demo](http://demo.datenstrom.se/wiki/).
 * [How to add a sitemap to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
 * [How to add a contact page to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
 * [How to add a table of contents to wiki pages](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/toc)
-* [How to restrict which users can edit your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/userpermission)
+* [How to make a draft page](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/draft)
 
 [Next: How to add a user account →](How-to-add-a-user-account)
