@@ -23,22 +23,20 @@ Du kannst uns helfen, Unterstützung ist immer willkommen.
 
 Yellow ist kostenlos und Open-Source, erstellt von Menschen die Yellow benutzen.
 
-* Alexander Schäferdiek, Erweiterungen
-* Сергей Ворон, Übersetzung
-* Daniel Schmid, Feedback
-* David Garcia, Übersetzung
+* Alexander Schäferdiek, Entwickler
+* Сергей Ворон, Übersetzer
+* David Garcia, Übersetzer
 * David Fehrmann, Core
-* Diogo Costa, Übersetzung
-* Dominik Wilkowski, Feedback
-* Gwan-Sik Eom, Übersetzung
-* Hyson Lee, Übersetzung
-* Jef Lippiatt, Erweiterungen
-* Jimmy Ofisia, Übersetzung
-* Juh Nibreh, Übersetzung
-* Luca Lischetti, Übersetzung
+* Diogo Costa, Übersetzer
+* Gwan-Sik Eom, Übersetzer
+* Hyson Lee, Übersetzer
+* Jef Lippiatt, Entwickler
+* Jimmy Ofisia, Übersetzer
+* Juh Nibreh, Core
+* Luca Lischetti, Übersetzer
 * Mark Seuffert, Core
-* Robin Vannieuwenhuijse, Übersetzung
-* Ufo Vyhuleny, Übersetzung
+* Robin Vannieuwenhuijse, Übersetzer
+* Ufo Vyhuleny, Übersetzer
 
 ## Status 
 
