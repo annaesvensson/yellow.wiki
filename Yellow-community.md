@@ -21,22 +21,20 @@ You can help us, contributions are always welcome.
 
 Yellow is free and open source, made by the people who use Yellow.
 
-* Alexander Schäferdiek, extensions
-* Сергей Ворон, translation
-* Daniel Schmid, feedback
-* David Garcia, translation
+* Alexander Schäferdiek, developer
+* Сергей Ворон, translator
+* David Garcia, translator
 * David Fehrmann, core
-* Diogo Costa, translation
-* Dominik Wilkowski, feedback
-* Gwan-Sik Eom, translation
-* Hyson Lee, translation
-* Jef Lippiatt, extensions
-* Jimmy Ofisia, translation
-* Juh Nibreh, translation
-* Luca Lischetti, translation
+* Diogo Costa, translator
+* Gwan-Sik Eom, translator
+* Hyson Lee, translator
+* Jef Lippiatt, developer
+* Jimmy Ofisia, translator
+* Juh Nibreh, core
+* Luca Lischetti, translator
 * Mark Seuffert, core
-* Robin Vannieuwenhuijse, translation
-* Ufo Vyhuleny, translation
+* Robin Vannieuwenhuijse, translator
+* Ufo Vyhuleny, translator
 
 ## Status 
 
