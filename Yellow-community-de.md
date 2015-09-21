@@ -9,6 +9,7 @@ Hier bist du an der richtigen Stelle, wir helfen dir weiter.
 * [Diskutiere Fehler und Vorschläge](https://github.com/datenstrom/yellow/issues)
 * [Frage auf Twitter](https://twitter.com/datenstromse)
 * [Frage einen Menschen](http://datenstrom.se/contact/)
+* [Support für Geschäftskunden](http://mayberg.se/services/)
 
 ## Mithelfen
 
@@ -24,6 +25,7 @@ Du kannst uns helfen, Unterstützung ist immer willkommen.
 Yellow ist kostenlos und Open-Source, erstellt von Menschen die Yellow benutzen.
 
 * Alexander Schäferdiek, Entwickler
+* Andreas Dielacher, Entwickler
 * Сергей Ворон, Übersetzer
 * David Garcia, Übersetzer
 * David Fehrmann, Core
