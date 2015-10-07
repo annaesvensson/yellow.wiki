@@ -85,7 +85,7 @@ server {
 ```
 
 ## Static pages
-You can create pages from the [command line](Yellow-API#command-line). Open file `system/config/config.ini` and configure `serverScheme`, `serverName` and `serverBase`. You can see the current settings by adding a `[debug server]` shortcut to a page.
+You can create pages from the [command line](Yellow-API#command-line). Open file `system/config/config.ini` and configure `ServerScheme`, `ServerName`, `ServerBase` and `ServerTime`. You can see the current settings by adding a `[debug server]` shortcut to a page.
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.
@@ -94,7 +94,7 @@ You can create pages from the [command line](Yellow-API#command-line). Open file
 This will build a complete, static website in folder `/var/www/website`. A static website doesn't need a Yellow installation anymore. Most websites, blogs and wikis can be made this way. Upload the folder to your web hosting and build a new version when needed.
 
 ## Caching pages
-You can create a cache from the [command line](Yellow-API#command-line). Open file `system/config/config.ini` and configure `serverScheme`, `serverName` and `serverBase`. You can see the current settings by adding a `[debug server]` shortcut to a page.
+You can create a cache from the [command line](Yellow-API#command-line). Open file `system/config/config.ini` and configure `ServerScheme`, `ServerName`, `ServerBase` and `ServerTime`. You can see the current settings by adding a `[debug server]` shortcut to a page.
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the yellow.php is.

@@ -294,21 +294,22 @@ Handle command help
 
 Debugging
 ---------
-Open `system/core/core.php` and change first line to `<?php define("DEBUG", 1);`
+Open `system/plugins/core.php` and change first line `<?php define("DEBUG", 1);`
 ```
-Yellow::sendPage Content-Type: text/html; charset=UTF-8
-Yellow::sendPage Content-Modified: Fri, 30 Jan 2015 09:30:12 GMT
-Yellow::sendPage Last-Modified: Mon, 02 Feb 2015 13:19:03 GMT
-Yellow::sendPage theme:system/themes/flatsite.css template:blogpages parser:markdown
-Yellow::processRequest file:content/2-blog/blog.txt handler:core
-Yellow::request status:200 location:/blog/
-Yellow::request time:19 ms
+YellowCore::sendPage Content-Type: text/html; charset=UTF-8
+YellowCore::sendPage Content-Modified: Fri, 30 Jan 2015 09:30:12 GMT
+YellowCore::sendPage Last-Modified: Mon, 02 Feb 2015 13:19:03 GMT
+YellowCore::sendPage theme:system/themes/flatsite.css template:blogpages parser:markdown
+YellowCore::processRequest file:content/2-blog/blog.txt handler:core
+YellowCore::request status:200 location:/blog/
+YellowCore::request time:19 ms
 ```
 
 Get file system information by increasing debug level to `<?php define("DEBUG", 2);`
 ```
 YellowConfig::load file:system/config/config.ini
 YellowText::load file:system/config/language-en.ini
+YellowUsers::load file:system/config/user.ini
 YellowLookup::findFileFromLocation /blog/ -> content/2-blog/blog.txt
 YellowPages::scanLocation location:/blog/
 YellowLookup::findLocationFromFile /blog/blog-example <- content/2-blog/2013-04-07-blog-example.txt
@@ -322,7 +323,7 @@ YellowLookup::findLocationFromFile /blog/fika-is-good-for-you <- content/2-blog/
 
 Get maximum information by increasing debug level to `<?php define("DEBUG", 3);`
 ```
-Yellow 0.5.1, PHP 5.5.24, Apache/2.4.10 Darwin
+Yellow 0.6.1, PHP 5.5.27, Apache/2.4.16 Darwin
 YellowConfig::load file:system/config/config.ini
 YellowConfig::load key:sitename Yellow
 YellowConfig::load key:author Yellow
@@ -392,7 +393,7 @@ The following commands are available:
 php yellow.php build [DIRECTORY LOCATION]
 php yellow.php clean [DIRECTORY LOCATION]
 php yellow.php stats [DAYS FILENAME]
-php yellow.php user [EMAIL PASSWORD NAME LANGUAGE HOME]
+php yellow.php user [EMAIL PASSWORD NAME LANGUAGE STATUS HOME]
 php yellow.php version
 ```
 
@@ -408,7 +409,7 @@ Clean [static pages](Web-server-configuration#static-pages)
 **php yellow.php stats [DAYS FILENAME]**  
 Create [statistics with the stats plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/stats)
 
-**php yellow.php user [EMAIL PASSWORD NAME LANGUAGE HOME]**  
+**php yellow.php user [EMAIL PASSWORD NAME LANGUAGE STATUS HOME]**  
 Update [user account](How-to-add-a-user-account#adding-user-via-command-line)
 
 **php yellow.php version**  
