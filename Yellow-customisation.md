@@ -30,7 +30,7 @@ Create your own code with the [Yellow API](Yellow-API). Have a look at existing 
 
 Custom navigation
 -----------------
-The navigation is one of the first things that people want to adjust. There's a default navigation which is created from top level pages. A different navigation can be defined in the settings at the top of a page, for example `Navigation: navigation` uses the file `system/themes/snippets/navigation.php`. The following settings are available:
+The navigation is one of the first things that people want to adjust. There's a default navigation which is created from top level pages. A different navigation can be defined in the settings at the top of a page, for example `Navigation: navigation` uses the file `system/themes/snippets/navigation.php`. The following options are available:
 
 `navigation` = navigation with top level pages  
 `navigation-tree` = navigation with dropdown menu   
