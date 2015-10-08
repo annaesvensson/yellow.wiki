@@ -331,11 +331,12 @@ YellowConfig::load key:language en
 ...
 ```
 
-You can also add a `[debug]` shortcut to a page. Here's an example:
+You can also add a `[debug]` shortcut to a page. Here are some examples:
 
-`[debug]` for software version  
+`[debug]` for Yellow version and server software  
 `[debug content]` for content configuration settings  
 `[debug server]` for server configuration settings  
+`[debug version]` for software version  
 
 Meta data
 ---------
