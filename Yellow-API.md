@@ -11,7 +11,7 @@ The following objects are available:
 [$yellow->config](#yellow-config) gives access to configuration  
 [$yellow->text](#yellow-text) gives access to text strings  
 
-Read more about [events](#events), [debugging](#debugging), [meta data](#meta-data), [date format](#date-format), [command line](#command-line).
+Read more about [events](#events), [debugging](#debugging), [meta data](#meta-data), [date format](#date-format).
 
 Yellow page
 -----------
@@ -388,35 +388,5 @@ When dates are displayed they are converted to a language specific date:
 `dateFormatShort` = short date, e.g. `April 2013`  
 `dateFormatMedium` = medium date, e.g. `2013-04-07` or `07.04.2013`  
 `dateFormatLong` = long date, e.g. `2013-04-07 11:30`   
-
-Command line
-------------
-The following commands are available:
-
-```
-php yellow.php build [DIRECTORY LOCATION]
-php yellow.php clean [DIRECTORY LOCATION]
-php yellow.php stats [DAYS FILENAME]
-php yellow.php user [EMAIL PASSWORD NAME LANGUAGE STATUS HOME]
-php yellow.php version
-```
-
-**php yellow.php**  
-Show available commands
-
-**php yellow.php build [DIRECTORY LOCATION]**  
-Build [static pages](Web-server-configuration#static-pages)
-
-**php yellow.php clean [DIRECTORY LOCATION]**  
-Clean [static pages](Web-server-configuration#static-pages)
-
-**php yellow.php stats [DAYS FILENAME]**  
-Create [statistics with the stats plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/stats)
-
-**php yellow.php user [EMAIL PASSWORD NAME LANGUAGE STATUS HOME]**  
-Update [user account](How-to-add-a-user-account#adding-user-via-command-line)
-
-**php yellow.php version**  
-Show software version
 
 [Next: Yellow documentation →](Home)
