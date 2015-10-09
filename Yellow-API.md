@@ -11,7 +11,7 @@ The following objects are available:
 [$yellow->config](#yellow-config) gives access to configuration  
 [$yellow->text](#yellow-text) gives access to text strings  
 
-Read more about [events](#events), [debugging](#debugging), [meta data](#meta-data), [date format](#date-format).
+Read more about [events](#events), [meta data](#meta-data), [date format](#date-format), [debugging](#debugging).
 
 Yellow page
 -----------
@@ -257,7 +257,6 @@ Check if language exists
 **$yellow->text->isExisting($key, $language = "")**  
 Check if text string exists
 
-
 Events
 ------
 The following plugin events are available:
@@ -294,52 +293,6 @@ Handle command
 
 **function onCommandHelp()**  
 Handle command help
-
-Debugging
----------
-Open `system/plugins/core.php` and change first line `<?php define("DEBUG", 1);`
-```
-YellowCore::sendPage Content-Type: text/html; charset=UTF-8
-YellowCore::sendPage Content-Modified: Fri, 30 Jan 2015 09:30:12 GMT
-YellowCore::sendPage Last-Modified: Mon, 02 Feb 2015 13:19:03 GMT
-YellowCore::sendPage theme:system/themes/flatsite.css template:blogpages parser:markdown
-YellowCore::processRequest file:content/2-blog/blog.txt handler:core
-YellowCore::request status:200 location:/blog/
-YellowCore::request time:19 ms
-```
-
-Get file system information by increasing debug level to `<?php define("DEBUG", 2);`
-```
-YellowConfig::load file:system/config/config.ini
-YellowText::load file:system/config/language-en.ini
-YellowUsers::load file:system/config/user.ini
-YellowLookup::findFileFromLocation /blog/ -> content/2-blog/blog.txt
-YellowPages::scanLocation location:/blog/
-YellowLookup::findLocationFromFile /blog/blog-example <- content/2-blog/2013-04-07-blog-example.txt
-YellowLookup::findLocationFromFile /blog/blog-example-2 <- content/2-blog/2013-04-22-blog-example-2.txt
-YellowLookup::findLocationFromFile /blog/blog-example-3 <- content/2-blog/2013-05-01-blog-example-3.txt
-YellowLookup::findLocationFromFile /blog/blog-example-4 <- content/2-blog/2013-05-02-blog-example-4.txt
-YellowLookup::findLocationFromFile /blog/blog-example-5 <- content/2-blog/2013-05-03-blog-example-5.txt
-YellowLookup::findLocationFromFile /blog/made-for-people <- content/2-blog/2013-05-30-made-for-people.txt
-YellowLookup::findLocationFromFile /blog/fika-is-good-for-you <- content/2-blog/2013-06-01-fika-is-good-for-you.txt
-```
-
-Get maximum information by increasing debug level to `<?php define("DEBUG", 3);`
-```
-Yellow 0.6.1, PHP 5.5.27, Apache/2.4.16 Darwin
-YellowConfig::load file:system/config/config.ini
-YellowConfig::load key:sitename Yellow
-YellowConfig::load key:author Yellow
-YellowConfig::load key:language en
-...
-```
-
-You can also add a `[debug]` shortcut to a page. Here are some examples:
-
-`[debug]` for Yellow version and server software  
-`[debug content]` for content configuration settings  
-`[debug server]` for server configuration settings  
-`[debug version]` for software version  
 
 Meta data
 ---------
@@ -388,5 +341,55 @@ When dates are displayed they are converted to a language specific date:
 `dateFormatShort` = short date, e.g. `April 2013`  
 `dateFormatMedium` = medium date, e.g. `2013-04-07` or `07.04.2013`  
 `dateFormatLong` = long date, e.g. `2013-04-07 11:30`   
+
+Debugging
+---------
+Open `system/plugins/core.php` and change first line `<?php define("DEBUG", 1);`
+```
+YellowCore::sendPage Content-Type: text/html; charset=UTF-8
+YellowCore::sendPage Content-Modified: Fri, 30 Jan 2015 09:30:12 GMT
+YellowCore::sendPage Last-Modified: Mon, 02 Feb 2015 13:19:03 GMT
+YellowCore::sendPage theme:system/themes/flatsite.css template:blogpages parser:markdown
+YellowCore::processRequest file:content/2-blog/blog.txt handler:core
+YellowCore::request status:200 location:/blog/
+YellowCore::request time:19 ms
+```
+
+Get file system information by increasing debug level to `<?php define("DEBUG", 2);`
+```
+YellowConfig::load file:system/config/config.ini
+YellowText::load file:system/config/language-en.ini
+YellowUsers::load file:system/config/user.ini
+YellowLookup::findFileFromLocation /blog/ -> content/2-blog/blog.txt
+YellowPages::scanLocation location:/blog/
+YellowLookup::findLocationFromFile /blog/blog-example <- content/2-blog/2013-04-07-blog-example.txt
+YellowLookup::findLocationFromFile /blog/blog-example-2 <- content/2-blog/2013-04-22-blog-example-2.txt
+YellowLookup::findLocationFromFile /blog/blog-example-3 <- content/2-blog/2013-05-01-blog-example-3.txt
+YellowLookup::findLocationFromFile /blog/blog-example-4 <- content/2-blog/2013-05-02-blog-example-4.txt
+YellowLookup::findLocationFromFile /blog/blog-example-5 <- content/2-blog/2013-05-03-blog-example-5.txt
+YellowLookup::findLocationFromFile /blog/made-for-people <- content/2-blog/2013-05-30-made-for-people.txt
+YellowLookup::findLocationFromFile /blog/fika-is-good-for-you <- content/2-blog/2013-06-01-fika-is-good-for-you.txt
+```
+
+Get maximum information by increasing debug level to `<?php define("DEBUG", 3);`
+```
+Yellow 0.6.1, PHP 5.5.27, Apache/2.4.16 Darwin
+YellowConfig::load file:system/config/config.ini
+YellowConfig::load key:sitename Yellow
+YellowConfig::load key:author Yellow
+YellowConfig::load key:language en
+...
+```
+
+You can also add a `[debug]` shortcut to a page. Here are some examples:
+
+`[debug]` for Yellow version and server software  
+`[debug content]` for content configuration settings  
+`[debug server]` for server configuration settings  
+`[debug version]` for software version  
+
+You can see your software version at the [command line](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/commandline):
+
+`php yellow.php version`
 
 [Next: Yellow documentation →](Home)
