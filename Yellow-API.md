@@ -201,8 +201,11 @@ The following gives access to plugins:
 **$yellow->plugins->get($name)**  
 Return plugin
 
+**$yellow->plugins->getData()**  
+Return plugin version
+
 **$yellow->plugins->getModified($httpFormat = false)**  
-Return plugins modification date, Unix time or HTTP format
+Return plugin modification date, Unix time or HTTP format
 
 **$yellow->plugins->register($name, $class, $version)**  
 Register plugin to [events](#events)
