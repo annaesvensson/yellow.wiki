@@ -12,7 +12,7 @@ You can create a user account online:
 You can add a user account from the [command line](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/commandline):
 
 1. Open a terminal window.
-2. Go to your Yellow installation, where the yellow.php is.
+2. Go to your Yellow installation, where the `yellow.php` is.
 3. Type the following line: `php yellow.php user email@example.com horsebattery`  
 4. Now you can login with `email@example.com` and password `horsebattery`.
 

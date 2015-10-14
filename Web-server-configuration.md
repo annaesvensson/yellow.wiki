@@ -88,7 +88,7 @@ server {
 You can create pages from the [command line](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/commandline). Open file `system/config/config.ini` and configure `ServerScheme`, `ServerName`, `ServerBase` and `ServerTime`. You can see the current settings by adding a `[debug server]` shortcut to a page.
 
 1. Open a terminal window.
-2. Go to your Yellow installation, where the yellow.php is.
+2. Go to your Yellow installation, where the `yellow.php` is.
 3. Type the following line: `php yellow.php build /var/www/website`
 
 This will build a complete, static website in folder `/var/www/website`. A static website doesn't need a Yellow installation anymore. Most websites, blogs and wikis can be made this way. Upload the folder to your web hosting and build a new version when needed.
@@ -97,7 +97,7 @@ This will build a complete, static website in folder `/var/www/website`. A stati
 You can create a cache from the [command line](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/commandline). Open file `system/config/config.ini` and configure `ServerScheme`, `ServerName`, `ServerBase` and `ServerTime`. You can see the current settings by adding a `[debug server]` shortcut to a page.
 
 1. Open a terminal window.
-2. Go to your Yellow installation, where the yellow.php is.
+2. Go to your Yellow installation, where the `yellow.php` is.
 3. Type the following line: `php yellow.php build`
 
 This will build a cache with all static pages. You can also add individual files to the cache. Here's an example: `php yellow.php build cache /blog/blog-example`. To clean the cache type the following line: `php yellow.php clean`.
