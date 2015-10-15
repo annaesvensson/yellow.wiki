@@ -11,7 +11,8 @@ The following objects are available:
 [$yellow->config](#yellow-config) gives access to configuration  
 [$yellow->text](#yellow-text) gives access to text strings  
 
-Read more about [events](#events), [meta data](#meta-data), [date format](#date-format), [debugging](#debugging).
+Read more about [events](#events), [meta data](#meta-data), [date format](#date-format), 
+[debugging](#debugging), [information](#information).
 
 Yellow page
 -----------
@@ -381,15 +382,25 @@ YellowConfig::load key:language en
 ...
 ```
 
+Information
+-----------
+You can see software version and updates at the [command line](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/commandline):
+
+`php yellow.php version`
+
+~~~~
+Yellow 0.6.1
+YellowCommandline 0.6.1
+YellowCore 0.6.1
+YellowMarkdown 0.6.1
+YellowWebinterface 0.6.1
+~~~~
+
 You can also add a `[debug]` shortcut to a page. Here are some examples:
 
 `[debug]` for Yellow version and server software  
 `[debug content]` for content configuration settings  
 `[debug server]` for server configuration settings  
-`[debug version]` for software version  
-
-You can see your software version at the [command line](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/commandline):
-
-`php yellow.php version`
+`[debug version]` for software version information  
 
 [Next: Yellow documentation →](Home)
