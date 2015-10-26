@@ -95,6 +95,6 @@ Check out the result in the [Yellow demo](http://demo.datenstrom.se/).
 * [How to add a sitemap to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
 * [How to add a feed to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/feed)
 * [How to add a search to your website](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)
-* [How to make a draft page](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/draft)
+* [How to make static pages](Web-server-configuration#static-pages)
 
 [Next: How to make a blog →](How-to-make-a-blog)
