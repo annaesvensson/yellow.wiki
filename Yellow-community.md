@@ -22,6 +22,8 @@ You can help us, contributions are always welcome.
 
 Yellow is free and open source, made by the people who use Yellow.
 
+* Adam Engel, translator
+* Ádám Tuba, translator
 * Alexander Schäferdiek, developer
 * Andreas Dielacher, developer
 * Сергей Ворон, translator
