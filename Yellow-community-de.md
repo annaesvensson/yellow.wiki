@@ -24,6 +24,8 @@ Du kannst uns helfen, Unterstützung ist immer willkommen.
 
 Yellow ist kostenlos und Open-Source, erstellt von Menschen die Yellow benutzen.
 
+* Adam Engel, Übersetzer
+* Ádám Tuba, Übersetzer
 * Alexander Schäferdiek, Entwickler
 * Andreas Dielacher, Entwickler
 * Сергей Ворон, Übersetzer
