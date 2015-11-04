@@ -25,6 +25,8 @@ Vous pouvez nous aider, toute contribution est la bienvenue
 
 Yellow est libre et open source, créé par les gens qui utilisent Yellow
 
+* Adam Engel, traducteur
+* Ádám Tuba, traducteur
 * Alexander Schäferdiek, développeur
 * Andreas Dielacher, développeur
 * Сергей Ворон, traducteur
