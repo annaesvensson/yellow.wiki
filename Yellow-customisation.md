@@ -34,6 +34,7 @@ The navigation is one of the first things that people want to adjust. There's a 
 
 `navigation` = navigation with top level pages  
 `navigation-tree` = navigation with dropdown menu   
+`navigation-multilanguage` = navigation with [language selection](https://github.com/datenstrom/yellow/wiki/Language-configuration#multi-language-mode)     
 `navigation-search` = search bar from the [search plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)  
 `navigation-sidebar` = navigation in the sidebar 
  
