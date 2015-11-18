@@ -84,7 +84,7 @@ server {
 }
 ```
 
-## Static pages
+## Static website
 You can create pages from the [command line](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/commandline). Open file `system/config/config.ini` and configure `ServerScheme`, `ServerName`, `ServerBase` and `ServerTime`. You can see the current settings by adding a `[debug server]` shortcut to a page.
 
 1. Open a terminal window.
