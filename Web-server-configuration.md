@@ -105,10 +105,10 @@ You can create a cache from the [command line](https://github.com/datenstrom/yel
 This will build a cache with all static pages. You can also add individual files to the cache. Here's an example: `php yellow.php build cache /blog/blog-example`. To clean the cache type the following line: `php yellow.php clean`.
 
 ## Web server features
-* **Dynamic pages**: Web pages are created when needed
-* **Static pages**: Web pages can be served without CMS
-* **High performance**: Web pages can be served from cache
 * **Hosting friendly:** You can host your website anywhere
+* **High performance**: Web pages can be served from cache
+* **Dynamic websites**: Files can be generated when needed
+* **Static websites**: Files can be served without CMS
 * **No database**: Everything is just files and folders.
 
 [Next: Yellow community →](Yellow-community)

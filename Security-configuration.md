@@ -21,6 +21,6 @@ You can test the safe mode in the [Yellow demo](http://demo.datenstrom.se/).
 * **HTML filter**: You can disable HTML and JavaScript in content files
 * **Link filter**: You can restrict links to http/https/ftp/mailto protocol
 * **Secure login**: Passwords are stored with bcrypt per default 
-* **No default login**: For your own security there's no default user account
+* **No database**: Everything is just files and folders.
 
 [Next: Web server configuration →](Web-server-configuration)
