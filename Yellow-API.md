@@ -12,7 +12,7 @@ The following objects are available:
 [$yellow->text](#yellow-text) gives access to text strings  
 
 Read more about [events](#events), [meta data](#meta-data), [date format](#date-format), 
-[debugging](#debugging), [information](#information).
+[debugging](#debugging).
 
 Yellow page
 -----------
@@ -167,7 +167,7 @@ The following gives access to pages from file system:
 **$yellow->pages->find($location, $absoluteLocation = false)**  
 Return [page](#yellow-page) from file system, NULL if not found
 
-**$yellow->pages->index($showInvisible = false, $multiLanguage = false, $levelMax = 0)**  
+**$yellow->pages->index($showInvisible = false, $multiLang = false, $levelMax = 0)**  
 Return [page collection](#yellow-page-collection) with all pages
 
 **$yellow->pages->top($showInvisible = false)**  
@@ -290,10 +290,10 @@ Handle page extra HTML data
 Handle permission to change page
 
 **function onCommand($args)**  
-Handle command
+Handle [command](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/commandline)
 
 **function onCommandHelp()**  
-Handle command help
+Handle [command help](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/commandline)
 
 Meta data
 ---------
@@ -381,20 +381,6 @@ YellowConfig::load key:author Yellow
 YellowConfig::load key:language en
 ...
 ```
-
-Information
------------
-You can see software version and updates at the [command line](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/commandline):
-
-`php yellow.php version`
-
-~~~~
-Yellow 0.6.1
-YellowCommandline 0.6.1
-YellowCore 0.6.1
-YellowMarkdown 0.6.1
-YellowWebinterface 0.6.1
-~~~~
 
 You can also add a `[debug]` shortcut to a page. Here are some examples:
 
