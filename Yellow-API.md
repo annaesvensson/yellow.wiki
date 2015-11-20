@@ -1,5 +1,10 @@
 Yellow has an API for developers.
 
+<!-- 
+This file is available in English only, there are no translations available.  
+Dear translator please do not translate this file, things are expected to change.
+-->
+
 Overview
 --------
 The following objects are available:
