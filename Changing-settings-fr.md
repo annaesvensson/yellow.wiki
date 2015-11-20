@@ -17,7 +17,7 @@ Le fichier de configuration principal est `system/config/config.ini`. Voici un e
 
 Vous pouvez y définir les paramètres par défaut pour votre site web. Lors d'une nouvelle installation, il est conseillé de changer le titre de votre site `Sitename`, l'auteur `Author`, et la langue `Language`. Sur ce point, vous devrez [télécharger la langue](https://github.com/datenstrom/yellow-extensions/tree/master/languages) correspondante.
 
-Quand quelque chose ne marche pas, votre site web vous indiquera l'erreur sous la forme d'un [code HTTP](https://fr.wikipedia.org/wiki/Liste_des_codes_HTTP). Le fichier `system/config/page-error-404.txt` définit l'aperçu d'une page introuvable.
+Quand quelque chose ne marche pas, votre site web vous indiquera l'erreur. Quand un navigateur web demande un fichier que le serveur web ne peut pas trouver, votre site web affichera "File not found". Le fichier `system/config/page-error-404.txt` définit l'aperçu d'une page introuvable.
 
 Extensions
 ----------

@@ -113,7 +113,7 @@ Check out the result in the [Yellow demo](https://demo.datenstrom.se/blog/).
 
 ## Blog features
 
-* **Latest pages**: You can shows pages sorted by `Published` date
+* **Recent pages**: You can shows pages sorted by `Published` date
 * **Tags and authors**: You can show similar pages filtered by `Tag` or `Author`
 * **Mobile friendly**: Your blog works with mobile devices and desktop computers
 * **Search friendly**: Your blog supports search engines and clean-URLs

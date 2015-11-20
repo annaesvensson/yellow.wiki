@@ -4,7 +4,7 @@ Alle Einstellungen befinden sich im `system`-Verzeichnis. Hier machst du Anpassu
 
 ![Screenshot](images/system-screenshot.png)
 
-Das `config`-Verzeichnis enthält Konfigurationsdateien. Das `plugins`-Verzeichnis ist für die Yellow-Software und zusätzliche Funktionen. Das `themes`-Verzeichnis ist für das Aussehen deiner Webseite zuständig. Änderungen in diesen Verzeichnissen wirkt sich auf die gesamte Webseite aus.
+Das `config`-Verzeichnis enthält Einstellungen. Das `plugins`-Verzeichnis enthält die Yellow-Software. Das `themes`-Verzeichnis ist für das Aussehen der Webseite zuständig. Änderungen in diesen Verzeichnissen wirkt sich auf die gesamte Webseite aus.
 
 Einstellungen
 -------------
@@ -17,7 +17,7 @@ Die zentrale Konfigurationsdatei ist `system/config/config.ini`. Hier ist ein Be
 
 Dort kann man Standardeinstellungen festlegen. Bei einer neuen Installation sollte man `Sitename`, `Author` und `Language` anpassen. Es gibt [Sprachen](https://github.com/datenstrom/yellow-extensions/tree/master/languages) zum Herunterladen.
 
-Falls Probleme auftreten wird eine Fehlerseite mit einem [Statuscode](http://de.wikipedia.org/wiki/HTTP-Statuscode) angezeigt. Die Datei `system/config/page-error-404.txt` legt fest wie eine fehlende Datei aussieht.
+Falls Probleme auftreten wird eine Fehlerseite angezeigt. Wenn der Webbrowser eine Datei anfragt die der Webserver nicht finden kann wird "File not found" angezeigt. Die Datei `system/config/page-error-404.txt` legt fest wie eine fehlende Datei aussieht.
 
 Erweiterungen
 -------------

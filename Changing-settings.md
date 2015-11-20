@@ -2,7 +2,7 @@ All settings are located in the `system` folder. You can adjust your website her
 
 ![Screenshot](images/system-screenshot.png)
 
-The `config` folder contains configuration files. The `plugins` folder is for the Yellow software and additional features. The `themes` folder is for the visual design of your website. Changes in these folders affect the entire website.
+The `config` folder contains configuration files. The `plugins` folder contains the Yellow software. The `themes` folder is for the visual design of your website. Changes in these folders affect the entire website.
 
 Configuration
 -------------
@@ -15,7 +15,7 @@ The main configuration file is `system/config/config.ini`. Here's an example:
 
 You can define the default settings of your website here. For a new installation you should set `Sitename`, `Author` and `Language`. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download. 
 
-When something goes wrong your website will show an error page with a [status code](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes). The file `system/config/page-error-404.txt` defines how a missing file looks like.
+When something goes wrong an error page is shown. When a web browser requests a file that the web server cannot find your website will show a “File not found” page. The file `system/config/page-error-404.txt` defines how a missing file looks like.
 
 Extensions
 ----------
