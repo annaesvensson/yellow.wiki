@@ -4,7 +4,7 @@ Tout les paramètres de votre site web se trouvent dans le dossier `system`. Vou
 
 ![Screenshot](https://raw.githubusercontent.com/wiki/datenstrom/yellow/images/system-screenshot.png)
 
-Le dossier `config` contient les fichiers de configurations. Le dossier `plugins` contient l'application Yellow et des fonctionnalités supplémentaires. Le dossier `themes` concerne l'aspect visuel de votre site web. Apporter des changements dans ces dossiers affectera entièrement votre site web.
+Le dossier `config` contient les fichiers de configurations. Le dossier `plugins` contient l'application Yellow. Le dossier `themes` concerne l'aspect visuel de votre site web. Apporter des changements dans ces dossiers affectera entièrement votre site web.
 
 Configuration
 -------------
