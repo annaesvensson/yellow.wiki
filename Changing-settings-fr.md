@@ -15,7 +15,7 @@ Le fichier de configuration principal est `system/config/config.ini`. Voici un e
     Language: fr
     Theme: flatsite
 
-Vous pouvez y définir les paramètres par défaut pour votre site web. Lors d'une nouvelle installation, il est conseillé de changer le titre de votre site `Sitename`, l'auteur `Author`, et la langue `Language`. Sur ce point, vous devrez [télécharger la langue](https://github.com/datenstrom/yellow-extensions/tree/master/languages) correspondante.
+Vous pouvez y définir les paramètres par défaut pour votre site web. Lors d'une nouvelle installation, il est conseillé de changer le titre de votre site `Sitename`, l'auteur `Author`, et la langue `Language`. Tous les [paramètres](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) peuvent être ajustés individuellement au haut de la page. Sur ce point, vous devrez [télécharger la langue](https://github.com/datenstrom/yellow-extensions/tree/master/languages) correspondante.
 
 Quand quelque chose ne marche pas, votre site web vous indiquera l'erreur. Quand un navigateur web demande un fichier que le serveur web ne peut pas trouver, votre site web affichera "File not found". Le fichier `system/config/page-error-404.txt` définit l'aperçu d'une page introuvable.
 
