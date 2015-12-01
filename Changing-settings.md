@@ -13,7 +13,7 @@ The main configuration file is `system/config/config.ini`. Here's an example:
     Language: en
     Theme: flatsite
 
-You can define the default settings of your website here. For a new installation you should set `Sitename`, `Author` and `Language`. All [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) can be adjusted individually at the top of a page. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download. 
+You can define the default settings of your website here. For a new installation you should set `Sitename`, `Author` and `Language`. The [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) can be adjusted individually at the top of a page. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download. 
 
 When something goes wrong an error page is shown. When a web browser requests a file that the web server cannot find your website will show a “File not found” page. The file `system/config/page-error-404.txt` defines how a missing file looks like.
 
