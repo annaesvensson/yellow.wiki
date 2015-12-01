@@ -97,7 +97,7 @@ Title: File not found
 The requested file was not found. Oh no...
 ~~~~
 
-If you use Yellow as a flat-file CMS there's nothing more to configure. If you use Yellow as a static site generator there's one additional step. Configure your web server to display a custom error page instead of its default 404 page. 
+If you use Yellow as a flat-file CMS there's nothing more to configure. If you use Yellow as a static site generator there's one additional step. Configure your web server to display your custom error page instead of its default 404 page. 
 
 For [Apache](http://httpd.apache.org) add the following to your configuration file:
 
