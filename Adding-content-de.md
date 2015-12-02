@@ -4,11 +4,11 @@ Alle Inhalte befinden sich im `content`-Verzeichnis. Hier aktualisierst du deine
 
 ![Screenshot](images/content-screenshot.png)
 
-Die [Installation von Yellow](https://github.com/datenstrom/yellow/) kommt mit zwei Seiten. Das ist nur ein Beispiel um loszulegen, verändere es so wie du willst. Alle `content`-Verzeichnisse stehen auf deiner Webseite zur Verfügung. In jedem Verzeichnis gibt es eine Datei mit Namen `page.txt` oder dem Namen des Verzeichnisses. Man kann auch weitere Textdateien hinzufügen. Im Prinzip ist das was du im Dateimanager siehst die Webseite die du bekommst.
+Die [Installation von Yellow](https://github.com/datenstrom/yellow/) kommt mit zwei Seiten. Das ist nur ein Beispiel um loszulegen, verändere alles so wie du willst. Alle `content`-Verzeichnisse stehen auf deiner Webseite zur Verfügung. In jedem Verzeichnis gibt es eine Datei mit Namen `page.txt` oder dem Namen des Verzeichnisses. Man kann auch weitere Textdateien hinzufügen. Im Prinzip ist das was du im Dateimanager siehst die Webseite die du bekommst.
 
 Dateien und Verzeichnisse
 -------------------------
-Die Navigation wird automatisch aus deinen `content`-Verzeichnissen erstellt. Es werden nur Verzeichnisse mit einem Präfix in der Navigation angezeigt. Verzeichnisse mit Präfix sind für sichtbare Seiten, Verzeichnisse ohne Präfix sind für unsichtbare Seiten. Der Unterschied ist dass nur die sichtbaren Seiten in Navigation, Suche und so weiter auftauchen. Alle Dateien und Verzeichnisse können einen Präfix benutzen:
+Die Navigation wird automatisch aus deinen `content`-Verzeichnissen erstellt. Es werden nur Verzeichnisse mit einem Präfix in der Navigation angezeigt. Verzeichnisse mit Präfix sind für sichtbare Seiten, Verzeichnisse ohne Präfix sind für unsichtbare Seiten. Der Unterschied ist dass nur die sichtbaren Seiten in Navigation und Suche auftauchen. Alle Dateien und Verzeichnisse können einen Präfix benutzen:
 
 1. Verzeichnisse können einen numerischen Präfix haben, z.B. `1-home` `2-about`
 2. Dateien können einen Datumspräfix haben, z.B. `2013-04-07-blog-example.txt`

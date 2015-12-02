@@ -4,7 +4,7 @@ Alle Medien befinden sich im `media`-Verzeichnis. Hier speicherst du Bilder und 
 
 ![Screenshot](images/media-screenshot.png)
 
-Das `downloads`-Verzeichnis enthält Dateien zum Herunterladen. Das `images`-Verzeichnis ist zum Speichern deiner Bilder. Bei einer kleinen Webseite kannst du alle Bilder in ein Verzeichnis ablegen, ansonsten benutzt man mehrere Verzeichnisse. Alle `media`-Verzeichnisse und Dateitypen stehen auf deiner Webseite zur Verfügung. Du kannst weitere Verzeichnisse erstellen und Medien so organisieren wie du willst.
+Alle `media`-Verzeichnisse und Dateitypen stehen auf deiner Webseite zur Verfügung. Das `downloads`-Verzeichnis enthält Dateien zum Herunterladen. Das `images`-Verzeichnis ist zum Speichern deiner Bilder gedacht. Bei einer kleinen Webseite kannst du alle Bilder in ein Verzeichnis ablegen. Du kannst auch weitere Verzeichnisse erstellen und Medien so organisieren wie du willst.
 
 Bilder
 ------

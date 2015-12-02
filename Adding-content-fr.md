@@ -4,11 +4,11 @@ Les pages de votre site se trouvent dans le dossier `content`. Vous pouvez mettr
 
 ![Screenshot](https://raw.githubusercontent.com/wiki/datenstrom/yellow/images/content-screenshot.png)
 
-L'[installation de Yellow](https://github.com/datenstrom/yellow/) propose deux pages par défaut. Elles sont juste un exemple pour commencer, modifiez-les comme vous le souhaitez. Le contenu de tout les dossiers présents dans `content` est accessible sur votre site. Chaque dossier dispose d'un fichier appelé `page.txt` ou 'nom-du-fichier.txt`. Vous pouvez y ajouter d'autres fichiers texte. Par principe, ce que vous voyez dans votre gestionnaire de fichiers représente le site web que vous aurez.
+L'[installation de Yellow](https://github.com/datenstrom/yellow/) propose deux pages par défaut. Elles sont juste un exemple pour commencer, tout changer comme vous le souhaitez. Le contenu de tout les dossiers présents dans `content` est accessible sur votre site. Chaque dossier dispose d'un fichier appelé `page.txt` ou 'nom-du-fichier.txt`. Vous pouvez y ajouter d'autres fichiers texte. Par principe, ce que vous voyez dans votre gestionnaire de fichiers représente le site web que vous aurez.
 
 Fichiers et dossiers
 --------------------
-La navigation est automatiquement créée à partir de vos dossiers présents dans le dossier `content`. Seuls les dossiers avec un préfixe sont présentés dans la navigation. Les dossiers avec un préfixe sont pour les pages visibles, les dossiers sans préfixes sont pour les pages invisibles. La différence est que seules les pages visibles apparaissent dans la navigation, dans la recherche et ainsi de suite. Tous les fichiers et les dossiers peuvent avoir un préfixe:
+La navigation est automatiquement créée à partir de vos dossiers présents dans le dossier `content`. Seuls les dossiers avec un préfixe sont présentés dans la navigation. Les dossiers avec un préfixe sont pour les pages visibles, les dossiers sans préfixes sont pour les pages invisibles. La différence est que seules les pages visibles apparaissent dans la navigation et dans la recherche. Tous les fichiers et les dossiers peuvent avoir un préfixe:
 
 1. Avec un préfixe numérique, p. ex. `1-home` `2-about`
 2. Avec un préfixe de la date, p. ex. `2013-04-07-blog-example.txt`
