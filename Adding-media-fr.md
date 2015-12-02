@@ -4,7 +4,7 @@ Les fichiers sont localisés dans le dossier `media`. Vous pouvez y placer des i
 
 ![Screenshot](https://raw.githubusercontent.com/wiki/datenstrom/yellow/images/media-screenshot.png)
 
-Tout les types de fichiers présents dans le répertoire `media` sont accessibles sur votre site web. Le répertoire `downloads` contient des fichiers à télécharger. Le répertoire `images` est l'endroit où stocker vos images. Pour un petit site web, mettez-y toutes vos images. Vous pouvez aussi créer des dossiers additionnels et organiser vos fichiers comme il vous convient.
+Tout les fichiers présents dans le répertoire `media` sont accessibles sur votre site web. Le répertoire `downloads` contient des fichiers à télécharger. Le répertoire `images` est l'endroit où stocker vos images. Pour un petit site web, mettez-y toutes vos images. Vous pouvez aussi créer des dossiers additionnels et organiser vos fichiers comme il vous convient.
 
 Images
 ------
