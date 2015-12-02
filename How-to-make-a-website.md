@@ -84,7 +84,7 @@ Check out the result in the [Yellow demo](http://demo.datenstrom.se/).
 ## Website features
 
 * **Multiple plugins**: You can create small web pages, blogs and wikis
-* **Multiple themes**: You can can create pages with different designs
+* **Multiple themes**: You can can create pages with different visual designs
 * **Mobile friendly**: Your website works with mobile devices and desktop computers
 * **Search friendly**: Your website supports search engines and clean-URLs
 * **No database**: Everything is just files and folders.
