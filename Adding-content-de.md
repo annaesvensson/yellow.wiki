@@ -14,7 +14,7 @@ Die Navigation wird automatisch aus deinen `content`-Verzeichnissen erstellt. Es
 2. Dateien können einen Datumspräfix haben, z.B. `2013-04-07-blog-example.txt`
 3. Ohne Präfix bedeutet es gibt keine besondere Reihenfolge, z.B. `wiki-page.txt`
 
-Präfix und Suffix werden aus der Adresse entfernt, damit es besser aussieht. Zum Beispiel ist Verzeichnis `content/2-about/` vorhanden als `http://website/about/`. Die Datei `content/2-about/contact.txt` wird zu `http://website/about/contact`.
+Präfix und Suffix werden aus der Adresse entfernt, damit es besser aussieht. Zum Beispiel ist das Verzeichnis `content/2-about/` vorhanden als `http://website/about/`. Die Datei `content/2-about/contact.txt` wird zu `http://website/about/contact`.
 
 Textdateien
 -----------
@@ -27,7 +27,7 @@ Lass uns einen Blick auf Textdateien werfen. Öffne die Datei `content/1-home/pa
     
     Du kannst [edit - diese Seite bearbeiten] oder einen Texteditor benutzen.
 
-Du kannst Seiten mit [Markdown](http://de.wikipedia.org/wiki/Markdown) und  [HTML](http://de.wikipedia.org/wiki/HTML) schreiben. Markdown ist eine praktische Art um Webseiten zu bearbeiten. Zum größten Teil schreibt man Text wie eine E-Mail und es wird zur Webseite. Hier ist ein Beispiel wie man Text formatiert:
+Du kannst Seiten mit [Markdown](http://de.wikipedia.org/wiki/Markdown) und [HTML](http://de.wikipedia.org/wiki/HTML) schreiben. Markdown ist eine praktische Art um Webseiten zu bearbeiten. Zum größten Teil schreibt man Text wie eine E-Mail und es wird zur Webseite. Hier ist ein Beispiel wie man Text formatiert:
 
     Normal *Kursiv* **Fettschrift** `Code`
 
