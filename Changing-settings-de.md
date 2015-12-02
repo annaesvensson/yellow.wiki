@@ -15,7 +15,7 @@ Die zentrale Konfigurationsdatei ist `system/config/config.ini`. Hier ist ein Be
     Language: de
     Theme: flatsite
 
-Dort kann man Standardeinstellungen festlegen. Bei einer neuen Installation sollte man `Sitename`, `Author` und `Language` anpassen. Es ist möglich unterschiedliche [Einstellungen](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) ganz oben auf jeder Seite festzulegen. Es gibt [Sprachen](https://github.com/datenstrom/yellow-extensions/tree/master/languages) zum Herunterladen.
+Dort kann man die Standardeinstellungen festlegen. Bei einer neuen Installation sollte man `Sitename`, `Author` und `Language` anpassen. Es ist möglich unterschiedliche [Einstellungen](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) ganz oben auf jeder Seite festzulegen. Es gibt [Sprachen](https://github.com/datenstrom/yellow-extensions/tree/master/languages) zum Herunterladen.
 
 Falls Probleme auftreten wird eine Fehlerseite angezeigt. Wenn der Webbrowser eine Datei anfragt die der Webserver nicht finden kann wird "File not found" angezeigt. Die Datei `system/config/page-error-404.txt` legt fest wie eine fehlende Datei aussieht.
 
