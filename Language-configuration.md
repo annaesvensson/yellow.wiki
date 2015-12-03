@@ -44,7 +44,7 @@ The screenshot shows the folders `1-en`, `2-de` and `3-fr`.  It gives you the fo
 
 ![Screenshot](images/multi-language-default.png)
 
-The screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives you the following URLs  `http://website/en/` `http://website/de/` `http://website/fr/`, plus a default page `http://website/` that detects the visitor's language. 
+The screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives you the following URLs  `http://website/en/` `http://website/de/` `http://website/fr/`, plus a default page `http://website/` that automatically detects the visitor's language. 
 
 After setting up the content, have a look at your website. You can use a [custom navigation](Yellow-customisation#custom-navigation), open file `system/config/config.ini` and change `Navigation: navigation-multilanguage`. You can also add a link to available languages somewhere on your website.
 
