@@ -51,7 +51,7 @@ After setting up the content, have a look at your website. You can use a [custom
 ## Language features
 * **Multiple languages**: You can can create pages in different languages
 * **Multiple users**: You can create user accounts in different languages
-* **Landing page**: You can automatically detect a visitor's language
+* **Landing page**: You can automatically detect the visitor's language
 * **Search friendly**: Your website supports search engines and clean-URLs
 * **No database**: Everything is just files and folders.
 
