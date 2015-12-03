@@ -387,11 +387,19 @@ YellowConfig::load key:language en
 ...
 ```
 
-You can also add a `[debug]` shortcut to a page. Here are some examples:
+You can also create a `[debug]` shortcut to show [debug information](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/core#how-to-use-the-core). Here's an example:  
 
-`[debug]` for Yellow version and server software  
-`[debug content]` for content configuration settings  
-`[debug server]` for server configuration settings  
-`[debug version]` for software version information  
+```
+---
+Title: Home
+---
+Your website works! 
+
+You can now [edit this page] or use your text editor. 
+
+[debug]
+[debug version]
+[debug server]
+``` 
 
 [Next: Yellow documentation →](Home)
