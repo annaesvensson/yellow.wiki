@@ -56,17 +56,12 @@ You can [edit this page]. The documentation gives you more information
 about how to create small web pages, blogs and wikis.
 ```
 
-You can add more [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) at the top of a page. Here are typical settings:
-
-`Title` = page title  
-`TitleNavigation` = page title shown in navigation  
-`Theme` = page theme  
-`Template` = page template  
+You can add more [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) at the top of a page.
 
 ## Creating a sidebar
 
-Your website can show a sidebar. The sidebar is shown on all pages in the same folder. 
-Create the file `sidebar.txt` in your home folder. Here's an example sidebar:
+To create a sidebar add the file `sidebar.txt` to a content folder. The sidebar 
+is automatically shown on all pages in the same folder. Here's an example sidebar:
 
 ```
 ---
@@ -78,8 +73,6 @@ Links
 * [Twitter](https://twitter.com/datenstromse)
 * [GitHub](https://github.com/datenstrom)
 ```
-
-Check out the result in the [Yellow demo](http://demo.datenstrom.se/).
 
 ## Website features
 

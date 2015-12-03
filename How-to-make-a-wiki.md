@@ -47,7 +47,8 @@ what's your favorite.
 
 ## Creating a sidebar
 
-Your wiki comes with a sidebar. The sidebar is automatically shown on all wiki pages. Open the file `sidebar.txt` in your wiki folder. Here's an example sidebar:
+To create a sidebar open the file `sidebar.txt` in your wiki folder. The sidebar 
+is automatically shown on all wiki pages. Here's an example sidebar:
 
 ```
 ---
@@ -75,8 +76,6 @@ Links
 
 [wikirecent /wiki/ 3]
 ```
-
-Check out the result in the [Yellow demo](http://demo.datenstrom.se/wiki/).
 
 ## Wiki features
 

@@ -79,8 +79,9 @@ Do you fika? [--more--]
 ```
 
 ## Creating a sidebar
-Your blog can show a sidebar. The sidebar is automatically shown on all blog pages. 
-Create the file `sidebar.txt` in your blog folder.  Here's an example sidebar:
+
+To create a sidebar add the file `sidebar.txt` to your blog folder. The sidebar 
+is automatically shown on all blog pages. Here's an example sidebar:
 
 ```
 ---
@@ -108,8 +109,6 @@ Archive
 
 [blogarchive /blog/]
 ```
-
-Check out the result in the [Yellow demo](https://demo.datenstrom.se/blog/).
 
 ## Blog features
 

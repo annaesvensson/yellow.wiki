@@ -6,53 +6,86 @@ Plugins add more features to your website. The installation of Yellow doesn't co
 
 Themes
 ------
-The visual design of your website is defined with themes. There's a default theme for all pages. A different theme can be defined in the settings at the top of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Otherwise, Yellow checks if there's a theme with the name of the current folder.
+Themes define the visual design of your website. There's a default theme for all pages. A different theme can be defined in the [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) at the top of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Yellow checks automatically if there's a theme with the name of the current folder. There are [themes](http://demo.datenstrom.se/themes/) you can download.
 
-Start with a theme that you like. There are [themes](http://demo.datenstrom.se/themes/) you can download.
+Templates
+---------
+Templates define the functionality of your website. There's a default template for all pages. A different template can be defined in the [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) at the top of a page, for example `Template: default` uses the file `system/themes/templates/default.html`. Yellow checks automatically if there's a template with the name of the current folder.
 
-Templates and snippets
-----------------------
-The functionality of your website is defined with templates. There's a default template for all pages. A different template can be defined in the settings at the top of a page, for example `Template: default` uses the file `system/themes/templates/default.html`. Otherwise, Yellow checks if there's a template with the name of the current folder. Here's an example template:
+Here's an example template:
 
     <?php $yellow->snippet("header") ?>
     <?php $yellow->snippet("content-sidebar") ?>
     <?php $yellow->snippet("content-main") ?>
     <?php $yellow->snippet("footer") ?>
 
-Snippets are the building blocks of your website. They are small pieces of code.  You can put everything into one file, but it's more practical to split things up into snippets and reuse them later. For example the file `system/themes/snippets/content-main.php` shows the title and content of a page:
+Snippets are the building blocks of your website. They are small pieces of code. You can put everything into one template, but it's often more practical to split things up into multiple files and reuse them. For example the file `system/themes/snippets/content-main.php` shows title and content of a page:
 
     <div class="content main">
     <h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
     <?php echo $yellow->page->getContent() ?>
     </div>
 
-Create your own code with the [Yellow API](Yellow-API). Have a look at existing [snippets](https://github.com/datenstrom/yellow/tree/master/system/themes/snippets).
+Custom template
+---------------
+To use a custom template set the `Template` setting at the top of a page. You can also create a template with the name of a content folder, then it will be used automatically. This allows to put PHP code into Yellow and generate any HTML code you want. 
+
+Here's an example template file `system/themes/templates/home.html`:
+
+    <?php $yellow->snippet("header") ?>
+    <?php $yellow->snippet("content-sidebar") ?>
+    <?php $yellow->snippet("content-home") ?>
+    <?php $yellow->snippet("footer") ?>
+
+Here's an example snippet file `system/themes/snippets/content-home.php`:
+
+    <div class="content main">
+    <h1><?php echo $yellow->page->getHtml("titleContent") ?></h1>
+    <?php echo $yellow->page->getContent() ?>
+    <?php /* Add more code here */ ?>
+    </div>
 
 Custom navigation
 -----------------
-The navigation is one of the first things that people want to adjust. There's a default navigation which is created from top level pages. A different navigation can be defined in the settings at the top of a page, for example `Navigation: navigation` uses the file `system/themes/snippets/navigation.php`. The following options are available:
+To use a custom navigation set the `Navigation` setting at the top of a page. You can also create your own navigation snippet, if the snippets that come with Yellow don't fit. This allows to create any navigation you want.
 
-`navigation` = navigation with top level pages  
-`navigation-tree` = navigation with dropdown menu   
-`navigation-multilanguage` = navigation with [language selection](https://github.com/datenstrom/yellow/wiki/Language-configuration#multi-language-mode)     
-`navigation-search` = search bar from the [search plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)  
-`navigation-sidebar` = navigation in the sidebar 
- 
-You can also change the navigation snippet. Here's a navigation with external links:
+The following navigation settings are available:
+
+`Navigation: navigation` shows navigation with top level pages  
+`Navigation: navigation-tree` shows navigation with dropdown menu   
+`Navigation: navigation-multilanguage`  shows navigation with [language selection](https://github.com/datenstrom/yellow/wiki/Language-configuration#multi-language-mode)   
+`Navigation: navigation-search`  shows search bar from the [search plugin](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)  
+`Navigation: navigation-sidebar` shows navigation in the sidebar  
+
+Here's an example snippet file `system/themes/snippets/navigation.php`:
+
+    <?php $pages = $yellow->pages->top() ?>
+    <?php $yellow->page->setLastModified($pages->getModified()) ?>
+    <div class="navigation">
+    <ul>
+    <?php foreach($pages as $page): ?>
+    <li><a<?php echo $page->isActive() ? " class=\"active\"" : "" ?> href="<?php echo $page->getLocation() ?>"><?php echo $page->getHtml("titleNavigation") ?></a></li>
+    <?php endforeach ?>
+    <?php /* Add more code here */ ?>
+    </ul>
+    </div>
+    <div class="navigation-banner"></div>
+
+Custom sidebar
+--------------
+To use a custom sidebar add the file `sidebar.txt` to a content folder. The sidebar is automatically shown on all pages in the same folder. If you want a page with a different sidebar, set the `Sidebar` setting at the top of a page. 
+
+Here's an example sidebar file `content/1-home/sidebar.txt`:
 
 ```
-<?php $pages = $yellow->pages->top() ?>
-<?php $yellow->page->setLastModified($pages->getModified()) ?>
-<div class="navigation">
-<ul>
-<?php foreach($pages as $page): ?>
-<li><a<?php echo $page->isActive() ? " class=\"active\"" : "" ?> href="<?php echo $page->getLocation() ?>"><?php echo $page->getHtml("titleNavigation") ?></a></li>
-<?php endforeach ?>
-<li><a href="https://twitter.com/datenstromse">Twitter</a></li>
-<li><a href="https://github.com/datenstrom">GitHub</a></li>
-</ul>
-</div>
-<div class="navigation-banner"></div>
+---
+Title: Sidebar
+Status: hidden
+---
+Links
+
+* [Twitter](https://twitter.com/datenstromse)
+* [GitHub](https://github.com/datenstrom)
 ```
 
 [Next: Yellow API →](Yellow-API)
