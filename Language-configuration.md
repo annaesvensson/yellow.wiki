@@ -36,11 +36,11 @@ There are [languages](https://github.com/datenstrom/yellow-extensions/tree/maste
 
 ## Multi language mode
 
-The second option is to enable multi language mode and translate the whole website. Open file `system/config/config.ini` and change `MultiLanguageMode: 1`. Create a new folder `1-en` in your `content` folder, put all your previous content inside this folder. This is now the default language for your website.
+The second option is to enable multi language mode and translate the whole website. Open file `system/config/config.ini` and change `MultiLanguageMode: 1`. Create a new folder `1-en` in your `content` folder, put all your previous content inside this folder. Here's an example:
 
 ![Screenshot](images/multi-language.png)
 
-The screenshot shows the folders `1-en`, `2-de` and `3-fr`.  It gives you the following URLs `http://website/` `http://website/de/` `http://website/fr/` for English, German and French. Here's another configuration:
+The screenshot shows the folders `1-en`, `2-de` and `3-fr`.  It gives you the following URLs `http://website/` `http://website/de/` `http://website/fr/` for English, German and French. Here's another example:
 
 ![Screenshot](images/multi-language-default.png)
 
