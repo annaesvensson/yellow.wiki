@@ -46,7 +46,7 @@ The screenshot shows the folders `1-en`, `2-de` and `3-fr`.  It gives you the fo
 
 The screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives you the following URLs  `http://website/en/` `http://website/de/` `http://website/fr/`, plus a default page `http://website/` that automatically detects the visitor's language. 
 
-You need to download [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) for each language used on your website. After setting up languages, have a look at your website. You can use a [custom navigation](Yellow-customisation#custom-navigation) to show a language selection, open file `system/config/config.ini` and change `Navigation: navigation-multilanguage`. 
+You need to download [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) for each language used on your website. You can use a [custom navigation](Yellow-customisation#custom-navigation) to show a language selection, open file `system/config/config.ini` and change `Navigation: navigation-multilanguage`. 
 
 ## Language features
 * **Multiple languages**: You can can create pages in different languages
