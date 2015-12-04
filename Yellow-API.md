@@ -363,7 +363,7 @@ You can now [edit this page] or use your text editor.
 [debug]
 ``` 
 
-This will show your current software. If you are a developer, enable the debug 
+This will show current software version. If you are a developer, enable the debug 
 mode and Yellow can show additional debug information. Open the file `system/plugins/core.php` and change 
 first line to `<?php define("DEBUG", 1);`  
 
