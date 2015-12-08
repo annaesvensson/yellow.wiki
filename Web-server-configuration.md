@@ -112,7 +112,7 @@ For [Nginx](http://nginx.org/) add the following to your configuration file:
     error_page 404 /404.html;
 
 ## Troubleshooting
-If you have any trouble installing your website, please contact your web hosting provider or [report a problem](https://github.com/datenstrom/yellow/issues). To see the current Yellow version add a `[yellow]` shortcut to a page. Here's an example:
+If you have any trouble installing your website, please [report a problem](https://github.com/datenstrom/yellow/issues). To see the current Yellow version add a `[yellow]` shortcut to a page. Here's an example:
 
 ```
 ---
