@@ -16,11 +16,4 @@ If you have more than one person editing a website, enable safe mode and only Ma
 
 You can test the safe mode in the [Yellow demo](http://demo.datenstrom.se/).
 
-## Security features
-* **HTTPS only**: You can enable secure connection on your web server
-* **HTML filter**: You can disable HTML and JavaScript in content files
-* **Link filter**: You can restrict links to http/https/ftp/mailto protocol
-* **Secure login**: Passwords are stored with bcrypt per default 
-* **No database**: Everything is just files and folders.
-
 [Next: Web server configuration →](Web-server-configuration)

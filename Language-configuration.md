@@ -48,11 +48,4 @@ The screenshot shows the folders `1-en`, `2-de`, `3-fr` and `default`. It gives 
 
 You need to download [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) for each language used on your website. You can use a [custom navigation](Yellow-customisation#custom-navigation), open file `system/config/config.ini` and change `Navigation: navigation-multilanguage`. You can also add a language selection somewhere else on your website. 
 
-## Language features
-* **Multiple languages**: You can can create pages in different languages
-* **Multiple users**: You can create user accounts in different languages
-* **Landing page**: You can automatically detect the visitor's language
-* **Search friendly**: Your website supports search engines and clean-URLs
-* **No database**: Everything is just files and folders.
-
 [Next: Security configuration →](Security-configuration)
