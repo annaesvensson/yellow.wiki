@@ -2,7 +2,7 @@ Here's how to set up different [web servers](http://news.netcraft.com/archives/c
 
 ## Apache
 
-The default configuration for the [Apache](http://httpd.apache.org) web server.
+An example configuration for the [Apache](http://httpd.apache.org) web server.
 
 ```apache
 <IfModule mod_rewrite.c>
@@ -14,6 +14,15 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^ yellow.php [L]
 </IfModule>
+```
+
+The Apache configuration or virtual host should include:
+
+```apache
+<Directory /var/www/website/>
+    Options Indexes
+    AllowOverride All
+</Directory>
 ```
 
 ## Lighttpd
@@ -111,18 +120,6 @@ For [Nginx](http://nginx.org/) add the following to your configuration file:
 
     error_page 404 /404.html;
 
-## Troubleshooting
-If you have any trouble installing your website, please [report a problem](https://github.com/datenstrom/yellow/issues). To see the current Yellow version add a `[yellow]` shortcut to a page. Here's an example:
+If you have any trouble installing your website, please [report a problem](Yellow-community).
 
-```
----
-Title: Home
----
-Your website works! 
-
-You can now [edit this page] or use your text editor. 
-
-[yellow]
-```
-
-[Next: Yellow community →](Yellow-community)
+[Next: Language configuration →](Language-configuration)

@@ -19,9 +19,9 @@
 
 #### Configurations
 
+* [Web server configuration](Web-server-configuration)
 * [Language configuration](Language-configuration)
 * [Security configuration](Security-configuration)
-* [Web server configuration](Web-server-configuration)
 
 #### Developers
 

@@ -26,4 +26,4 @@ Check out an [example configuration](https://github.com/datenstrom/yellow-demo/b
 * **Home pages**: You can restrict what user accounts can edit
 * **No database**: Everything is just files and folders.
 
-[Next: Language configuration →](Language-configuration)
+[Next: Web server configuration →](Web-server-configuration)

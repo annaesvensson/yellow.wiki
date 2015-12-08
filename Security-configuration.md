@@ -16,4 +16,4 @@ If you have more than one person editing a website, enable safe mode and only Ma
 
 You can test the safe mode in the [Yellow demo](http://demo.datenstrom.se/).
 
-[Next: Web server configuration →](Web-server-configuration)
+[Next: Yellow community →](Yellow-community)
