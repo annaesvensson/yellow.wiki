@@ -16,7 +16,7 @@ RewriteRule ^ yellow.php [L]
 </IfModule>
 ```
 
-The Apache configuration or virtual host should include:
+Enable the rewrite module, the Apache configuration or virtual host should include:
 
 ```apache
 <Directory /var/www/website/>
