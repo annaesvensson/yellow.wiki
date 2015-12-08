@@ -57,7 +57,7 @@ Return [page collection](#yellow-page-collection) with additional pages for curr
 Return related page
 
 **$yellow->page->getLocation()**  
-Return absolute page location
+Return absolute page location, [see notes about locations](#notes)
 
 **$yellow->page->getUrl()**  
 Return page URL with server scheme and server name
@@ -387,5 +387,13 @@ YellowConfig::load key:author Yellow
 YellowConfig::load key:language en
 ...
 ```
+
+Notes
+-----
+Tips and explanations for developers: 
+
+1. Yellow works with relative locations, this means relative to your `ServerBase`. In your own code you can use `$yellow->page->location` to access the relative page location and `$yellow->page->getLocation()` to access the absolute page location. This is known to not be a good solution and will probably be changed with the next redesign. [Read more](https://github.com/datenstrom/yellow/issues/127).
+
+2. Configuration, text strings and settings are stored starting with a upper case character, for example `Title`. The internal data has always been starting with a lower case character and they are converted when loading from files. Which means your code need to access data with a lowercase name, for example `title`. This is known to cause confusion and feedback is very welcome. [Read more](https://github.com/datenstrom/yellow/issues/126).
 
 [Next: Yellow documentation →](Home)
