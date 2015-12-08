@@ -224,7 +224,7 @@ Yellow config
 The following gives access to configuration:
 
 **$yellow->config->get($key)**  
-Return configuration
+Return configuration, [see notes about configuration](#notes)
 
 **$yellow->config->getHtml($key)**  
 Return configuration, HTML encoded
@@ -243,7 +243,7 @@ Yellow text
 The following gives access to text strings:
 
 **$yellow->text->get($key)**  
-Return text string
+Return text string, [see notes about text strings](#notes)
 
 **$yellow->text->getHtml($key)**  
 Return text string, HTML encoded
@@ -394,6 +394,6 @@ Tips and explanations for developers:
 
 1. Yellow works with relative locations, this means relative to your `ServerBase`. In your own code you can use `$yellow->page->location` to access the relative page location and `$yellow->page->getLocation()` to access the absolute page location. This is known to not be a good solution and will probably be changed with the next redesign. [Read more](https://github.com/datenstrom/yellow/issues/127).
 
-2. Configuration, text strings and settings are stored starting with a upper case character, for example `Title`. The internal data has always been starting with a lower case character and they are converted when loading from files. Which means your code need to access data with a lowercase name, for example `title`. This is known to cause confusion and feedback is very welcome. [Read more](https://github.com/datenstrom/yellow/issues/126).
+2. Configuration, text strings and settings are stored starting with a upper case character, for example `Title`. The internal data has always been starting with a lower case character and it's converted when loading from files. Which means your code need to access data with a lowercase name, for example `title`. This is known to cause confusion and feedback is very welcome. [Read more](https://github.com/datenstrom/yellow/issues/126).
 
 [Next: Yellow documentation →](Home)
