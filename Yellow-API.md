@@ -350,22 +350,7 @@ When dates are displayed they are converted to a language specific date:
 
 Debugging
 ---------
-Open the file `content/1-home/page.txt` and add a debug [shortcut](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/core#how-to-use-the-core). Here's an example:
-
-```
----
-Title: Home
----
-Your website works! 
-
-You can now [edit this page] or use your text editor. 
-
-[debug]
-``` 
-
-This will show current software version. If you are a developer, enable the debug 
-mode and Yellow can show additional debug information. Open the file `system/plugins/core.php` and change 
-first line to `<?php define("DEBUG", 1);`  
+Open the file `system/plugins/core.php` and change first line to `<?php define("DEBUG", 1);`  
 
 ```
 YellowCore::sendPage Content-Type: text/html; charset=UTF-8

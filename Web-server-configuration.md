@@ -76,7 +76,7 @@ server {
 ## Static website
 Yellow is a flat-file CMS and a static site generator. As a static site generator, it offers a build command that you can run from within a folder containing the Yellow installation and it then outputs a completely static website.
 
-You can create files from the [command line](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/commandline). Open the file `system/config/config.ini` and configure `ServerScheme`, `ServerName`, `ServerBase` and `ServerTime`. You see the current settings by adding a `[debug server]` shortcut to a page.
+You can create files from the [command line](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/commandline). Open the file `system/config/config.ini` and configure `ServerScheme`, `ServerName`, `ServerBase` and `ServerTime`. You see the current settings by adding a `[yellow server]` shortcut to a page.
 
 1. Open a terminal window.
 2. Go to your Yellow installation, where the `yellow.php` is.
