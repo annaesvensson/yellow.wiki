@@ -16,7 +16,7 @@ RewriteRule ^ yellow.php [L]
 </IfModule>
 ```
 
-Enable the rewrite module. The Apache configuration or virtual host should include:
+Enable the rewrite module. The Apache main configuration or virtual host should include:
 
 ```apache
 <Directory /var/www/website/>
@@ -120,6 +120,6 @@ For [Nginx](http://nginx.org/) add the following to your configuration file:
 
     error_page 404 /404.html;
 
-If you have any trouble with a web hosting, please [report a problem](Yellow-community).
+If you have any trouble with a web server, please [report a problem](Yellow-community).
 
 [Next: Language configuration →](Language-configuration)
