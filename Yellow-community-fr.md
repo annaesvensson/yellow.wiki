@@ -7,8 +7,8 @@ Entrez en contact avec d'autres utilisateurs de Yellow
 
 Vous êtes au bon endroit, nous sommes là pour vous aider
 
+* [Afficher la version du Yellow est installé](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/core#example)
 * [Discuter des problèmes et suggestions](https://github.com/datenstrom/yellow/issues)
-* [Suivre sur Twitter](https://twitter.com/datenstromse)
 * [Interroger un humain](http://datenstrom.se/contact/)
 * [Soutien aux entreprises](http://mayberg.se/services/)
 
@@ -16,10 +16,10 @@ Vous êtes au bon endroit, nous sommes là pour vous aider
 
 Vous pouvez nous aider, toute contribution est la bienvenue
 
-* [Traduire le logiciel dans d'autres langues](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
+* [Traduire Yellow dans d'autres langues](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
 * [Développer une fonction utile et créer plus de plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
 * [Concevoir un beau site et créer plus de thèmes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
-* [Soutenez notre travail avec Bitcoin](http://datenstrom.se/contact/donation)
+* [Suivez-nous sur Twitter](https://twitter.com/datenstromse) [et GitHub](https://github.com/datenstrom)
 
 ## Remerciements
 
