@@ -6,7 +6,7 @@ Tausche dich mit anderen Yellow-Benutzern aus.
 
 Hier bist du an der richtigen Stelle, wir helfen dir weiter.
 
-* [Zeige welche Yellow Version installiert ist](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/core#example)
+* [Zeige an welche Yellow Version installiert ist](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/core#example)
 * [Diskutiere Probleme und Vorschläge](https://github.com/datenstrom/yellow/issues)
 * [Frage einen Menschen](http://datenstrom.se/contact/)
 * [Support für Firmen](http://mayberg.se/services/)
