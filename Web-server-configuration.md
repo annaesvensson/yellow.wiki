@@ -16,7 +16,21 @@ RewriteRule ^ yellow.php [L]
 </IfModule>
 ```
 
-Enable the rewrite module. The Apache main configuration or virtual host should include:
+On a shared web server, add a `RewriteBase` to your configuration file:
+
+```apache
+<IfModule mod_rewrite.c>
+RewriteEngine on
+RewriteBase /~userid/
+DirectoryIndex index.html yellow.php
+RewriteRule ^(cache|content|system)/ error [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ yellow.php [L]
+</IfModule>
+```
+
+On your own web server, enable the rewrite module and include in the virtual host:
 
 ```apache
 <Directory /var/www/website/>
