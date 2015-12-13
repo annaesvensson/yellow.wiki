@@ -30,7 +30,7 @@ RewriteRule ^ yellow.php [L]
 </IfModule>
 ```
 
-On your own web server, enable the rewrite module and include in the virtual host:
+On your own web server, enable the rewrite module and update the virtual host:
 
 ```apache
 <Directory /var/www/website/>
@@ -133,7 +133,5 @@ For [Lighttpd](http://www.lighttpd.net) add the following to your configuration 
 For [Nginx](http://nginx.org/) add the following to your configuration file:
 
     error_page 404 /404.html;
-
-If you have any trouble with a web server, please [report a problem](Yellow-community).
 
 [Next: Language configuration →](Language-configuration)
