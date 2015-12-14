@@ -30,7 +30,7 @@ RewriteRule ^ yellow.php [L]
 </IfModule>
 ```
 
-On your own web server, enable the rewrite module. The administrator should run `a2enmod rewrite` and set `AllowOverride All` for the directory containing Yellow. When the rewrite module isn't enabled your website will show a "Server error" page. 
+On your own web server, enable the rewrite module. The administrator should set `AllowOverride All` for the directory containing Yellow. When the rewrite module isn't enabled your website will show a "Server error" page. 
 
 ## Lighttpd
 
