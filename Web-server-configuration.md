@@ -2,7 +2,7 @@ Here's how to set up different [web servers](http://news.netcraft.com/archives/c
 
 ## Apache
 
-An example configuration for the [Apache](http://httpd.apache.org) web server:
+An example configuration file for the [Apache](http://httpd.apache.org) web server:
 
 ```apache
 <IfModule mod_rewrite.c>
@@ -16,7 +16,7 @@ RewriteRule ^ yellow.php [L]
 </IfModule>
 ```
 
-On a shared web server, add `RewriteBase` to your configuration:
+On a shared web server, add the `RewriteBase` to your configuration file:
 
 ```apache
 <IfModule mod_rewrite.c>
@@ -30,11 +30,11 @@ RewriteRule ^ yellow.php [L]
 </IfModule>
 ```
 
-On your own web server, enable the rewrite module. The administrator should set `AllowOverride All` for the directory containing Yellow. When the rewrite module isn't enabled your website will show a "Server error" page. 
+On your own web server, enable the rewrite module and set `AllowOverride All` for the directory containing Yellow. When the rewrite module isn't enabled your website will show a "Server error" page. 
 
 ## Lighttpd
 
-An example configuration for the [Lighttpd](http://www.lighttpd.net) web server:
+An example configuration file for the [Lighttpd](http://www.lighttpd.net) web server:
 
 ```ini
 index-file.names = ("index.html", "yellow.php")
@@ -52,7 +52,7 @@ url.rewrite-if-not-file = ("^/(.*)$" => "/yellow.php")
 
 ## Nginx
 
-An example configuration for the [Nginx](http://nginx.org/) web server:
+An example configuration file for the [Nginx](http://nginx.org/) web server:
 
 ```nginx
 server {
