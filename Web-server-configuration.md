@@ -16,7 +16,7 @@ RewriteRule ^ yellow.php [L]
 </IfModule>
 ```
 
-On a shared web server configure a `RewriteBase` with your home page:
+On a shared web server configure the correct `RewriteBase`:
 
 ```apache
 <IfModule mod_rewrite.c>
