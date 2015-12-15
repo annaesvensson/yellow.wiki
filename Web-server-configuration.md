@@ -16,7 +16,7 @@ RewriteRule ^ yellow.php [L]
 </IfModule>
 ```
 
-On a shared web server add `RewriteBase` with your home page:
+On a shared web server add a `RewriteBase` with your home page:
 
 ```apache
 <IfModule mod_rewrite.c>
@@ -30,7 +30,7 @@ RewriteRule ^ yellow.php [L]
 </IfModule>
 ```
 
-On your own web server enable the rewrite module and use `AllowOverride All` for the directory containing Yellow. When the rewrite module isn't con figuredproperly your website will show "Server error", "Internal server error" or a page without theme.
+On your own web server enable the rewrite module and use `AllowOverride All` for the directory containing Yellow. When the rewrite module isn't configured properly your website will show "Server error", "Internal server error" or a page without theme.
 
 ## Lighttpd
 
