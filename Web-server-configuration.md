@@ -30,7 +30,7 @@ RewriteRule ^ yellow.php [L]
 </IfModule>
 ```
 
-On your own web server enable the rewrite module. You also need to set `AllowOverride All` for the directory containing Yellow. When the rewrite module isn't enabled your website will show an error page. When the `RewriteBase` isn't configured properly your website will not work.
+On your own web server enable the rewrite module. You also need to set `AllowOverride All` for the directory containing Yellow. Once the rewrite module is configured your website should work. Contact your web hosting provider if you have any trouble doing this.
 
 ## Lighttpd
 
