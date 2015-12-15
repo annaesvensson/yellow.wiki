@@ -2,7 +2,7 @@ Here's how to set up different [web servers](http://news.netcraft.com/archives/c
 
 ## Apache
 
-An example configuration file for the [Apache](http://httpd.apache.org) web server:
+An example `.htaccess` configuration file for the [Apache](http://httpd.apache.org) web server:
 
 ```apache
 <IfModule mod_rewrite.c>
@@ -16,7 +16,7 @@ RewriteRule ^ yellow.php [L]
 </IfModule>
 ```
 
-On a shared web server, add the `RewriteBase` to your configuration file:
+On a shared web server add `RewriteBase` to your configuration file:
 
 ```apache
 <IfModule mod_rewrite.c>
@@ -30,7 +30,7 @@ RewriteRule ^ yellow.php [L]
 </IfModule>
 ```
 
-On your own web server, enable the rewrite module and set `AllowOverride All` for the directory containing Yellow. When the rewrite module isn't enabled your website will show a "Server error" page. 
+On your own web server enable the rewrite module and use `AllowOverride All` for the directory containing Yellow. When the rewrite module isn't enabled your website will show a "Server error" or "Internal server error" page. 
 
 ## Lighttpd
 
