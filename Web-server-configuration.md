@@ -2,7 +2,7 @@ Here's how to set up different [web servers](http://news.netcraft.com/archives/c
 
 ## Apache
 
-An example `.htaccess` configuration file for the [Apache](http://httpd.apache.org) web server:
+The `.htaccess` configuration file for the [Apache](http://httpd.apache.org) web server:
 
 ```apache
 <IfModule mod_rewrite.c>
@@ -34,7 +34,7 @@ On your own web server enable the rewrite module and use `AllowOverride All` for
 
 ## Lighttpd
 
-An example configuration file for the [Lighttpd](http://www.lighttpd.net) web server:
+The `lighttpd.conf` configuration file for the [Lighttpd](http://www.lighttpd.net) web server:
 
 ```ini
 index-file.names = ("index.html", "yellow.php")
@@ -52,7 +52,7 @@ url.rewrite-if-not-file = ("^/(.*)$" => "/yellow.php")
 
 ## Nginx
 
-An example configuration file for the [Nginx](http://nginx.org/) web server:
+The `nginx.conf` configuration file for the [Nginx](http://nginx.org/) web server:
 
 ```nginx
 server {
