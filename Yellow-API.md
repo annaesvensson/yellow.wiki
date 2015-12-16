@@ -392,8 +392,10 @@ Notes
 -----
 Tips and explanations for developers: 
 
-1. Yellow works with relative locations, this means relative to your `ServerBase`. In your own code you can use `$yellow->page->location` to access the relative page location and `$yellow->page->getLocation()` to access the absolute page location. This is known to not be a good solution and will probably be changed with the next redesign. [Read more](https://github.com/datenstrom/yellow/issues/127).
+1. Yellow works with relative locations, this means relative to your `ServerBase`. In your own code you can use `$yellow->page->location` to access the relative page location and `$yellow->page->getLocation()` to access the absolute page location. This is known to not be a good solution and will be changed with the next redesign. [Read more](https://github.com/datenstrom/yellow/issues/127).
 
-2. Configuration, text strings and settings are stored starting with a upper case character, for example `Title`. The internal data has always been starting with a lower case character and it's converted when loading from files. Which means your code need to access data with a lowercase name, for example `title`. This is known to cause confusion and feedback is very welcome. [Read more](https://github.com/datenstrom/yellow/issues/126).
+2. Configuration, text strings and settings are stored starting with a upper case character, for example `Title`. The internal data starts with a lower case character and it's converted when loading from files. Which means your code has to use a lowercase name, for example `title`. This is known to cause confusion and feedback is very welcome. [Read more](https://github.com/datenstrom/yellow/issues/126).
+
+3. Put your own plugins on GitHub and [add it to the list](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/zzz-more). Your code doesn't have to be perfect, just working. Create a new repository for each plugin, the name of the repository should be `yellow-extensions-something`. The idea is to keep experimental plugins separate from the stable ones and take the stress away from you. We're looking forward to see your plugins.
 
 [Next: Yellow documentation →](Home)
