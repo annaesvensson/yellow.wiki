@@ -32,24 +32,6 @@ RewriteRule ^ yellow.php [L]
 
 On your own web server enable the rewrite module. You also need to set `AllowOverride All` for the directory containing Yellow. Once the rewrite module is configured your website should work. Contact your web hosting provider if you have any trouble doing this.
 
-## Lighttpd
-
-The `lighttpd.conf` configuration file for the [Lighttpd](http://www.lighttpd.net) web server:
-
-```ini
-index-file.names = ("index.html", "yellow.php")
-$HTTP["url"] =~ "^/cache/" {
-    url.access-deny = ("")
-}
-$HTTP["url"] =~ "^/content/" {
-    url.access-deny = ("")
-}
-$HTTP["url"] =~ "^/system/" {
-    url.access-deny = ("")
-}
-url.rewrite-if-not-file = ("^/(.*)$" => "/yellow.php")
-```
-
 ## Nginx
 
 The `nginx.conf` configuration file for the [Nginx](http://nginx.org/) web server:
@@ -118,10 +100,6 @@ If you use Yellow as a flat-file CMS there's nothing more to configure. If you u
 For [Apache](http://httpd.apache.org) add the following to your configuration file:
 
     ErrorDocument 404 /404.html
-
-For [Lighttpd](http://www.lighttpd.net) add the following to your configuration file:
-
-    server.error-handler-404 = "/404.html"
 
 For [Nginx](http://nginx.org/) add the following to your configuration file:
 
