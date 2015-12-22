@@ -13,12 +13,12 @@ The main configuration file is `system/config/config.ini`. Here's an example:
     Language: en
     Theme: flatsite
 
-You can define the default settings of your website here. Individual settings can be defined at the top of each page. For a new installation you should set `Sitename`, `Author` and `Language`.  There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download. 
+You can define the default settings of your website here. Individual settings can be defined at the top of each page. For a new installation you should set `Sitename`, `Author` and `Language`.
 
 When something goes wrong an error page is shown. When a web browser requests a file that the web server cannot find your website will show a “File not found” page. The file `system/config/page-error-404.txt` defines how a missing file looks like.
 
 Extensions
 ----------
-The installation of Yellow doesn't come with a lot of features. You get the most important things to build a website and can add more. For example a contact page or search. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins) and [themes](http://demo.datenstrom.se/themes/) you can download.
+Yellow concentrates on the essential aspects, on people and tools that work together. You get the most important things to make websites and can add more. For example a contact page or search. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages), [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins) and [themes](http://demo.datenstrom.se/themes/) you can download.
 
 [Next: How to make a website →](How-to-make-a-website)

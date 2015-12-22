@@ -15,12 +15,12 @@ Die zentrale Konfigurationsdatei ist `system/config/config.ini`. Hier ist ein Be
     Language: de
     Theme: flatsite
 
-Dort kann man die Standardeinstellungen festlegen. Die individuellen Einstellungen lassen sich oben auf jeder Seite festlegen. Bei einer neuen Installation sollte man `Sitename`, `Author` und `Language` anpassen.  Es gibt [Sprachen](https://github.com/datenstrom/yellow-extensions/tree/master/languages) zum Herunterladen.
+Dort kann man die Standardeinstellungen festlegen. Die individuellen Einstellungen lassen sich oben auf jeder Seite festlegen. Bei einer neuen Installation sollte man `Sitename`, `Author` und `Language` anpassen.
 
 Falls Probleme auftreten wird eine Fehlerseite angezeigt. Wenn der Webbrowser eine Datei anfragt die der Webserver nicht finden kann wird "File not found" angezeigt. Die Datei `system/config/page-error-404.txt` legt fest wie eine fehlende Datei aussieht.
 
 Erweiterungen
 -------------
-Die Installation von Yellow kommt nicht mit einer Menge an Funktionen. Man bekommt die wichtigsten Sachen um eine Webseite zu erstellen und kann mehr hinzufügen. Zum Beispiel eine Kontaktseite oder Suche. Es gibt [Plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins) und [Themes](http://demo.datenstrom.se/themes/) zum Herunterladen.
+Yellow konzentriert sich auf's Wesentliche, auf Menschen und Werkzeuge die zusammenarbeiten. Man bekommt die wichtigsten Sachen um Webseiten zu erstellen und kann mehr hinzufügen. Es gibt [Sprachen](https://github.com/datenstrom/yellow-extensions/tree/master/languages), [Plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins) und [Themes](http://demo.datenstrom.se/themes/) zum Herunterladen.
 
 [Weiter: Webseiten erstellen →](How-to-make-a-website)

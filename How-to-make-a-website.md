@@ -5,7 +5,7 @@ Learn how to make a website with Yellow.
 
 Your website is immediately available. The installation of Yellow comes with two pages, 'Home' and 'About'. They are just an example to get you started, change them as you like. You can create your website by adding more files and folders.
 
-The main configuration for your website is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
+The main configuration for your website is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set `Sitename`, `Author` and `Language`. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
 
 The visual design of your website is defined with themes. Start with a theme that you like or create your own. There are [themes](http://demo.datenstrom.se/themes/) you can download. 
 
@@ -73,14 +73,6 @@ Links
 * [Twitter](https://twitter.com/datenstromse)
 * [GitHub](https://github.com/datenstrom)
 ```
-
-## Website features
-
-* **Multiple plugins**: You can create small web pages, blogs and wikis
-* **Multiple themes**: You can can create pages with different visual designs
-* **Mobile friendly**: Your website works with mobile devices and desktop computers
-* **Search friendly**: Your website supports search engines and clean-URLs
-* **No database**: Everything is just files and folders.
 
 ## Advanced features
 

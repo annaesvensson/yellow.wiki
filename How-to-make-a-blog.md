@@ -6,7 +6,7 @@ Learn how to make a blog with Yellow.
 
 Your blog is immediately available as `http://website/blog/` or `http://website/`, depending on how you configure your `content` folder. If you want the blog on your home page, rename the blog folder to '1-blog' and delete '1-home'.
 
-The main configuration for your blog is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
+The main configuration for your blog is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set `Sitename`, `Author` and `Language`. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
 
 The visual design of your blog is defined with themes. Start with a theme that you like or create your own. There are [themes](http://demo.datenstrom.se/themes/) you can download.
  
@@ -110,20 +110,12 @@ Archive
 [blogarchive /blog/]
 ```
 
-## Blog features
-
-* **Recent pages**: You can shows pages sorted by `Published` date
-* **Tags and authors**: You can show similar pages filtered by `Tag` or `Author`
-* **Mobile friendly**: Your blog works with mobile devices and desktop computers
-* **Search friendly**: Your blog supports search engines and clean-URLs
-* **No database**: Everything is just files and folders.
-
 ## Advanced features
 
 * [How to add comments to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/disqus)
-* [How to add a search to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)
 * [How to add a contact page to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
 * [How to add a feed to your blog](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/feed)
 * [How to make a draft page](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/draft)
+* [How to make a static blog](Web-server-configuration#static-website)
 
 [Next: How to make a wiki →](How-to-make-a-wiki)

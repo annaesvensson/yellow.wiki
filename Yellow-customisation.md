@@ -2,7 +2,7 @@ Yellow can be customised by developers.
 
 Plugins
 -------
-Plugins add more features to your website. The installation of Yellow doesn't come with a lot of features. You get the most important things to build a website and can add more. For example a contact page or search. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/) you can download. 
+Plugins add more features to your website. Yellow concentrates on the essential aspects, on people and tools that work together. You get the most important things to make websites and can add more. For example a contact page or search. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/) you can download. 
 
 Themes
 ------

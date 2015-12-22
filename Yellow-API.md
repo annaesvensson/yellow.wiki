@@ -396,6 +396,6 @@ Tips and explanations for developers:
 
 2. Configuration, text strings and settings are stored starting with a upper case character, for example `Title`. The internal data starts with a lower case character and it's converted when loading from files. Which means your code has to use a lowercase name, for example `title`. This is known to cause confusion and feedback is very welcome. [Read more](https://github.com/datenstrom/yellow/issues/126).
 
-3. Put your own plugins on GitHub. Your code doesn't have to be perfect, just working. Create a new repository for each plugin, the name of the repository should be `yellow-extensions-something`. The idea is to keep experimental plugins separate from the stable ones and take the stress away from you. We're looking forward to see what you create. [Read more](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/zzz-more).
+3. Put your own plugins on GitHub. Your code doesn't have to be perfect, just working. Create a new repository for each plugin, the name of the repository should be `yellow-extensions-something`. The idea is to keep experimental plugins separate from the stable ones and take the stress away from developers. We're looking forward to see what you create. [Read more](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/zzz-more).
 
 [Next: Yellow documentation →](Home)

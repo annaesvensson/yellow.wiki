@@ -6,7 +6,7 @@ Learn how to make a wiki with Yellow.
 
 Your wiki is immediately available as `http://website/wiki/` or `http://website/`, depending on how you configure your `content` folder. If you want the wiki on your home page, rename the wiki folder to '1-wiki' and delete '1-home'.
 
-The main configuration for your wiki is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set sitename, author and language. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
+The main configuration for your wiki is file `system/config/config.ini`. You can define the default settings of your website here. For a new installation you should set `Sitename`, `Author` and `Language`. There are [languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages) you can download.
 
 The visual design of your wiki is defined with themes. Start with a theme that you like or create your own. There are [themes](http://demo.datenstrom.se/themes/) you can download.
 
@@ -77,20 +77,12 @@ Links
 [wikirecent /wiki/ 3]
 ```
 
-## Wiki features
-
-* **Recent changes**: You can show pages sorted by last modified date
-* **Tags and titles**: You can show similar pages filtered by `Tag` or `Title`
-* **Mobile friendly**: Your wiki works with mobile devices and desktop computers
-* **Search friendly**: Your wiki supports search engines and clean-URLs
-* **No database**: Everything is just files and folders.
-
 ## Advanced features
 
 * [How to add a search to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/search)
 * [How to add a sitemap to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/sitemap)
 * [How to add a contact page to your wiki](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/contact)
 * [How to make a table of contents](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/toc)
-* [How to make a draft page](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/draft)
+* [How to make a static wiki](Web-server-configuration#static-website)
 
 [Next: How to add a user account →](How-to-add-a-user-account)
