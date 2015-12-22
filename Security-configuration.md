@@ -12,7 +12,7 @@ You can test the safe mode in the [Yellow demo](http://demo.datenstrom.se/).
 
 If you have more than one person editing a website, restrict [user accounts](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/webinterface) and only parts of the website can be changed. This protects your website from being changed in a web browser, but it doesn't prevent changes in the file system.  
 
-You can test the user permissions in the [Yellow demo](http://demo.datenstrom.se/), log in with `guest@guest.com`.
+You can test the user permissions in the [Yellow demo](http://demo.datenstrom.se/), log in with `guest@guest.com` + `guest`.
 
 ## Secure server
 
