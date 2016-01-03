@@ -1,9 +1,5 @@
 Yellow can be customised by developers.
 
-Plugins
--------
-Plugins add more features to your website. Yellow concentrates on the essential aspects, on people and tools that work together. You get the most important things to make websites and can add more. For example a contact page or search. There are [plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/) you can download. 
-
 Themes
 ------
 Themes define the visual design of your website. There's a default theme for all pages. A different theme can be defined in the [settings](https://github.com/datenstrom/yellow/wiki/Yellow-API#meta-data) at the top of a page, for example `Theme: flatsite` uses the file `system/themes/flatsite.css`. Yellow checks automatically if there's a theme with the name of the current folder. There are [themes](http://demo.datenstrom.se/themes/) you can download.
