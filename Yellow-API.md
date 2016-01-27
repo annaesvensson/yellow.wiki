@@ -2,7 +2,7 @@ Yellow has an API for developers.
 
 <!-- 
 This file is available in English only, there are no translations available.  
-Please do not translate this file, the Yellow API is under constant change.
+Please do not translate this file, it's expected to be changed.
 -->
 
 Overview
@@ -396,6 +396,8 @@ Tips and explanations for developers:
 
 2. Configuration, text strings and settings are stored starting with a upper case character, for example `Title`. The internal data starts with a lower case character and it's converted when loading from files. Which means your code has to use a lowercase name, for example `title`. This is known to cause confusion and feedback is very welcome. [Read more](https://github.com/datenstrom/yellow/issues/126).
 
-3. Put your own plugins on GitHub. Your code doesn't have to be perfect, just working. Create a new repository for each plugin, the name of the repository should be `yellow-extensions-something`. The idea is to keep experimental plugins separate from the stable ones and take the stress away from developers. We're looking forward to see what you create. [Read more](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/zzz-more).
+3. Additional HTML data can be handled via function `onExtra()`, for example to add HTML headers. At the moment this works only for the current page `$yellow->page`. What's missing is a mechanism to handle pages in a loop, for example to add HTML data in content snippets. This is something to be improved and feedback is very welcome.
+
+4. Put your own plugins on GitHub. Your code doesn't have to be perfect, just working. Create a new repository for each plugin, the name of the repository should be `yellow-extensions-something`. The idea is to keep experimental plugins separate from the stable ones and take the stress away from developers. We're looking forward to see what you create. [Read more](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/zzz-more).
 
 [Next: Yellow documentation →](Home)
