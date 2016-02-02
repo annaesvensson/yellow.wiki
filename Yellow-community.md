@@ -4,19 +4,17 @@ Connect with other Yellow users.
 
 You've come to the right place, we're here to help.
 
-* [Show which Yellow version is installed](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/core#example)
 * [Discus problems and suggestions](https://github.com/datenstrom/yellow/issues)
+* [Chat with the developers](https://gitter.im/datenstrom/yellow)
 * [Contact a human](http://datenstrom.se/contact/)
-* [Business support](http://mayberg.se/services/)
 
 ## How to contribute
 
-You can help us, contributions are always welcome.
+You can help us, contributions are very welcome.
 
-* [Translate Yellow into more languages](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
-* [Develop a useful feature and add more plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
-* [Design a beautiful website and add more themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
-* [Follow us on Twitter](https://twitter.com/datenstromse) [and GitHub](https://github.com/datenstrom)
+* [Translate Yellow](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
+* [Create plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
+* [Create themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
 
 ## Thank you
 

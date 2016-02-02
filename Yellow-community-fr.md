@@ -1,29 +1,27 @@
 Communauté Yellow
 ================
 
-Entrez en contact avec d'autres utilisateurs de Yellow
+Entrez en contact avec d'autres utilisateurs de Yellow.
 
 ## Comment obtenir de l'aide
 
-Vous êtes au bon endroit, nous sommes là pour vous aider
+Vous êtes au bon endroit, nous sommes là pour vous aider.
 
-* [Afficher la version du Yellow est installé](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/core#example)
 * [Discuter des problèmes et suggestions](https://github.com/datenstrom/yellow/issues)
+* [Chattez avec les développeurs](https://gitter.im/datenstrom/yellow)
 * [Interroger un humain](http://datenstrom.se/contact/)
-* [Soutien aux entreprises](http://mayberg.se/services/)
 
 ## Comment contribuer
 
-Vous pouvez nous aider, toute contribution est la bienvenue
+Vous pouvez nous aider, toute contribution est la bienvenue.
 
-* [Traduire Yellow dans d'autres langues](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
-* [Développer une fonction utile et créer plus de plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
-* [Concevoir un beau site et créer plus de thèmes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
-* [Suivez-nous sur Twitter](https://twitter.com/datenstromse) [et GitHub](https://github.com/datenstrom)
+* [Traduire Yellow](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
+* [Créer des plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
+* [Créer des thèmes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
 
 ## Remerciements
 
-Yellow est libre et open source, créé par les gens qui utilisent Yellow
+Yellow est libre et open source, créé par les gens qui utilisent Yellow.
 
 * Adam Engel, traducteur
 * Ádám Tuba, traducteur

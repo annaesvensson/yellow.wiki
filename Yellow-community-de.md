@@ -6,21 +6,19 @@ Tausche dich mit anderen Yellow-Benutzern aus.
 
 Hier bist du an der richtigen Stelle, wir helfen dir weiter.
 
-* [Zeige an welche Yellow Version installiert ist](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/core#example)
 * [Diskutiere Probleme und Vorschläge](https://github.com/datenstrom/yellow/issues)
+* [Chatte mit den Entwicklern](https://gitter.im/datenstrom/yellow)
 * [Frage einen Menschen](http://datenstrom.se/contact/)
-* [Support für Firmen](http://mayberg.se/services/)
 
 ## Mithelfen
 
-Du kannst uns helfen, Unterstützung ist immer willkommen.
+Du kannst uns helfen, Unterstützung ist sehr willkommen.
 
-* [Übersetze Yellow in weitere Sprachen](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
-* [Entwickle eine nützliche Funktion und erstelle weitere Plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
-* [Designe ein schöne Webseite und erstelle weitere Themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
-* [Folge uns auf Twitter](https://twitter.com/datenstromse) [und GitHub](https://github.com/datenstrom)
+* [Übersetze Yellow](https://github.com/datenstrom/yellow-extensions/tree/master/languages)
+* [Erstelle Plugins](https://github.com/datenstrom/yellow-extensions/tree/master/plugins)
+* [Erstelle Themes](https://github.com/datenstrom/yellow-extensions/tree/master/themes)
 
-## Vielen Dank
+## Danke
 
 Yellow ist kostenlos und Open-Source, erstellt von Menschen die Yellow benutzen.
 
