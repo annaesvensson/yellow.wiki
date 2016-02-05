@@ -17,7 +17,7 @@ The following objects are available:
 [$yellow->text](#yellow-text) gives access to text strings  
 
 Read more about [events](#events), [meta data](#meta-data), [date format](#date-format), 
-[debugging](#debugging).
+[debugging](#debugging), [notes](#notes).
 
 Yellow page
 -----------
@@ -398,6 +398,6 @@ Tips and explanations for developers:
 
 3. Additional HTML data can be handled via function `onExtra()`, for example to add HTML headers. At the moment this works only for the current page `$yellow->page`. What's missing is a mechanism to handle pages in a loop, for example to add HTML data in content snippets. This is something to be improved and feedback is very welcome.
 
-4. Put your own plugins on GitHub. Your code doesn't have to be perfect, just working. Create a new repository for each plugin, the name of the repository should be `yellow-extensions-something`. The idea is to keep experimental plugins separate from the stable ones and take the stress away from developers. We're looking forward to see what you create. [Read more](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/zzz-more).
+4. Put your own plugins on GitHub. Create a new repository for each plugin, the name of your repository should be `yellow-something` or `yellow-extension-something`. The idea is to keep experimental plugins separate from the stable ones and take the stress away from developers. We're looking forward to see what you create. [Read more](https://github.com/datenstrom/yellow-extensions/tree/master/plugins/zzz-more).
 
 [Next: Yellow documentation →](Home)
