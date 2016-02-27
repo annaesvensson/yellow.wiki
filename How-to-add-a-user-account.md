@@ -20,10 +20,8 @@ All users are stored in file `system/config/user.ini`. The configuration file us
 
 Check out an [example configuration](https://github.com/datenstrom/yellow-demo/blob/master/system/config/user.ini) from the Yellow demo.
 
-## User account features
-* **Multiple users**: You can create user accounts with email and password
-* **Multiple languages**: You can create user accounts in different languages
-* **Home pages**: You can restrict what user accounts can edit
-* **No database**: Everything is just files and folders.
+## Adding user via web browser
+
+Do you want to create user accounts on your own website? Isn't it strange that you have to read this documentation. You're absolutely right. We are open for [suggestions](https://github.com/datenstrom/yellow/issues). 
 
 [Next: Web server configuration →](Web-server-configuration)
