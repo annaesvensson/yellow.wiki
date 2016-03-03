@@ -1,2 +1,2 @@
-We have moved...  
-please update your links
+[Documentation has moved](http://developers.datenstrom.se/help/),  
+please update your links.
