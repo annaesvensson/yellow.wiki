@@ -1,32 +1,3 @@
-# Yellow Dokumentation
+# Yellow-Hilfe
 
-[![Yellow](/datenstrom/yellow/wiki/images/yellow.jpg)](http://datenstrom.se/yellow/yellow-deutsch)
-
-Yellow ist für Menschen die Webseiten machen. [Besuche die Yellow-Webseite](http://datenstrom.se/yellow/yellow-deutsch).
-
-## Erste Schritte
-
-* [Inhalt hinzufügen](Adding-content-de)
-* [Medien hinzufügen](Adding-media-de)
-* [Einstellungen ändern](Changing-settings-de)
-
-## Anleitungen
-
-* [Webseiten erstellen](How-to-make-a-website)
-* [Blog erstellen](How-to-make-a-blog)
-* [Wiki erstellen](How-to-make-a-wiki)
-* [Benutzerkonto hinzufügen](How-to-add-a-user-account)
-
-## Einstellungen
-
-* [Webserver-Einstellungen](Web-server-configuration)
-* [Sprach-Einstellungen](Language-configuration)
-* [Sicherheits-Einstellungen](Security-configuration)
-
-## Entwickler
-
-* [Yellow-Community](Yellow-community-de) 
-* [Yellow-Anpassung](Yellow-customisation)
-* [Yellow-API](Yellow-API)
-
-Hast du Fragen? Wir helfen dir weiter. [Support finden](Yellow-community-de).
+http://developers.datenstrom.se/help/help-de
