@@ -1,1 +1,0 @@
-http://developers.datenstrom.se/help/yellow-templates

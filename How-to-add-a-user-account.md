@@ -1,1 +1,0 @@
-http://developers.datenstrom.se/help/how-to-add-a-user-account
